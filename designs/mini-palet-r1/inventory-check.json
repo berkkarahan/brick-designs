@@ -14,7 +14,7 @@
         "Count frame holes and confirm dimensions."
       ],
       "candidates": [],
-      "owned_known": 2,
+      "owned_known": 4,
       "has_unknown_quantity": false,
       "missing": null,
       "status": "needs_verification"
