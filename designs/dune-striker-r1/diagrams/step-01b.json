@@ -1,0 +1,167 @@
+{
+  "width": 236,
+  "height": 175,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 2,
+      "y": 2,
+      "width": 232,
+      "height": 171,
+      "rx": 8,
+      "fill": "#f8fafb",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1
+    },
+    {
+      "type": "badge",
+      "x": 12,
+      "y": 10,
+      "text": "1B | F511 PIN MAP (5x11)",
+      "fill": "#167c80",
+      "text_color": "#ffffff",
+      "size": 8
+    },
+    {
+      "type": "text",
+      "x": 14,
+      "y": 165,
+      "text": "Orange = outer P2B | Teal = inner seam P2B",
+      "size": 7.5,
+      "fill": "#647580"
+    },
+    {
+      "type": "hole_grid",
+      "x": 28,
+      "y": 29,
+      "cols": 5,
+      "rows": 11,
+      "pitch": 9.4,
+      "border_only": true,
+      "frame_fill": "#e4f1f2",
+      "frame_stroke": "#167c80",
+      "x_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "y_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "highlights": [
+        {
+          "col": 0,
+          "row": 4,
+          "fill": "#d97724",
+          "stroke": "#183447"
+        },
+        {
+          "col": 0,
+          "row": 9,
+          "fill": "#d97724",
+          "stroke": "#183447"
+        },
+        {
+          "col": 0,
+          "row": 10,
+          "fill": "#167c80",
+          "stroke": "#183447"
+        },
+        {
+          "col": 4,
+          "row": 4,
+          "fill": "#d97724",
+          "stroke": "#183447"
+        },
+        {
+          "col": 4,
+          "row": 9,
+          "fill": "#d97724",
+          "stroke": "#183447"
+        },
+        {
+          "col": 4,
+          "row": 10,
+          "fill": "#167c80",
+          "stroke": "#183447"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 96,
+      "y": 48,
+      "text": "FRONT F511 SHOWN:",
+      "size": 7.5,
+      "fill": "#183447"
+    },
+    {
+      "type": "text",
+      "x": 96,
+      "y": 63,
+      "text": "- Orange (0,4)(0,9):",
+      "size": 7,
+      "fill": "#d97724"
+    },
+    {
+      "type": "text",
+      "x": 102,
+      "y": 74,
+      "text": "Left BL15 outer pins",
+      "size": 7,
+      "fill": "#647580"
+    },
+    {
+      "type": "text",
+      "x": 96,
+      "y": 89,
+      "text": "- Orange (4,4)(4,9):",
+      "size": 7,
+      "fill": "#d97724"
+    },
+    {
+      "type": "text",
+      "x": 102,
+      "y": 100,
+      "text": "Right BL15 outer pins",
+      "size": 7,
+      "fill": "#647580"
+    },
+    {
+      "type": "text",
+      "x": 96,
+      "y": 115,
+      "text": "- Teal (0,10)(4,10):",
+      "size": 7,
+      "fill": "#167c80"
+    },
+    {
+      "type": "text",
+      "x": 102,
+      "y": 126,
+      "text": "BD3 inner seam pins",
+      "size": 7,
+      "fill": "#647580"
+    },
+    {
+      "type": "text",
+      "x": 96,
+      "y": 141,
+      "text": "(Mirror rows 0,1,6 on #2)",
+      "size": 6.8,
+      "fill": "#183447"
+    }
+  ]
+}

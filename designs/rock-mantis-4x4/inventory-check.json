@@ -1,0 +1,747 @@
+{
+  "design": "Rock Mantis 4x4",
+  "origin": "authored",
+  "strict": true,
+  "status": "needs_verification",
+  "buildable_within_recorded_stock": true,
+  "rows": [
+    {
+      "part_id": "frame-5x11-dark-gray",
+      "codes": [
+        "CF1"
+      ],
+      "description": "5 x 11 open-center H-frame, dark gray",
+      "required": 2,
+      "match_status": "tentative",
+      "notes": [
+        "Lower skid H-frame and upper transfer H-frame; verify 5 x 11 hole layout physically."
+      ],
+      "candidates": [],
+      "owned_known": 2,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "frame-5x7",
+      "codes": [
+        "F57"
+      ],
+      "description": "5 x 7 rectangular frame",
+      "required": 2,
+      "match_status": "tentative",
+      "notes": [
+        "Front and rear solid live-axle central housings (5L wide x 7L long); verify hole geometry."
+      ],
+      "candidates": [],
+      "owned_known": 4,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "panel-5x11-white",
+      "codes": [
+        "PNL"
+      ],
+      "description": "5 x 11 rectangular armor panel, white",
+      "required": 2,
+      "match_status": "tentative",
+      "notes": [
+        "Roof canopy and sloped front hood shell; verify corner pin-hole spacing."
+      ],
+      "candidates": [],
+      "owned_known": 2,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "beam-15l-light-gray",
+      "codes": [
+        "B15"
+      ],
+      "description": "15-hole straight liftarm, light gray",
+      "required": 2,
+      "match_status": "exact",
+      "notes": [
+        "Left and right longitudinal main chassis rails."
+      ],
+      "candidates": [],
+      "owned_known": 4,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "beam-9l-dark-gray",
+      "codes": [
+        "B9"
+      ],
+      "description": "9-hole straight liftarm, dark gray",
+      "required": 4,
+      "match_status": "exact",
+      "notes": [
+        "Two rear outboard hub bridges and two front fixed kingpin bridges."
+      ],
+      "candidates": [],
+      "owned_known": 4,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "beam-7l-light-gray",
+      "codes": [
+        "B7"
+      ],
+      "description": "7-hole straight liftarm, light gray",
+      "required": 5,
+      "match_status": "exact",
+      "notes": [
+        "Four upper 4-link suspension bars (6L span) plus one front steering tie-rod center bar."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "beam-5l-gray",
+      "codes": [
+        "B5"
+      ],
+      "description": "5-hole straight liftarm, gray",
+      "required": 8,
+      "match_status": "exact",
+      "notes": [
+        "Two front lower risers, two tie-rod end clevises, two electronics crossbars, two roof crossbars."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "beam-3l-dark-gray",
+      "codes": [
+        "B3"
+      ],
+      "description": "3-hole straight liftarm, dark gray",
+      "required": 10,
+      "match_status": "exact",
+      "notes": [
+        "Four rear hub-bridge risers and six front kingpin-bridge risers."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "beam-2l-dark-gray",
+      "codes": [
+        "B2"
+      ],
+      "description": "2-hole straight liftarm, dark blue-gray",
+      "required": 4,
+      "match_status": "exact",
+      "notes": [
+        "Angled front hood panel mounting tabs."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "beam-bent-11-5l-dark-gray",
+      "codes": [
+        "BB11"
+      ],
+      "description": "11.5L double-bent liftarm, dark gray",
+      "required": 4,
+      "match_status": "tentative",
+      "notes": [
+        "Two overhead roll-cage rails and two lower rock-slider bars; verify bend angles and end axle holes."
+      ],
+      "candidates": [],
+      "owned_known": 8,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "beam-l-3x5-black",
+      "codes": [
+        "BL35"
+      ],
+      "description": "3 x 5 L-shaped liftarm, black",
+      "required": 6,
+      "match_status": "exact",
+      "notes": [
+        "Four vertical corner shock towers and two upper battery-ear saddle brackets."
+      ],
+      "candidates": [],
+      "owned_known": 6,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "beam-l-2x4-light-gray",
+      "codes": [
+        "BL24"
+      ],
+      "description": "2 x 4 L-shaped liftarm, light gray",
+      "required": 4,
+      "match_status": "exact",
+      "notes": [
+        "Front axle-mounted steering motor and linear-actuator stanchion brackets."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "beam-t-3x3-blue",
+      "codes": [
+        "BT3"
+      ],
+      "description": "3 x 3 T-shaped liftarm, blue",
+      "required": 4,
+      "match_status": "exact",
+      "notes": [
+        "Upper and lower C-yoke plates for left and right front steering knuckles."
+      ],
+      "candidates": [],
+      "owned_known": 8,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "suspension-arm",
+      "codes": [
+        "SA"
+      ],
+      "description": "Long suspension arm",
+      "required": 4,
+      "match_status": "tentative",
+      "notes": [
+        "Two rear lower trailing links and two front lower leading links; measure exact pivot spacing."
+      ],
+      "candidates": [],
+      "owned_known": 4,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "shock-yellow",
+      "codes": [
+        "SY"
+      ],
+      "description": "Yellow spring shock absorber",
+      "required": 2,
+      "match_status": "exact",
+      "notes": [
+        "Angled front coilovers; free length, stroke, and spring stiffness unmeasured."
+      ],
+      "candidates": [],
+      "owned_known": 2,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "shock-red",
+      "codes": [
+        "SR"
+      ],
+      "description": "Red spring shock absorber",
+      "required": 2,
+      "match_status": "exact",
+      "notes": [
+        "Angled rear coilovers; free length, stroke, and spring stiffness unmeasured."
+      ],
+      "candidates": [],
+      "owned_known": 2,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "linear-actuator",
+      "codes": [
+        "LA"
+      ],
+      "description": "Small linear actuator assembly",
+      "required": 1,
+      "match_status": "tentative",
+      "notes": [
+        "Front axle-mounted steering actuator; verify stroke travel and internal end-stop slip clutch."
+      ],
+      "candidates": [],
+      "owned_known": 4,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "universal-joint",
+      "codes": [
+        "UJ"
+      ],
+      "description": "Universal joint assembly (candidate 3L)",
+      "required": 6,
+      "match_status": "tentative",
+      "notes": [
+        "Two rear propshaft U-joints, two front propshaft U-joints, two front steered knuckle CV U-joints."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "connector-h",
+      "codes": [
+        "CH"
+      ],
+      "description": "H-shaped steering knuckle connector",
+      "required": 2,
+      "match_status": "exact",
+      "notes": [
+        "Front left and right vertical steering-arm struts tying C-yoke plates to tie-rod."
+      ],
+      "candidates": [],
+      "owned_known": 4,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "connector-perp-2l-gray",
+      "codes": [
+        "CP2"
+      ],
+      "description": "2L perpendicular axle/pin connector, gray",
+      "required": 8,
+      "match_status": "tentative",
+      "notes": [
+        "Two-axis roll-articulation gimbal joints on all four upper 4-link bars; verify hole types."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "connector-perp-3l-2pin-gray",
+      "codes": [
+        "CP3P"
+      ],
+      "description": "3L perpendicular 2-pin connector, gray",
+      "required": 4,
+      "match_status": "tentative",
+      "notes": [
+        "Lateral standoffs mounting rock-slider bars to main 15L rails; verify perpendicular end hole."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "connector-perp-3l-center-pin-dark-gray",
+      "codes": [
+        "CP3C"
+      ],
+      "description": "3L perpendicular center-pin connector, dark gray",
+      "required": 4,
+      "match_status": "tentative",
+      "notes": [
+        "Outboard 3L vertical wheel-bearing posts (two rear, two front C-yokes); verify opposing axle ends."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "knob-gear-tan",
+      "codes": [
+        "KGT"
+      ],
+      "description": "Four-lobed knob gear, tan",
+      "required": 4,
+      "match_status": "tentative",
+      "notes": [
+        "Two 90-degree right-angle final-drive pairs inside front and rear 5 x 7 live-axle housings."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "small-dark-gear",
+      "codes": [
+        "G8"
+      ],
+      "description": "Small dark-gray spur pinion (candidate 8T)",
+      "required": 2,
+      "match_status": "tentative",
+      "notes": [
+        "One XL transfer drive pinion and one L steering motor pinion; count teeth and verify 2L mesh."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "upper-gear-dark-gray",
+      "codes": [
+        "G24"
+      ],
+      "description": "Dark-gray spur gear (candidate 24T)",
+      "required": 1,
+      "match_status": "tentative",
+      "notes": [
+        "Central transfer output gear meshing at 2L vertical spacing with XL pinion G8; count teeth."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "upper-gear-light-gray-round",
+      "codes": [
+        "G24S"
+      ],
+      "description": "Light-gray round spur gear (candidate 24T)",
+      "required": 1,
+      "match_status": "tentative",
+      "notes": [
+        "Steering reduction gear on linear-actuator input meshing with L motor pinion G8; count teeth."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "road-wheel-tire",
+      "codes": [
+        "WHL"
+      ],
+      "description": "Road wheel with tire assembly",
+      "required": 4,
+      "match_status": "exact",
+      "notes": [
+        "Four driven crawler wheel-tire assemblies kept intact."
+      ],
+      "candidates": [],
+      "owned_known": 4,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "axle-stop-dark-gray",
+      "codes": [
+        "ASD4"
+      ],
+      "description": "Dark gray axle with end stop (candidate 4L)",
+      "required": 4,
+      "match_status": "tentative",
+      "notes": [
+        "Two live-axle pinion stubs and two front steered wheel stub axles; measure stud length."
+      ],
+      "candidates": [],
+      "owned_known": 4,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "axle-stop-offset-black",
+      "codes": [
+        "ASO5"
+      ],
+      "description": "Black axle with offset stop collar (candidate 5.5L)",
+      "required": 2,
+      "match_status": "tentative",
+      "notes": [
+        "One upper transfer pinion shaft and one linear-actuator tie-rod clevis pin-axle; measure length."
+      ],
+      "candidates": [],
+      "owned_known": 4,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "spare-axle-assortment",
+      "codes": [
+        "AX3",
+        "AX4",
+        "AX8",
+        "AX10"
+      ],
+      "description": "Short axle, candidate 3L (24 mm)",
+      "required": 5,
+      "match_status": "tentative",
+      "notes": [
+        "Steering motor pinion starter/support shaft drawn from 30-pc mixed assortment (5/30 total used).",
+        "Front and rear intermediate shafts between double U-joints (5/30 total from spare assortment).",
+        "Transverse front live-axle shaft feeding left/right knuckle U-joints (5/30 total from spare assortment).",
+        "Longitudinal lower 4WD transfer output shaft feeding fore/aft U-joints (5/30 total from spare assortment)."
+      ],
+      "candidates": [],
+      "owned_known": 30,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "beam-kit-axle-assortment",
+      "codes": [
+        "AX12"
+      ],
+      "description": "Rear solid live axle, candidate 12L (96 mm)",
+      "required": 1,
+      "match_status": "tentative",
+      "notes": [
+        "Long white rear wheel-to-wheel axle drawn from 11-pc beam-kit assortment (1/11 used); measure length."
+      ],
+      "candidates": [],
+      "owned_known": 11,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "bush-full",
+      "codes": [
+        "BF"
+      ],
+      "description": "Full axle bush (candidate 1L)",
+      "required": 2,
+      "match_status": "tentative",
+      "notes": [
+        "Rear inboard axle spacers between 5 x 7 housing and outboard bearings; confirm thickness."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "bush-half",
+      "codes": [
+        "BH"
+      ],
+      "description": "Half axle bush (candidate 0.5L)",
+      "required": 6,
+      "match_status": "tentative",
+      "notes": [
+        "Two pinion lock collars plus four wheel-hub outboard spacers; confirm 0.5L thickness."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "bush-light-gray",
+      "codes": [
+        "BLG"
+      ],
+      "description": "Light gray axle bush",
+      "required": 12,
+      "match_status": "tentative",
+      "notes": [
+        "Gear and shaft axial retention bushes across transfer case, live axles, and steering pod."
+      ],
+      "candidates": [],
+      "owned_known": 50,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "pin-2l-gray",
+      "codes": [
+        "P2G"
+      ],
+      "description": "2L gray pin (candidate low-friction pivot)",
+      "required": 31,
+      "match_status": "tentative",
+      "notes": [
+        "Suspension 4-link pivots, shock mounts, kingpin pivots, tie-rod joints, and actuator trunnion; confirm free spin."
+      ],
+      "candidates": [],
+      "owned_known": 50,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "pin-2l-black",
+      "codes": [
+        "P2B"
+      ],
+      "description": "2L black pin (candidate friction pin)",
+      "required": 46,
+      "match_status": "tentative",
+      "notes": [
+        "Rigid structural pins for motors, axle risers, tie-rod lamination, receiver, cage, and panels."
+      ],
+      "candidates": [],
+      "owned_known": 50,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "pin-3l-black",
+      "codes": [
+        "P3B"
+      ],
+      "description": "3L black long pin (candidate friction pin)",
+      "required": 22,
+      "match_status": "tentative",
+      "notes": [
+        "Double-shear shock-tower pins, axle bridge riser pins, and battery-ear retaining pins."
+      ],
+      "candidates": [],
+      "owned_known": 50,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "pin-axle-2l-black",
+      "codes": [
+        "PA2B"
+      ],
+      "description": "2L black axle-pin connector",
+      "required": 24,
+      "match_status": "tentative",
+      "notes": [
+        "Eight outboard wheel-bearing post locks, eight 4-link gimbal locks, eight bent-cage end locks."
+      ],
+      "candidates": [],
+      "owned_known": 50,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "motor-xl-looking",
+      "codes": [
+        "MXL"
+      ],
+      "description": "XL-looking high-torque drive motor",
+      "required": 1,
+      "match_status": "tentative",
+      "notes": [
+        "Central 4WD propulsion motor with permanently attached lead; visual-estimate stock."
+      ],
+      "candidates": [],
+      "owned_known": 1,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "motor-l-looking",
+      "codes": [
+        "ML"
+      ],
+      "description": "L-looking steering drive motor",
+      "required": 1,
+      "match_status": "tentative",
+      "notes": [
+        "Front axle-mounted linear-actuator steering motor with permanently attached lead."
+      ],
+      "candidates": [],
+      "owned_known": 1,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "battery-large",
+      "codes": [
+        "BAT"
+      ],
+      "description": "Large battery box with Technic mounting ears",
+      "required": 1,
+      "match_status": "tentative",
+      "notes": [
+        "Primary power source; required AA/AAA cells are not recorded in owned inventory."
+      ],
+      "candidates": [],
+      "owned_known": 1,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "receiver-looking",
+      "codes": [
+        "RX"
+      ],
+      "description": "Two-output remote receiver unit",
+      "required": 1,
+      "match_status": "tentative",
+      "notes": [
+        "Channel A drives MXL 4WD propulsion; Channel B drives ML linear-actuator steering."
+      ],
+      "candidates": [],
+      "owned_known": 1,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "remote-dial",
+      "codes": [
+        "RC"
+      ],
+      "description": "Dial remote controller",
+      "required": 1,
+      "match_status": "tentative",
+      "notes": [
+        "Handheld two-channel controller; batteries not included in recorded stock."
+      ],
+      "candidates": [],
+      "owned_known": 1,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    }
+  ],
+  "stock_reserved": false
+}

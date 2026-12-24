@@ -1,0 +1,217 @@
+{
+  "width": 460,
+  "height": 180,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 1,
+      "y": 1,
+      "width": 458,
+      "height": 178,
+      "rx": 8,
+      "fill": "#ffffff",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1
+    },
+    {
+      "type": "badge",
+      "x": 10,
+      "y": 8,
+      "text": "11 - EXOSKELETON ROLL CAGE + ROCK SLIDERS",
+      "fill": "#167c80",
+      "text_color": "#ffffff",
+      "size": 7.5,
+      "padding_x": 6,
+      "padding_y": 3
+    },
+    {
+      "type": "ellipse",
+      "cx": 81,
+      "cy": 138,
+      "rx": 23,
+      "ry": 26,
+      "fill": "#1f2933",
+      "stroke": "#647580",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "ellipse",
+      "cx": 76,
+      "cy": 136,
+      "rx": 23,
+      "ry": 26,
+      "fill": "#9aa8b2",
+      "stroke": "#647580",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "ellipse",
+      "cx": 76,
+      "cy": 136,
+      "rx": 12.88,
+      "ry": 14.560000000000002,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "circle",
+      "cx": 76,
+      "cy": 136,
+      "r": 3.5,
+      "fill": "#647580",
+      "stroke": "#647580",
+      "stroke_width": 0.8
+    },
+    {
+      "type": "ellipse",
+      "cx": 389,
+      "cy": 138,
+      "rx": 23,
+      "ry": 26,
+      "fill": "#1f2933",
+      "stroke": "#647580",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "ellipse",
+      "cx": 384,
+      "cy": 136,
+      "rx": 23,
+      "ry": 26,
+      "fill": "#9aa8b2",
+      "stroke": "#647580",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "ellipse",
+      "cx": 384,
+      "cy": 136,
+      "rx": 12.88,
+      "ry": 14.560000000000002,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "circle",
+      "cx": 384,
+      "cy": 136,
+      "r": 3.5,
+      "fill": "#647580",
+      "stroke": "#647580",
+      "stroke_width": 0.8
+    },
+    {
+      "type": "roundrect",
+      "x": 146,
+      "y": 86,
+      "width": 168,
+      "height": 46,
+      "rx": 5,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.1
+    },
+    {
+      "type": "polyline",
+      "points": [
+        [
+          128,
+          98
+        ],
+        [
+          178,
+          46
+        ],
+        [
+          282,
+          46
+        ],
+        [
+          332,
+          98
+        ]
+      ],
+      "stroke": "#167c80",
+      "width": 5.5
+    },
+    {
+      "type": "circle",
+      "cx": 178,
+      "cy": 46,
+      "r": 5,
+      "fill": "#d97724",
+      "stroke": "#183447",
+      "stroke_width": 1
+    },
+    {
+      "type": "circle",
+      "cx": 282,
+      "cy": 46,
+      "r": 5,
+      "fill": "#d97724",
+      "stroke": "#183447",
+      "stroke_width": 1
+    },
+    {
+      "type": "polyline",
+      "points": [
+        [
+          136,
+          128
+        ],
+        [
+          182,
+          148
+        ],
+        [
+          278,
+          148
+        ],
+        [
+          324,
+          128
+        ]
+      ],
+      "stroke": "#d97724",
+      "width": 5.5
+    },
+    {
+      "type": "rect",
+      "x": 176,
+      "y": 130,
+      "width": 12,
+      "height": 18,
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1.1
+    },
+    {
+      "type": "rect",
+      "x": 272,
+      "y": 130,
+      "width": 12,
+      "height": 18,
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1.1
+    },
+    {
+      "type": "text",
+      "x": 168,
+      "y": 36,
+      "text": "Upper BB11 x2 arches + B5 x2 roof crossbars",
+      "size": 8,
+      "fill": "#167c80"
+    },
+    {
+      "type": "text",
+      "x": 114,
+      "y": 170,
+      "text": "Lower BB11 x2 rock sliders on CP3P x4 standoffs + PA2B x8 locks",
+      "size": 7.6,
+      "fill": "#d97724"
+    }
+  ]
+}

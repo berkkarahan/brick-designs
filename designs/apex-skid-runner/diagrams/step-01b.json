@@ -1,0 +1,95 @@
+{
+  "width": 225,
+  "height": 195,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 2,
+      "y": 2,
+      "width": 221,
+      "height": 191,
+      "rx": 8,
+      "fill": "#ffffff",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "badge",
+      "x": 10,
+      "y": 10,
+      "text": "1B | F57 (7X5) PIN HOLE MAP",
+      "fill": "#d97724",
+      "text_color": "#ffffff",
+      "size": 7.5
+    },
+    {
+      "type": "hole_grid",
+      "x": 38,
+      "y": 34,
+      "cols": 7,
+      "rows": 5,
+      "pitch": 18,
+      "border_only": true,
+      "frame_fill": "#cbe6e8",
+      "frame_stroke": "#167c80",
+      "x_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "y_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "highlights": [
+        {
+          "col": 0,
+          "row": 0,
+          "fill": "#d97724",
+          "stroke": "#183447"
+        },
+        {
+          "col": 6,
+          "row": 0,
+          "fill": "#d97724",
+          "stroke": "#183447"
+        },
+        {
+          "col": 0,
+          "row": 4,
+          "fill": "#d97724",
+          "stroke": "#183447"
+        },
+        {
+          "col": 6,
+          "row": 4,
+          "fill": "#d97724",
+          "stroke": "#183447"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 20,
+      "y": 173,
+      "text": "Orange = P2B pins at (0,0), (6,0), (0,4), (6,4)",
+      "size": 7.4,
+      "fill": "#183447"
+    },
+    {
+      "type": "text",
+      "x": 20,
+      "y": 185,
+      "text": "4 pins per pod x 4 pods = 16x P2B",
+      "size": 7.4,
+      "fill": "#647580"
+    }
+  ]
+}

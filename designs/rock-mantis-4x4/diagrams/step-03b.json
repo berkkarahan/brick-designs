@@ -1,0 +1,91 @@
+{
+  "width": 230,
+  "height": 185,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 1,
+      "y": 1,
+      "width": 228,
+      "height": 183,
+      "rx": 8,
+      "fill": "#ffffff",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1
+    },
+    {
+      "type": "badge",
+      "x": 10,
+      "y": 8,
+      "text": "3B - REAR F57 5x7 PORT MAP",
+      "fill": "#167c80",
+      "text_color": "#ffffff",
+      "size": 7.5,
+      "padding_x": 6,
+      "padding_y": 3
+    },
+    {
+      "type": "hole_grid",
+      "x": 68,
+      "y": 28,
+      "cols": 5,
+      "rows": 7,
+      "pitch": 14.5,
+      "border_only": true,
+      "frame_fill": "#e6edf1",
+      "frame_stroke": "#647580",
+      "x_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "y_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "highlights": [
+        {
+          "col": 2,
+          "row": 6,
+          "fill": "#167c80",
+          "stroke": "#183447"
+        },
+        {
+          "col": 0,
+          "row": 3,
+          "fill": "#d97724",
+          "stroke": "#183447"
+        },
+        {
+          "col": 4,
+          "row": 3,
+          "fill": "#d97724",
+          "stroke": "#183447"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 16,
+      "y": 162,
+      "text": "Teal (2,6): ASD4 pinion toward chassis",
+      "size": 7.2,
+      "fill": "#167c80"
+    },
+    {
+      "type": "text",
+      "x": 16,
+      "y": 175,
+      "text": "Orange (0,3)-(4,3): AX12 rear axle",
+      "size": 7.2,
+      "fill": "#d97724"
+    }
+  ]
+}

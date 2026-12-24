@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="180" viewBox="0 0 460 180">
+<rect x="1" y="1" width="458" height="178" rx="8" ry="8" fill="#ffffff" stroke="#d7e2e8" stroke-width="1"/>
+<rect x="10" y="8" width="220.6" height="13.5" rx="6.8" ry="6.8" fill="#167c80"/>
+<text x="16" y="17.4" font-family="sans-serif" font-weight="bold" font-size="7.5" fill="#ffffff">12 - WHITE 5x11 ROOF CANOPY + SLOPED HOOD ARMOR</text>
+<ellipse cx="91" cy="142" rx="23" ry="26" fill="#1f2933" stroke="#647580" stroke-width="1.2"/>
+<ellipse cx="86" cy="140" rx="23" ry="26" fill="#9aa8b2" stroke="#647580" stroke-width="1.2"/>
+<ellipse cx="86" cy="140" rx="12.88" ry="14.560000000000002" fill="#c9d2d8" stroke="#647580" stroke-width="1.0"/>
+<circle cx="86" cy="140" r="3.5" fill="#647580" stroke="#647580" stroke-width="0.8"/>
+<ellipse cx="379" cy="142" rx="23" ry="26" fill="#1f2933" stroke="#647580" stroke-width="1.2"/>
+<ellipse cx="374" cy="140" rx="23" ry="26" fill="#9aa8b2" stroke="#647580" stroke-width="1.2"/>
+<ellipse cx="374" cy="140" rx="12.88" ry="14.560000000000002" fill="#c9d2d8" stroke="#647580" stroke-width="1.0"/>
+<circle cx="374" cy="140" r="3.5" fill="#647580" stroke="#647580" stroke-width="0.8"/>
+<rect x="146" y="90" width="168" height="44" rx="5" ry="5" fill="#c9d2d8" stroke="#647580" stroke-width="1.1"/>
+<polyline points="128,102 178,52 282,52 332,102" fill="none" stroke="#9aa8b2" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="180,40 286,40 294,52 188,52" fill="#e4f1f2" stroke="#167c80" stroke-width="1.8"/>
+<polygon points="112,96 174,50 184,60 122,106" fill="#f5c799" stroke="#d97724" stroke-width="1.8"/>
+<line x1="234" y1="25" x2="234" y2="38" stroke="#167c80" stroke-width="1.8"/>
+<polygon points="234,38 237.0,31.0 231.0,31.0" fill="#167c80"/>
+<line x1="134" y1="50" x2="146" y2="66" stroke="#d97724" stroke-width="1.8"/>
+<polygon points="146,66 144.20000000000002,58.6 139.4,62.199999999999996" fill="#d97724"/>
+<text x="244" y="33" font-family="sans-serif" font-size="8" fill="#167c80">Roof PNL (P2B x4 corners)</text>
+<text x="30" y="45" font-family="sans-serif" font-size="8" fill="#d97724">Hood PNL on B2 x4 tabs</text>
+<text x="122" y="170" font-family="sans-serif" font-size="7.8" fill="#183447">Leave RX black dome window and BAT power switch accessible</text>
+</svg>

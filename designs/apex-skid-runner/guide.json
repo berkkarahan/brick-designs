@@ -1,0 +1,1657 @@
+{
+  "kicker": "APEX SKID-RUNNER / ILLUSTRATED 4X4 RC BUILD GUIDE",
+  "title": "Apex Skid-Runner",
+  "subtitle": "Zero-turning-radius 4x4 RC rally brawler with 4-corner parallelogram coil suspension, twin-U-joint half-shafts, and L/XL gear-equalized skid drive.",
+  "workflow_steps": "1. SORT & MEASURE PARTS -> 2. BUILD 13 VERIFIED STEPS -> 3. BENCH-TEST & CALIBRATE",
+  "footer_left": "Apex Skid-Runner | 100% Owned Stock Prototype (v1.0)",
+  "status": "prototype-needs-verification (340 pcs / 51 codes, 0 shortages)",
+  "hero_diagram": "diagrams/hero.json",
+  "hero_badge": "COMPLETED PROTOTYPE LAYOUT",
+  "hero_caption": "Schematic assembly overview; actual molded colors, cable lengths, and gear tooth counts follow your physical kits.",
+  "summary_highlights": {
+    "heading": "13 assembly steps | 340 owned pieces | 4x4 coil-sprung skid steer",
+    "text": "Visual cropped stock thumbnails | True-scale 1:1 A4 axle ruler | Exploded shaft sequences | Pin-hole coordinate maps | RC truth table"
+  },
+  "introduction": "Apex Skid-Runner pairs an 11L x 15L twin-H-frame skeleton with four independent coil-sprung wishbone corners and constant-articulation double-U-joint half-shafts. Left (L-motor, 2-stud G20L/G12L) and Right (XL-motor, 3-stud GRG/G12D overdrive) drivetrains equalize wheel RPM without steering knuckles.",
+  "how_to_read": "How to read diagrams: Muted gray shapes show previously built subassemblies; teal (#167c80) and warm orange (#d97724) highlight parts added in the active step. Arrows indicate insertion or motion direction, and (X, Y, Z) hole maps match 1L Technic stud spacing.",
+  "before_starting": [
+    "Sort all 340 pieces using Pages 2-6 and measure AXL (~7-8L), AXT (~6L), and AXS (~2-3L) against the 1:1 axle ruler.",
+    "Bench-test BAT, RX, RC, ML, MXL, LED, and EXT with user-supplied AA/AAA batteries before mechanical assembly, then switch BAT OFF."
+  ],
+  "verification_notes": [
+    "All 51 codes fit strictly within recorded owned stock (node tools/inventory.mjs check --strict exit 3: 0 shortages, 0 unmapped parts).",
+    "Gear tooth counts, motor RPM ratio, pin friction, and mixed-assortment axle lengths are inferred from kit photos and require physical verification.",
+    "Run skid-steer spin turns on smooth hard floors (tile/wood/laminate); high-pile carpet increases lateral rubber-tire scrub load.",
+    "Required household AA/AAA batteries for BAT and RC are not recorded in owned inventory."
+  ],
+  "disclaimer": "Prototype notice: Vector figures are schematic assembly aids, not CAD collision simulations. Never force a tight fit -- re-check axle lengths, bush thickness, and gear mesh spacing on the physical parts.",
+  "part_visuals": {
+    "F57": {
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.0,
+        0.0,
+        0.2,
+        0.27
+      ],
+      "label": "5x7 frame",
+      "note": "4 corner bevel pods"
+    },
+    "PNL": {
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.21,
+        0.0,
+        0.195,
+        0.415
+      ],
+      "label": "5x11 white panel",
+      "note": "Left/right canopy deck"
+    },
+    "FH11": {
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.43,
+        0.0,
+        0.205,
+        0.415
+      ],
+      "label": "5x11 H-frame",
+      "note": "Upper/lower center spine"
+    },
+    "B3": {
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.68,
+        0.0,
+        0.045,
+        0.115
+      ],
+      "label": "3L dark beam",
+      "note": "Bumper & battery brackets"
+    },
+    "B5": {
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.723,
+        0.0,
+        0.044,
+        0.192
+      ],
+      "label": "5L gray beam",
+      "note": "Upper camber & motor links"
+    },
+    "B7": {
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.768,
+        0.0,
+        0.044,
+        0.262
+      ],
+      "label": "7L lt-gray beam",
+      "note": "Battery rails & lamp bar"
+    },
+    "B9": {
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.814,
+        0.0,
+        0.044,
+        0.338
+      ],
+      "label": "9L dark beam",
+      "note": "Shock-tower strut braces"
+    },
+    "B11": {
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.862,
+        0.0,
+        0.044,
+        0.412
+      ],
+      "label": "11L lt-gray beam",
+      "note": "Front/rear crossmembers"
+    },
+    "B15": {
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.955,
+        0.0,
+        0.045,
+        0.558
+      ],
+      "label": "15L main rail",
+      "note": "Full-length main rails"
+    },
+    "BB11": {
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.072,
+        0.392,
+        0.346,
+        0.2
+      ],
+      "label": "11.5L bent beam",
+      "note": "Wrap bumpers & roll bars"
+    },
+    "CP2": {
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.03,
+        0.67,
+        0.052,
+        0.088
+      ],
+      "label": "2L perp conn",
+      "note": "Upper camber link hinges"
+    },
+    "CP3": {
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.112,
+        0.64,
+        0.056,
+        0.12
+      ],
+      "label": "3L 2-pin perp",
+      "note": "Center H-frame gussets"
+    },
+    "BT3": {
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.275,
+        0.64,
+        0.12,
+        0.12
+      ],
+      "label": "3x3 blue T-beam",
+      "note": "Double-shear shock towers"
+    },
+    "BL24": {
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.418,
+        0.605,
+        0.084,
+        0.155
+      ],
+      "label": "2x4 L-beam gray",
+      "note": "Lower swing-arm clevises"
+    },
+    "BL35": {
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.542,
+        0.568,
+        0.118,
+        0.192
+      ],
+      "label": "3x5 L-beam blk",
+      "note": "Vertical motor bulkheads"
+    },
+    "ASO": {
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.705,
+        0.532,
+        0.207,
+        0.043
+      ],
+      "label": "Stop axle ~5.5L",
+      "note": "Outboard wheel stub shaft"
+    },
+    "ASW": {
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.722,
+        0.592,
+        0.19,
+        0.04
+      ],
+      "label": "White stop ~5L",
+      "note": "Left & right motor shafts"
+    },
+    "ASD": {
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.758,
+        0.65,
+        0.154,
+        0.042
+      ],
+      "label": "Dark stop ~4L",
+      "note": "Lower arm hinge pivots"
+    },
+    "BLG": {
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.062,
+        0.905,
+        0.05,
+        0.048
+      ],
+      "label": "Lt-gray bush",
+      "note": "Hub, gear & hinge collars"
+    },
+    "P2G": {
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.165,
+        0.868,
+        0.045,
+        0.084
+      ],
+      "label": "2L gray pin",
+      "note": "Shock & camber pivots"
+    },
+    "P2B": {
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.248,
+        0.868,
+        0.044,
+        0.084
+      ],
+      "label": "2L black pin",
+      "note": "Main rail & motor pins"
+    },
+    "PA2": {
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.338,
+        0.865,
+        0.042,
+        0.085
+      ],
+      "label": "2L axle-pin",
+      "note": "Upper hinge & arch mounts"
+    },
+    "P3B": {
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.43,
+        0.832,
+        0.048,
+        0.12
+      ],
+      "label": "3L black pin",
+      "note": "Double-shear frame pins"
+    },
+    "AXT": {
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.6,
+        0.752,
+        0.395,
+        0.243
+      ],
+      "label": "Output axle ~6L",
+      "note": "Measure 4x ~6L (48 mm)"
+    },
+    "GRG": {
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.002,
+        0.296,
+        0.136,
+        0.066
+      ],
+      "label": "Large gear ~36T",
+      "note": "Right XL-motor step-up"
+    },
+    "G20L": {
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.462,
+        0.298,
+        0.06,
+        0.03
+      ],
+      "label": "Lt-gray ~20T",
+      "note": "Left L-motor primary"
+    },
+    "G20T": {
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.582,
+        0.298,
+        0.063,
+        0.03
+      ],
+      "label": "Tan bevel ~20T",
+      "note": "4x corner bevel outputs"
+    },
+    "G12L": {
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.462,
+        0.342,
+        0.058,
+        0.025
+      ],
+      "label": "Lt-gray ~12T",
+      "note": "Left shaft driven gear"
+    },
+    "G12D": {
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.52,
+        0.342,
+        0.058,
+        0.025
+      ],
+      "label": "Dk-gray ~12T",
+      "note": "Right shaft driven gear"
+    },
+    "G12T": {
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.578,
+        0.342,
+        0.057,
+        0.025
+      ],
+      "label": "Tan bevel ~12T",
+      "note": "4x corner bevel drivers"
+    },
+    "SA": {
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.405,
+        0.392,
+        0.185,
+        0.052
+      ],
+      "label": "Wishbone arm",
+      "note": "1 lower arm per corner"
+    },
+    "SHY": {
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.55,
+        0.383,
+        0.138,
+        0.061
+      ],
+      "label": "Yellow shock",
+      "note": "Front FL & FR springs"
+    },
+    "SHR": {
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.65,
+        0.388,
+        0.136,
+        0.056
+      ],
+      "label": "Red coil shock",
+      "note": "Rear RL & RR springs"
+    },
+    "BF": {
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.932,
+        0.388,
+        0.056,
+        0.029
+      ],
+      "label": "Full bush (1L)",
+      "note": "Corner bevel spacers"
+    },
+    "BH": {
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.938,
+        0.432,
+        0.048,
+        0.021
+      ],
+      "label": "Half bush (0.5L)",
+      "note": "Fine bevel lash shims"
+    },
+    "CS2": {
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.215,
+        0.472,
+        0.077,
+        0.041
+      ],
+      "label": "2-hole short",
+      "note": "Receiver & lamp clips"
+    },
+    "CH": {
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.87,
+        0.518,
+        0.12,
+        0.053
+      ],
+      "label": "H-hub upright",
+      "note": "Outboard hub carriers"
+    },
+    "PRD": {
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.005,
+        0.542,
+        0.125,
+        0.041
+      ],
+      "label": "Red quick pin",
+      "note": "White canopy armor pins"
+    },
+    "PBL": {
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.143,
+        0.544,
+        0.11,
+        0.04
+      ],
+      "label": "Blue clip pin",
+      "note": "Receiver & wire clips"
+    },
+    "PBK": {
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.256,
+        0.548,
+        0.102,
+        0.036
+      ],
+      "label": "Black spare pin",
+      "note": "Clevis, deck & bumpers"
+    },
+    "WHL": {
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.175,
+        0.602,
+        0.193,
+        0.09
+      ],
+      "label": "Road wheel/tire",
+      "note": "4 driven rally wheels"
+    },
+    "UJ": {
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.578,
+        0.612,
+        0.082,
+        0.064
+      ],
+      "label": "3L U-joint",
+      "note": "8 half-shaft + 2 center"
+    },
+    "AXL": {
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.662,
+        0.612,
+        0.335,
+        0.1
+      ],
+      "label": "Drive axle ~7-8L",
+      "note": "Measure 4x ~7-8L shafts"
+    },
+    "AXS": {
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.662,
+        0.648,
+        0.175,
+        0.064
+      ],
+      "label": "Short axle ~2-3L",
+      "note": "4x inner-to-outer UJ"
+    },
+    "MXL": {
+      "src": "inventory/sources/motor-kit.png",
+      "crop": [
+        0.002,
+        0.292,
+        0.226,
+        0.126
+      ],
+      "label": "XL drive motor",
+      "note": "Right side (geared up)"
+    },
+    "ML": {
+      "src": "inventory/sources/motor-kit.png",
+      "crop": [
+        0.238,
+        0.358,
+        0.217,
+        0.13
+      ],
+      "label": "L drive motor",
+      "note": "Left side drivetrain"
+    },
+    "BAT": {
+      "src": "inventory/sources/motor-kit.png",
+      "crop": [
+        0.602,
+        0.432,
+        0.383,
+        0.132
+      ],
+      "label": "Battery box",
+      "note": "Centerline power pack"
+    },
+    "RX": {
+      "src": "inventory/sources/motor-kit.png",
+      "crop": [
+        0.215,
+        0.485,
+        0.23,
+        0.107
+      ],
+      "label": "2-Ch receiver",
+      "note": "Ch A Left / Ch B Right"
+    },
+    "RC": {
+      "src": "inventory/sources/motor-kit.png",
+      "crop": [
+        0.002,
+        0.592,
+        0.356,
+        0.15
+      ],
+      "label": "Dial RC remote",
+      "note": "Dual skid-steer control"
+    },
+    "EXT": {
+      "src": "inventory/sources/motor-kit.png",
+      "crop": [
+        0.452,
+        0.395,
+        0.138,
+        0.1
+      ],
+      "label": "Extension lead",
+      "note": "Front LED harness bridge"
+    },
+    "LED": {
+      "src": "inventory/sources/motor-kit.png",
+      "crop": [
+        0.372,
+        0.632,
+        0.343,
+        0.11
+      ],
+      "label": "Twin LED lamps",
+      "note": "Front rally light bar"
+    }
+  },
+  "part_groups": [
+    {
+      "title": "1. Chassis frames, armor panels & liftarm beams (65 pcs)",
+      "subtitle": "Core structural skeleton from the beam/frame and spare-parts kits.",
+      "codes": [
+        "F57",
+        "FH11",
+        "PNL",
+        "B15",
+        "B11",
+        "B9",
+        "B7",
+        "B5",
+        "B3",
+        "BB11",
+        "BT3",
+        "BL35",
+        "BL24"
+      ],
+      "note": "Count holes on F57 (5x7), FH11 (5x11), and PNL (5x11) before pinning; straight beams follow 1L = 8 mm pitch."
+    },
+    {
+      "title": "2. Suspension, wheels, connectors & equalized gears (54 pcs)",
+      "subtitle": "4-corner parallelogram suspension hardware, 10x U-joints, rally tires, and bevel/spur gears.",
+      "codes": [
+        "SA",
+        "SHY",
+        "SHR",
+        "CH",
+        "UJ",
+        "WHL",
+        "CP3",
+        "CP2",
+        "CS2",
+        "GRG",
+        "G20L",
+        "G12L",
+        "G12D",
+        "G20T",
+        "G12T"
+      ],
+      "note": "Keep WHL as complete wheel-and-tire assemblies. Count gear teeth physically to confirm smooth 2-stud (Left) and 3-stud (Right) meshes."
+    },
+    {
+      "title": "3. Motors, RC electronics, twin LEDs & extension harness (7 pcs)",
+      "subtitle": "Dual-channel skid-steer power, propulsion, and front rally lighting.",
+      "codes": [
+        "ML",
+        "MXL",
+        "BAT",
+        "RX",
+        "RC",
+        "LED",
+        "EXT"
+      ],
+      "warning": "Pre-build bench test: Before Step 01, load user-supplied batteries into BAT and RC (not owned in stock), plug ML and MXL into RX Ch A and Ch B, verify independent forward/reverse control and LED illumination, then switch BAT OFF."
+    },
+    {
+      "title": "4. Stopped axles, measured assortment shafts & bushes (56 pcs)",
+      "subtitle": "Separate stopped axles first, then measure AXL, AXT, and AXS against the 1:1 ruler below.",
+      "codes": [
+        "ASO",
+        "ASW",
+        "ASD",
+        "AXL",
+        "AXT",
+        "AXS",
+        "BF",
+        "BH",
+        "BLG"
+      ],
+      "axle_ruler": [
+        {
+          "code": "AXS",
+          "length_l": 3,
+          "quantity": 4,
+          "label": "AXS  ~2-3L half-shaft coupler (24 mm shown)"
+        },
+        {
+          "code": "ASD",
+          "length_l": 4,
+          "quantity": 4,
+          "label": "ASD  ~4L dark-gray stop axle (32 mm)"
+        },
+        {
+          "code": "ASW",
+          "length_l": 5,
+          "quantity": 2,
+          "label": "ASW  ~5L white stop axle (40 mm)"
+        },
+        {
+          "code": "ASO",
+          "length_l": 6,
+          "quantity": 4,
+          "label": "ASO  ~5.5L black offset-stop stub (~44 mm)"
+        },
+        {
+          "code": "AXT",
+          "length_l": 6,
+          "quantity": 4,
+          "label": "AXT  ~6L transverse bevel output (48 mm)"
+        },
+        {
+          "code": "AXL",
+          "length_l": 8,
+          "quantity": 4,
+          "label": "AXL  ~7-8L longitudinal shaft (64 mm shown)"
+        }
+      ],
+      "warning": "Print this page at 100% actual size (do not select Fit to Page) to measure mixed-assortment axles directly on paper."
+    },
+    {
+      "title": "5. Structural pins, low-friction pivots & quick-release clips (158 pcs)",
+      "subtitle": "Sort 2L/3L structural black pins separately from gray P2G suspension pivot pins and red/blue clips.",
+      "codes": [
+        "P2B",
+        "PBK",
+        "P3B",
+        "P2G",
+        "PA2",
+        "PRD",
+        "PBL"
+      ],
+      "note": "Test P2G gray 2L pins in a beam hole before Step 07 to confirm low-friction rotation for the shock eyes and upper camber arms."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Assemble four corner gearbox pods and 15L rails",
+      "summary": "Lay out FL, RL, FR, and RR 5x7 frames and tie them longitudinally with four 15L main beams.",
+      "parts": [
+        {
+          "code": "F57",
+          "quantity": 4
+        },
+        {
+          "code": "B15",
+          "quantity": 4
+        },
+        {
+          "code": "P2B",
+          "quantity": 16
+        }
+      ],
+      "diagrams": [
+        {
+          "diagram": "diagrams/step-01a.json",
+          "caption": "Four F57 corner pods bridged across a 1-stud X=7 center seam by four B15 rails."
+        },
+        {
+          "diagram": "diagrams/step-01b.json",
+          "caption": "Vertical corner pin positions (0,0), (6,0), (0,4), and (6,4) on each 7x5 pod."
+        }
+      ],
+      "instructions": [
+        "Place two F57 frames on the Left side (Y=0..4) at X=0..6 (Front-Left) and X=8..14 (Rear-Left), leaving a 1-stud gap at X=7.",
+        "Mirror two F57 frames on the Right side (Y=6..10) at X=0..6 (Front-Right) and X=8..14 (Rear-Right), leaving a 1-stud centerline gap at Y=5.",
+        "Insert 16x P2B black 2L pins upward/downward into corner holes (0,0), (6,0), (0,4), and (6,4) across the four pods.",
+        "Press two B15 15L rails along the Left girder (Y=0 bottom outer and Y=4 top inner) and two B15 rails along the Right girder (Y=6 top inner and Y=10 bottom outer)."
+      ],
+      "check": "Left and right 15L box girders sit flat and parallel with a crisp 1-stud gap at X=7 between front and rear F57 pods."
+    },
+    {
+      "title": "Bridge twin girders with 5x11 H-frames and 11L bars",
+      "summary": "Lock the Left and Right pods into a rigid 11L x 15L chassis core using FH11 center H-frames, CP3 gussets, and B11 end bars.",
+      "parts": [
+        {
+          "code": "FH11",
+          "quantity": 2
+        },
+        {
+          "code": "B11",
+          "quantity": 4
+        },
+        {
+          "code": "CP3",
+          "quantity": 4
+        },
+        {
+          "code": "P3B",
+          "quantity": 12
+        },
+        {
+          "code": "P2B",
+          "quantity": 8
+        }
+      ],
+      "diagrams": [
+        {
+          "diagram": "diagrams/step-02a.json",
+          "caption": "Transverse FH11 center spines (X=5..9) and B11 end crossmembers (X=0 and X=14)."
+        },
+        {
+          "diagram": "diagrams/step-02b.json",
+          "caption": "FH11 pin intersections: P3B double-shear ties (orange) and CP3 gussets (teal)."
+        }
+      ],
+      "instructions": [
+        "Position one FH11 5x11 open H-frame underneath the center seam (spanning Y=0..10 across X=5..9) and pin it into all four F57 pods using 4x P3B long pins at (X=6/8, Y=1/9).",
+        "Attach 4x CP3 perpendicular 2-pin gussets along the inner Y=4 and Y=6 walls at X=5 and X=9 to brace vertical shear across the center bay.",
+        "Cap the upper center seam (Y=0..10, X=5..9) with the second FH11 H-frame and secure with 4x P3B pins.",
+        "Tie the front nose (X=0) and rear tail (X=14) across Y=0..10 using 4x B11 11L crossmembers (upper and lower pairs) fastened with 8x P2B pins and 4x P3B corner pins."
+      ],
+      "check": "Twist the 11L x 15L chassis gently by hand: it should feel box-rigid with the Y=5 center channel and all four F57 windows completely unobstructed."
+    },
+    {
+      "title": "Install drive shafts, inline U-joints & bevel drives",
+      "summary": "Build Left (Y=2) and Right (Y=8) longitudinal shafts coupled at X=7 by UJs, meshing 90-deg G12T -> G20T bevel pairs in all four pods.",
+      "parts": [
+        {
+          "code": "AXL",
+          "quantity": 4
+        },
+        {
+          "code": "AXT",
+          "quantity": 4
+        },
+        {
+          "code": "UJ",
+          "quantity": 2
+        },
+        {
+          "code": "G12T",
+          "quantity": 4
+        },
+        {
+          "code": "G20T",
+          "quantity": 4
+        },
+        {
+          "code": "BF",
+          "quantity": 8
+        },
+        {
+          "code": "BH",
+          "quantity": 8
+        }
+      ],
+      "axle_sequence": {
+        "from_label": "FRONT WALL (X=0)",
+        "to_label": "CENTER UJ (X=7)",
+        "items": [
+          {
+            "index": 1,
+            "code": "AXL",
+            "role": "~7-8L shaft"
+          },
+          {
+            "index": 2,
+            "code": "BH",
+            "role": "0.5L shim"
+          },
+          {
+            "index": 3,
+            "code": "G12T",
+            "role": "bevel driver"
+          },
+          {
+            "index": 4,
+            "code": "BF",
+            "role": "1L spacer"
+          },
+          {
+            "index": 5,
+            "code": "UJ",
+            "role": "X=7 coupler"
+          }
+        ]
+      },
+      "diagram": "diagrams/step-03.json",
+      "callout": "Chirality rule: Fit G20T on the FRONT side of FL and RL AXT axles (Left) and on the FRONT side of FR and RR AXT axles (Right) so same-side wheels spin together.",
+      "instructions": [
+        "Slide 2x Left AXL (~7-8L) shafts along midline Y=2 through FL and RL F57 walls, joining their inner tips at X=7 inside 1x UJ. Repeat along Y=8 on the Right with 2x AXL + 1x UJ.",
+        "On each AXL inside its F57 window (X=2 front, X=12 rear), fit 1x BH shim, 1x G12T small tan bevel driver, and 1x BF full bush.",
+        "Pass 4x AXT (~6L) transverse shafts through the F57 side walls at X=2 (FL, FR) and X=12 (RL, RR) with 1L protruding outboard; mesh 1x G20T tan bevel gear against each G12T and lock with 1x BF + 1x BH per corner."
+      ],
+      "check": "Spin the Left longitudinal shaft by hand: both FL and RL AXT stubs rotate smoothly in the same direction. Repeat for FR and RR on the Right."
+    },
+    {
+      "title": "Mount Left L-motor and 2-stud primary gear stage",
+      "summary": "Erect the Left BL35 motor bulkhead and mesh ML (motor-l-looking) via G20L -> G12L onto the Front-Left longitudinal shaft.",
+      "parts": [
+        {
+          "code": "ML",
+          "quantity": 1
+        },
+        {
+          "code": "BL35",
+          "quantity": 2
+        },
+        {
+          "code": "B5",
+          "quantity": 1
+        },
+        {
+          "code": "ASW",
+          "quantity": 1
+        },
+        {
+          "code": "G20L",
+          "quantity": 1
+        },
+        {
+          "code": "G12L",
+          "quantity": 1
+        },
+        {
+          "code": "BLG",
+          "quantity": 2
+        },
+        {
+          "code": "P3B",
+          "quantity": 4
+        },
+        {
+          "code": "P2B",
+          "quantity": 4
+        }
+      ],
+      "diagrams": [
+        {
+          "diagram": "diagrams/step-04a.json",
+          "caption": "Left ML motor mounted 2 studs above AXL driving G20L (~20T) -> G12L (~12T)."
+        },
+        {
+          "diagram": "diagrams/step-04b.json",
+          "caption": "Left BL35 plate hole coordinates: AXL at (Y2, Z0), ML output at (Y2, Z2)."
+        }
+      ],
+      "instructions": [
+        "Pin 2x BL35 black 3x5 L-beams vertically onto the Left center spine at X=5..6 using 4x P3B long pins so their vertical holes align over Y=1..3.",
+        "Slide the Front-Left AXL shaft 2 studs forward, place G12L (~12T light-gray gear) and 1x BLG bush into the rear bay of Front-Left F57 at X=5, then push AXL back into the center UJ coupler.",
+        "Pin ML (motor-l-looking) facing forward onto the BL35 plate at Z=2 (2 studs above AXL) with 2x P2B pins, and brace the rear of ML with 1x B5 strap and 2x P2B pins.",
+        "Insert 1x ASW white stopped axle into ML, slide on G20L (~20T light-gray gear) to mesh cleanly with G12L below, and retain with 1x BLG bush."
+      ],
+      "check": "G20L and G12L mesh smoothly on the 2-stud vertical spacing with slight backlash and zero rubbing against the F57 frame."
+    },
+    {
+      "title": "Mount Right XL-motor and 3-stud speed overdrive",
+      "summary": "Erect the Right BL35 bulkhead and gear up the slower, higher-torque MXL (motor-xl-looking) via GRG -> G12D on a 3-stud spacing to match Left wheel RPM.",
+      "parts": [
+        {
+          "code": "MXL",
+          "quantity": 1
+        },
+        {
+          "code": "BL35",
+          "quantity": 2
+        },
+        {
+          "code": "B5",
+          "quantity": 1
+        },
+        {
+          "code": "ASW",
+          "quantity": 1
+        },
+        {
+          "code": "GRG",
+          "quantity": 1
+        },
+        {
+          "code": "G12D",
+          "quantity": 1
+        },
+        {
+          "code": "BLG",
+          "quantity": 2
+        },
+        {
+          "code": "P3B",
+          "quantity": 4
+        },
+        {
+          "code": "P2B",
+          "quantity": 4
+        }
+      ],
+      "diagrams": [
+        {
+          "diagram": "diagrams/step-05a.json",
+          "caption": "Right MXL motor at Z=3 driving GRG (~36T) -> G12D (~12T) ~3.0x shaft overdrive."
+        },
+        {
+          "diagram": "diagrams/step-05b.json",
+          "caption": "Right BL35 plate hole coordinates: AXL at (Y8, Z0), MXL output at (Y8, Z3)."
+        }
+      ],
+      "instructions": [
+        "Pin 2x BL35 black 3x5 L-beams vertically onto the Right center spine at X=5..6 using 4x P3B long pins aligned over Y=7..9.",
+        "Slide the Front-Right AXL shaft 2 studs forward, drop G12D (~12T dark-gray gear) and 1x BLG bush at X=5 inside Front-Right F57, and push AXL back into the Right center UJ.",
+        "Mount MXL (motor-xl-looking) facing forward at Z=3 (3 studs above AXL) with 2x P2B front pins and 1x B5 rear cradle strap + 2x P2B pins.",
+        "Insert 1x ASW white stopped axle into MXL, fit GRG (large black ~36T gear) meshing with G12D below, and lock with 1x BLG bush."
+      ],
+      "check": "Verify GRG clears the lower chassis rails cleanly and turns G12D + both Right corner outputs without tight spots."
+    },
+    {
+      "title": "Attach lower clevises and four SA swing wishbones",
+      "summary": "Build double-shear BL24 lower hinge brackets under all four corners and pivot each SA wishbone on a stopped ASD shaft.",
+      "parts": [
+        {
+          "code": "BL24",
+          "quantity": 8
+        },
+        {
+          "code": "SA",
+          "quantity": 4
+        },
+        {
+          "code": "ASD",
+          "quantity": 4
+        },
+        {
+          "code": "BLG",
+          "quantity": 4
+        },
+        {
+          "code": "PBK",
+          "quantity": 16
+        }
+      ],
+      "diagram": "diagrams/step-06.json",
+      "instructions": [
+        "At Front-Left (X=1 and X=3) and Rear-Left (X=11 and X=13), pin pairs of BL24 2x4 L-beams downward along the outer Y=0 rail using 8x PBK black pins (2 pins per bracket).",
+        "Repeat along the outer Y=10 Right rail at X=1, X=3, X=11, and X=13 using the remaining 4x BL24 brackets and 8x PBK pins.",
+        "Place the inboard double barrel of 1x SA suspension wishbone inside each BL24 clevis pair so the wishbone extends straight outward under the AXT output shaft.",
+        "Slide 1x ASD (~4L dark-gray stopped axle) longitudinally through each clevis + SA hinge and cap the tip with 1x BLG bush."
+      ],
+      "check": "Lift and drop all four SA wishbones: each arm must swing freely through a clean vertical arc with zero fore-aft slop."
+    },
+    {
+      "title": "Install upper B5 camber links and CH wheel uprights",
+      "summary": "Complete all four independent parallelogram suspension corners by linking B5 upper arms and CH hub uprights with low-friction P2G pins.",
+      "parts": [
+        {
+          "code": "CP2",
+          "quantity": 8
+        },
+        {
+          "code": "PA2",
+          "quantity": 8
+        },
+        {
+          "code": "B5",
+          "quantity": 4
+        },
+        {
+          "code": "CH",
+          "quantity": 4
+        },
+        {
+          "code": "P2G",
+          "quantity": 8
+        },
+        {
+          "code": "P3B",
+          "quantity": 4
+        }
+      ],
+      "diagram": "diagrams/step-07.json",
+      "instructions": [
+        "Mount 2x CP2 2L perpendicular connectors above each corner's AXT shaft (at X=1 & X=3 front; X=11 & X=13 rear) using 8x PA2 black axle-pins.",
+        "Hinge the inboard end of 1x B5 5-hole gray camber link to each corner's upper CP2 pair using 1x P2G gray low-friction pivot pin (4x B5 and 4x P2G total).",
+        "At the outboard end of each SA lower wishbone, hinge the bottom barrel of 1x CH H-shaped wheel upright using 1x P3B 3L pin spanning both wishbone ears.",
+        "Connect the outboard end of each B5 upper link to the top barrel of CH with 1x P2G gray pivot pin so CH stays nearly vertical throughout travel."
+      ],
+      "check": "Cycle all four CH uprights up and down: every parallelogram linkage must move smoothly without binding, keeping CH's center hole aligned with AXT."
+    },
+    {
+      "title": "Build braced BT3 shock towers and SHY/SHR shocks",
+      "summary": "Erect cross-braced blue T-beam shock towers at X=2 and X=12 and fit yellow front springs (SHY x2) and red rear springs (SHR x2).",
+      "parts": [
+        {
+          "code": "BT3",
+          "quantity": 8
+        },
+        {
+          "code": "B9",
+          "quantity": 4
+        },
+        {
+          "code": "SHY",
+          "quantity": 2
+        },
+        {
+          "code": "SHR",
+          "quantity": 2
+        },
+        {
+          "code": "P3B",
+          "quantity": 8
+        },
+        {
+          "code": "P2B",
+          "quantity": 8
+        },
+        {
+          "code": "P2G",
+          "quantity": 8
+        }
+      ],
+      "diagram": "diagrams/step-08.json",
+      "instructions": [
+        "Pin paired double-shear BT3 blue 3x3 T-beams upright at all four corners (X=2 front FL/FR, X=12 rear RL/RR, set at Y=1 and Y=9) using 8x P3B long pins.",
+        "Brace Left-to-Right across the Front shock towers (X=2, Y=1..9) with 2x B9 9-hole dark-gray strut bars and 4x P2B pins. Repeat across the Rear towers (X=12) with 2x B9 and 4x P2B.",
+        "Pin the upper eyes of 2x SHY yellow coil shocks inside the Front-Left and Front-Right BT3 tower forks using 2x P2G gray pins, and pin their lower eyes into the mid-span hole of each front SA wishbone with 2x P2G pins.",
+        "Pin 2x SHR red coil shocks between the Rear-Left and Rear-Right BT3 tower forks and rear SA mid-span holes using 4x P2G gray pins."
+      ],
+      "check": "Press down on the center of the chassis and release: all four corners should compress smoothly and rebound evenly to ride height."
+    },
+    {
+      "title": "Assemble twin-U-joint half-shafts and WHL wheels",
+      "summary": "Couple inner and outer UJ universal joints across all four suspension arms and install ASO wheel stub axles with WHL road tires.",
+      "parts": [
+        {
+          "code": "UJ",
+          "quantity": 8
+        },
+        {
+          "code": "AXS",
+          "quantity": 4
+        },
+        {
+          "code": "ASO",
+          "quantity": 4
+        },
+        {
+          "code": "BLG",
+          "quantity": 8
+        },
+        {
+          "code": "WHL",
+          "quantity": 4
+        }
+      ],
+      "axle_sequence": {
+        "from_label": "GEARBOX STUB (INBOARD)",
+        "to_label": "WHEEL TIRE (OUTBOARD)",
+        "items": [
+          {
+            "index": 1,
+            "code": "AXT",
+            "role": "prior stub"
+          },
+          {
+            "index": 2,
+            "code": "UJ",
+            "role": "inner joint"
+          },
+          {
+            "index": 3,
+            "code": "AXS",
+            "role": "~2-3L link"
+          },
+          {
+            "index": 4,
+            "code": "UJ",
+            "role": "outer joint"
+          },
+          {
+            "index": 5,
+            "code": "BLG",
+            "role": "inner collar"
+          },
+          {
+            "index": 6,
+            "code": "CH",
+            "role": "upright hole"
+          },
+          {
+            "index": 7,
+            "code": "BLG",
+            "role": "outer collar"
+          },
+          {
+            "index": 8,
+            "code": "WHL",
+            "role": "wheel + ASO"
+          }
+        ]
+      },
+      "diagram": "diagrams/step-09.json",
+      "instructions": [
+        "Press 1x inner UJ universal joint onto each corner's protruding 1L AXT gearbox output stub (4x inner UJ).",
+        "Insert 1x AXS (~2-3L short axle) into the outer socket of each inner UJ, then press 1x outer UJ onto the outboard end of AXS (4x AXS + 4x outer UJ).",
+        "Slide 1x ASO (~5.5L offset-stop black axle) from outside through each WHL road wheel hub and 1x outer BLG bush collar.",
+        "Pass ASO inward through the central hole of the CH upright and 1x inner BLG bush collar, seating its inner cross-tip firmly into the outer UJ socket."
+      ],
+      "check": "Compress each wheel vertically through full shock stroke while rotating WHL by hand: AXS must stay engaged in both UJs and ASO must spin freely in CH without rubbing."
+    },
+    {
+      "title": "Install centerline battery (BAT) and receiver (RX)",
+      "summary": "Mount BAT over X=4..11 and RX over X=1..3 along the upper centerline for neutral 50/50 left-right skid weight distribution.",
+      "parts": [
+        {
+          "code": "BAT",
+          "quantity": 1
+        },
+        {
+          "code": "RX",
+          "quantity": 1
+        },
+        {
+          "code": "B7",
+          "quantity": 2
+        },
+        {
+          "code": "B3",
+          "quantity": 2
+        },
+        {
+          "code": "B5",
+          "quantity": 2
+        },
+        {
+          "code": "CS2",
+          "quantity": 2
+        },
+        {
+          "code": "PBL",
+          "quantity": 4
+        },
+        {
+          "code": "P3B",
+          "quantity": 4
+        },
+        {
+          "code": "PBK",
+          "quantity": 8
+        }
+      ],
+      "diagram": "diagrams/step-10.json",
+      "instructions": [
+        "Pin 2x B7 7-hole beams longitudinally along the upper center spine (X=4..10 at Y=3 and Y=7) using 4x PBK black pins.",
+        "Set BAT (large battery box, switched OFF) onto the B7 rails and lock its front and rear Technic mounting ears at X=4 and X=11 with 2x B3 cross brackets and 4x P3B long pins.",
+        "Forward of BAT (X=1..3), pin 2x B5 transverse cradle bars across the upper rails using 4x PBK pins.",
+        "Seat RX (receiver-looking) centered on the forward cradle with its black sensor dome facing upward, securing its flanks with 2x CS2 clips and 4x PBL blue pins."
+      ],
+      "check": "BAT and RX sit low and centered with zero lateral overhang; the BAT power switch and RX black dome remain fully accessible from above."
+    },
+    {
+      "title": "Fit wrap-around BB11 bumpers and twin LED lamps",
+      "summary": "Add impact-absorbing front and rear double-bent bumpers and seat both LED capsules into the front B7 rally lamp bar.",
+      "parts": [
+        {
+          "code": "BB11",
+          "quantity": 4
+        },
+        {
+          "code": "B3",
+          "quantity": 4
+        },
+        {
+          "code": "B7",
+          "quantity": 1
+        },
+        {
+          "code": "CS2",
+          "quantity": 2
+        },
+        {
+          "code": "PA2",
+          "quantity": 2
+        },
+        {
+          "code": "BLG",
+          "quantity": 2
+        },
+        {
+          "code": "LED",
+          "quantity": 1
+        },
+        {
+          "code": "PBK",
+          "quantity": 10
+        },
+        {
+          "code": "P3B",
+          "quantity": 4
+        }
+      ],
+      "diagram": "diagrams/step-11.json",
+      "instructions": [
+        "Pin 2x B3 forward standoffs onto the front X=0 crossmembers at Y=3 and Y=7 using 4x PBK pins, then mount 2x stacked BB11 double-bent bumper bars with 2x P3B pins so their angled wings sweep back around the front wheels.",
+        "Pin 1x B7 light bar across the upper front standoffs (Y=2..8) with 2x PBK pins, fit 2x CS2 + 2x PA2 + 2x BLG lamp bezels at Y=3 and Y=7, and push-fit both capsules of LED (led-pair) facing forward.",
+        "Route the LED cable backward along the Y=5 center spine channel clear of the front gears.",
+        "Mirror the rear skid bumper at X=14 using 2x B3 standoffs (4x PBK pins) and 2x stacked BB11 bent bars (2x P3B pins) sweeping forward toward the rear wheel arches."
+      ],
+      "check": "Compress front and rear wheels fully while steering/spinning tires by hand: tires must clear the swept BB11 bumper wings at full bump."
+    },
+    {
+      "title": "Fit white PNL armor deck, roll arches, EXT and RC",
+      "summary": "Pin the twin 5x11 white canopy panels with quick-release red pins, add BB11 roof arches, clip the EXT lead, and prepare RC.",
+      "parts": [
+        {
+          "code": "PNL",
+          "quantity": 2
+        },
+        {
+          "code": "BB11",
+          "quantity": 2
+        },
+        {
+          "code": "B3",
+          "quantity": 2
+        },
+        {
+          "code": "EXT",
+          "quantity": 1
+        },
+        {
+          "code": "RC",
+          "quantity": 1
+        },
+        {
+          "code": "PRD",
+          "quantity": 8
+        },
+        {
+          "code": "PA2",
+          "quantity": 4
+        },
+        {
+          "code": "PBL",
+          "quantity": 2
+        }
+      ],
+      "diagram": "diagrams/step-12.json",
+      "instructions": [
+        "Connect EXT (extension-lead) to the LED harness plug along the Y=5 center channel and retain cable slack under 2x B3 cable-tidy clips pinned with 2x PBL blue pins.",
+        "Lay Left PNL (5x11 white panel) over Y=0..4, X=2..12 and Right PNL over Y=6..10, X=2..12, pinning all 8 panel corners into the front/rear shock-tower frames with 8x PRD quick-release red pins.",
+        "Anchor 2x BB11 dark-gray roll-cage arches longitudinally along the outer left and right roof rails using 4x PA2 axle-pins into the shock-tower tops.",
+        "Place RC (remote-dial transmitter) beside the completed vehicle ready for battery installation and Step 13 channel calibration."
+      ],
+      "check": "The Y=5 center slot leaves the RX dome and BAT switch uncovered, and pulling 4x PRD red pins releases either PNL armor panel in seconds."
+    },
+    {
+      "title": "Wire RC channels, bench-test & calibrate tracking",
+      "summary": "Connect ML, MXL, LED+EXT, RX, and BAT with power OFF, verify wheel directions off the ground, and test straight-line tracking.",
+      "parts": [],
+      "diagram": "diagrams/step-13.json",
+      "callout": "Keep BAT OFF while wiring. User-supplied AA/AAA cells for BAT and RC are not in owned stock -- check molded (+/-) polarity markings.",
+      "instructions": [
+        "With BAT switched OFF, load fresh batteries into BAT and RC, then plug RX's main power lead into BAT.",
+        "Plug Left motor ML into RX Channel A (Left control) and Right motor MXL into RX Channel B (Right control).",
+        "Stack the EXT + LED plug onto BAT (or RX light output) and tuck slack under the B3 clips clear of GRG, G20L, and center UJs.",
+        "Lift all 4 WHL tires clear of the table, switch ON BAT and RC, verify the Truth Table below, then test straight tracking on a hard floor."
+      ],
+      "table": {
+        "title": "SKID-STEER CONTROL & MOTION TRUTH TABLE",
+        "headers": [
+          "Desired Maneuver",
+          "Ch A (Left ML)",
+          "Ch B (Right MXL)",
+          "Vehicle Response"
+        ],
+        "rows": [
+          [
+            "Straight Sprint",
+            "Forward (+)",
+            "Forward (+)",
+            "All 4 wheels drive forward at matched RPM"
+          ],
+          [
+            "Straight Reverse",
+            "Reverse (-)",
+            "Reverse (-)",
+            "All 4 wheels drive backward straight"
+          ],
+          [
+            "Zero-Radius Spin Left",
+            "Reverse (-)",
+            "Forward (+)",
+            "Spins counter-clockwise on its own center"
+          ],
+          [
+            "Zero-Radius Spin Right",
+            "Forward (+)",
+            "Reverse (-)",
+            "Spins clockwise on its own center"
+          ],
+          [
+            "Tight Pivot Left",
+            "Stop (0)",
+            "Forward (+)",
+            "Pivots left around braked left wheels"
+          ],
+          [
+            "Tight Pivot Right",
+            "Forward (+)",
+            "Stop (0)",
+            "Pivots right around braked right wheels"
+          ]
+        ]
+      },
+      "check": "Bench test confirms twin LEDs glow and all 4 wheels spin true; smooth-floor sprint tracks straight with crisp zero-radius spins."
+    }
+  ],
+  "final_summary": {
+    "title": "Final reconciliation & pre-run checklist (340 pieces)",
+    "subtitle": "Every piece in parts.json is accounted for across Steps 01-12 (Step 13 is wiring and calibration only).",
+    "rows": [
+      {
+        "part": "F57 - 5x7 frame",
+        "total": "x4",
+        "distribution": "S01 x4"
+      },
+      {
+        "part": "FH11 - 5x11 H-frame",
+        "total": "x2",
+        "distribution": "S02 x2"
+      },
+      {
+        "part": "PNL - 5x11 white panel",
+        "total": "x2",
+        "distribution": "S12 x2"
+      },
+      {
+        "part": "B15 - 15L main rail",
+        "total": "x4",
+        "distribution": "S01 x4"
+      },
+      {
+        "part": "B11 - 11L lt-gray beam",
+        "total": "x4",
+        "distribution": "S02 x4"
+      },
+      {
+        "part": "B9 - 9L dark beam",
+        "total": "x4",
+        "distribution": "S08 x4"
+      },
+      {
+        "part": "B7 - 7L lt-gray beam",
+        "total": "x3",
+        "distribution": "S10 x2, S11 x1"
+      },
+      {
+        "part": "B5 - 5L gray beam",
+        "total": "x8",
+        "distribution": "S04 x1, S05 x1, S07 x4, S10 x2"
+      },
+      {
+        "part": "B3 - 3L dark beam",
+        "total": "x8",
+        "distribution": "S10 x2, S11 x4, S12 x2"
+      },
+      {
+        "part": "BB11 - 11.5L bent beam",
+        "total": "x6",
+        "distribution": "S11 x4, S12 x2"
+      },
+      {
+        "part": "BT3 - 3x3 blue T-beam",
+        "total": "x8",
+        "distribution": "S08 x8"
+      },
+      {
+        "part": "BL35 - 3x5 L-beam blk",
+        "total": "x4",
+        "distribution": "S04 x2, S05 x2"
+      },
+      {
+        "part": "BL24 - 2x4 L-beam gray",
+        "total": "x8",
+        "distribution": "S06 x8"
+      },
+      {
+        "part": "SA - Wishbone arm",
+        "total": "x4",
+        "distribution": "S06 x4"
+      },
+      {
+        "part": "SHY - Yellow shock",
+        "total": "x2",
+        "distribution": "S08 x2"
+      },
+      {
+        "part": "SHR - Red coil shock",
+        "total": "x2",
+        "distribution": "S08 x2"
+      },
+      {
+        "part": "CH - H-hub upright",
+        "total": "x4",
+        "distribution": "S07 x4"
+      },
+      {
+        "part": "UJ - 3L U-joint",
+        "total": "x10",
+        "distribution": "S03 x2, S09 x8"
+      },
+      {
+        "part": "WHL - Road wheel/tire",
+        "total": "x4",
+        "distribution": "S09 x4"
+      },
+      {
+        "part": "CP3 - 3L 2-pin perp",
+        "total": "x4",
+        "distribution": "S02 x4"
+      },
+      {
+        "part": "CP2 - 2L perp conn",
+        "total": "x8",
+        "distribution": "S07 x8"
+      },
+      {
+        "part": "CS2 - 2-hole short",
+        "total": "x4",
+        "distribution": "S10 x2, S11 x2"
+      },
+      {
+        "part": "G12T - Tan bevel ~12T",
+        "total": "x4",
+        "distribution": "S03 x4"
+      },
+      {
+        "part": "G20T - Tan bevel ~20T",
+        "total": "x4",
+        "distribution": "S03 x4"
+      },
+      {
+        "part": "G20L - Lt-gray ~20T",
+        "total": "x1",
+        "distribution": "S04 x1"
+      },
+      {
+        "part": "G12L - Lt-gray ~12T",
+        "total": "x1",
+        "distribution": "S04 x1"
+      },
+      {
+        "part": "GRG - Large gear ~36T",
+        "total": "x1",
+        "distribution": "S05 x1"
+      },
+      {
+        "part": "G12D - Dk-gray ~12T",
+        "total": "x1",
+        "distribution": "S05 x1"
+      },
+      {
+        "part": "ML - L drive motor",
+        "total": "x1",
+        "distribution": "S04 x1"
+      },
+      {
+        "part": "MXL - XL drive motor",
+        "total": "x1",
+        "distribution": "S05 x1"
+      },
+      {
+        "part": "BAT - Battery box",
+        "total": "x1",
+        "distribution": "S10 x1"
+      },
+      {
+        "part": "RX - 2-Ch receiver",
+        "total": "x1",
+        "distribution": "S10 x1"
+      },
+      {
+        "part": "RC - Dial RC remote",
+        "total": "x1",
+        "distribution": "S12 x1"
+      },
+      {
+        "part": "LED - Twin LED lamps",
+        "total": "x1",
+        "distribution": "S11 x1"
+      },
+      {
+        "part": "EXT - Extension lead",
+        "total": "x1",
+        "distribution": "S12 x1"
+      },
+      {
+        "part": "ASO - Stop axle ~5.5L",
+        "total": "x4",
+        "distribution": "S09 x4"
+      },
+      {
+        "part": "ASD - Dark stop ~4L",
+        "total": "x4",
+        "distribution": "S06 x4"
+      },
+      {
+        "part": "ASW - White stop ~5L",
+        "total": "x2",
+        "distribution": "S04 x1, S05 x1"
+      },
+      {
+        "part": "AXL - Drive axle ~7-8L",
+        "total": "x4",
+        "distribution": "S03 x4"
+      },
+      {
+        "part": "AXS - Short axle ~2-3L",
+        "total": "x4",
+        "distribution": "S09 x4"
+      },
+      {
+        "part": "AXT - Output axle ~6L",
+        "total": "x4",
+        "distribution": "S03 x4"
+      },
+      {
+        "part": "BF - Full bush (1L)",
+        "total": "x8",
+        "distribution": "S03 x8"
+      },
+      {
+        "part": "BH - Half bush (0.5L)",
+        "total": "x8",
+        "distribution": "S03 x8"
+      },
+      {
+        "part": "BLG - Lt-gray bush",
+        "total": "x18",
+        "distribution": "S04 x2, S05 x2, S06 x4, S09 x8, S11 x2"
+      },
+      {
+        "part": "P2B - 2L black pin",
+        "total": "x40",
+        "distribution": "S01 x16, S02 x8, S04 x4, S05 x4, S08 x8"
+      },
+      {
+        "part": "PBK - Black spare pin",
+        "total": "x34",
+        "distribution": "S06 x16, S10 x8, S11 x10"
+      },
+      {
+        "part": "P3B - 3L black pin",
+        "total": "x40",
+        "distribution": "S02 x12, S04 x4, S05 x4, S07 x4, S08 x8, S10 x4, S11 x4"
+      },
+      {
+        "part": "P2G - 2L gray pin",
+        "total": "x16",
+        "distribution": "S07 x8, S08 x8"
+      },
+      {
+        "part": "PA2 - 2L axle-pin",
+        "total": "x14",
+        "distribution": "S07 x8, S11 x2, S12 x4"
+      },
+      {
+        "part": "PRD - Red quick pin",
+        "total": "x8",
+        "distribution": "S12 x8"
+      },
+      {
+        "part": "PBL - Blue clip pin",
+        "total": "x6",
+        "distribution": "S10 x4, S12 x2"
+      }
+    ],
+    "pre_run_check": "1) Confirm BAT is switched OFF while checking plugs. 2) Lift all 4 wheels clear of the ground for initial power-on. 3) Verify Ch A drives Left wheels (FL+RL) together and Ch B drives Right wheels (FR+RR) together; if one side runs backward on forward stick, flip its remote direction or move its G20T bevel gears to the opposite side of AXT. 4) Test straight-line sprint on a smooth hard floor and fine-tune primary gears on BL35 if tracking drifts.",
+    "limitations": "Scope & honesty limits: Stock counts come from printed spare/beam-kit labels and visual motor-kit estimates. No physical build, CAD interference check, or electrical load test has been executed.",
+    "references": [
+      "inventory/parts.json & inventory/README.md -- Canonical owned stock ledger and SHA-256 verified kit photos.",
+      "inventory/sources/beam-frame-kit.jpg, spare-parts-kit.png, motor-kit.png -- Cropped visual part card evidence.",
+      "designs/apex-skid-runner/VERIFICATION.md & inventory-check.json -- Stage 3 strict stock and realism audit."
+    ]
+  }
+}

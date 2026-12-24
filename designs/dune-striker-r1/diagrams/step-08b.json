@@ -1,0 +1,113 @@
+{
+  "width": 236,
+  "height": 175,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 2,
+      "y": 2,
+      "width": 232,
+      "height": 171,
+      "rx": 8,
+      "fill": "#f8fafb",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1
+    },
+    {
+      "type": "badge",
+      "x": 12,
+      "y": 10,
+      "text": "8B | BL24 MESH TUNING HOLES",
+      "fill": "#167c80",
+      "text_color": "#ffffff",
+      "size": 8
+    },
+    {
+      "type": "text",
+      "x": 14,
+      "y": 165,
+      "text": "Select vertical spacing in Step 09 for backlash",
+      "size": 7.5,
+      "fill": "#647580"
+    },
+    {
+      "type": "roundrect",
+      "x": 42,
+      "y": 38,
+      "width": 36,
+      "height": 110,
+      "rx": 6,
+      "fill": "#f5c799",
+      "stroke": "#d97724",
+      "stroke_width": 1.5
+    },
+    {
+      "type": "circle",
+      "cx": 60,
+      "cy": 54,
+      "r": 6,
+      "fill": "#167c80",
+      "stroke": "#183447",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "circle",
+      "cx": 60,
+      "cy": 78,
+      "r": 6,
+      "fill": "#167c80",
+      "stroke": "#183447",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "circle",
+      "cx": 60,
+      "cy": 102,
+      "r": 6,
+      "fill": "#ffffff",
+      "stroke": "#183447",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "circle",
+      "cx": 60,
+      "cy": 126,
+      "r": 6,
+      "fill": "#d97724",
+      "stroke": "#183447",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "text",
+      "x": 92,
+      "y": 58,
+      "text": "Upper F57 pins (x2)",
+      "size": 7.2,
+      "fill": "#167c80"
+    },
+    {
+      "type": "text",
+      "x": 92,
+      "y": 104,
+      "text": "Option A: tighter mesh",
+      "size": 7,
+      "fill": "#647580"
+    },
+    {
+      "type": "text",
+      "x": 92,
+      "y": 128,
+      "text": "Option B: wider mesh",
+      "size": 7.2,
+      "fill": "#d97724"
+    },
+    {
+      "type": "text",
+      "x": 92,
+      "y": 145,
+      "text": "(PBK x20 total in Step 08)",
+      "size": 6.8,
+      "fill": "#183447"
+    }
+  ]
+}

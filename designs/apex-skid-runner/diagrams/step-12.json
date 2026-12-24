@@ -1,0 +1,218 @@
+{
+  "width": 460,
+  "height": 182,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 2,
+      "y": 2,
+      "width": 456,
+      "height": 178,
+      "rx": 8,
+      "fill": "#ffffff",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "badge",
+      "x": 12,
+      "y": 10,
+      "text": "12 | TWIN PNL WHITE ARMOR DECK, ROLL ARCHES, EXT & RC",
+      "fill": "#167c80",
+      "text_color": "#ffffff",
+      "size": 8
+    },
+    {
+      "type": "roundrect",
+      "x": 46,
+      "y": 36,
+      "width": 274,
+      "height": 118,
+      "rx": 8,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "roundrect",
+      "x": 76,
+      "y": 42,
+      "width": 214,
+      "height": 44,
+      "rx": 5,
+      "fill": "#ffffff",
+      "stroke": "#167c80",
+      "stroke_width": 1.8
+    },
+    {
+      "type": "text",
+      "x": 134,
+      "y": 67,
+      "text": "LEFT PNL (5x11 WHITE)",
+      "size": 8,
+      "fill": "#183447"
+    },
+    {
+      "type": "roundrect",
+      "x": 76,
+      "y": 104,
+      "width": 214,
+      "height": 44,
+      "rx": 5,
+      "fill": "#ffffff",
+      "stroke": "#167c80",
+      "stroke_width": 1.8
+    },
+    {
+      "type": "text",
+      "x": 132,
+      "y": 129,
+      "text": "RIGHT PNL (5x11 WHITE)",
+      "size": 8,
+      "fill": "#183447"
+    },
+    {
+      "type": "circle",
+      "cx": 96,
+      "cy": 95,
+      "r": 6.5,
+      "fill": "#2b3945",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "line",
+      "x1": 56,
+      "y1": 95,
+      "x2": 108,
+      "y2": 95,
+      "stroke": "#d97724",
+      "width": 2.2
+    },
+    {
+      "type": "text",
+      "x": 114,
+      "y": 98,
+      "text": "Y=5 OPEN SLOT (RX + EXT + BAT SWITCH)",
+      "size": 6.8,
+      "fill": "#183447"
+    },
+    {
+      "type": "circle",
+      "cx": 84,
+      "cy": 50,
+      "r": 4,
+      "fill": "#dc2626",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "circle",
+      "cx": 282,
+      "cy": 50,
+      "r": 4,
+      "fill": "#dc2626",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "circle",
+      "cx": 84,
+      "cy": 78,
+      "r": 4,
+      "fill": "#dc2626",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "circle",
+      "cx": 282,
+      "cy": 78,
+      "r": 4,
+      "fill": "#dc2626",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "circle",
+      "cx": 84,
+      "cy": 112,
+      "r": 4,
+      "fill": "#dc2626",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "circle",
+      "cx": 282,
+      "cy": 112,
+      "r": 4,
+      "fill": "#dc2626",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "circle",
+      "cx": 84,
+      "cy": 140,
+      "r": 4,
+      "fill": "#dc2626",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "circle",
+      "cx": 282,
+      "cy": 140,
+      "r": 4,
+      "fill": "#dc2626",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "roundrect",
+      "x": 340,
+      "y": 50,
+      "width": 102,
+      "height": 90,
+      "rx": 8,
+      "fill": "#cbe6e8",
+      "stroke": "#167c80",
+      "stroke_width": 1.4
+    },
+    {
+      "type": "circle",
+      "cx": 368,
+      "cy": 92,
+      "r": 14,
+      "fill": "#d97724",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "circle",
+      "cx": 414,
+      "cy": 92,
+      "r": 14,
+      "fill": "#d97724",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "text",
+      "x": 356,
+      "y": 130,
+      "text": "RC TRANSMITTER",
+      "size": 7.5,
+      "fill": "#183447"
+    },
+    {
+      "type": "text",
+      "x": 54,
+      "y": 170,
+      "text": "Red dots = 8x PRD quick-release pins | Arch 2x BB11 along outer roof edges",
+      "size": 7.8,
+      "fill": "#647580"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "width": 230,
+  "height": 185,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 1,
+      "y": 1,
+      "width": 228,
+      "height": 183,
+      "rx": 8,
+      "fill": "#ffffff",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1
+    },
+    {
+      "type": "badge",
+      "x": 10,
+      "y": 8,
+      "text": "3A - REAR 90-DEG SPOOL DRIVE",
+      "fill": "#167c80",
+      "text_color": "#ffffff",
+      "size": 7.5,
+      "padding_x": 6,
+      "padding_y": 3
+    },
+    {
+      "type": "roundrect",
+      "x": 68,
+      "y": 46,
+      "width": 94,
+      "height": 110,
+      "rx": 6,
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1.5
+    },
+    {
+      "type": "roundrect",
+      "x": 84,
+      "y": 60,
+      "width": 62,
+      "height": 82,
+      "rx": 3,
+      "fill": "#ffffff",
+      "stroke": "#167c80",
+      "stroke_width": 1.1
+    },
+    {
+      "type": "line",
+      "x1": 14,
+      "y1": 101,
+      "x2": 216,
+      "y2": 101,
+      "stroke": "#d97724",
+      "width": 3.4
+    },
+    {
+      "type": "roundrect",
+      "x": 92,
+      "y": 85,
+      "width": 14,
+      "height": 32,
+      "rx": 3,
+      "fill": "#f5c799",
+      "stroke": "#d97724",
+      "stroke_width": 1.4
+    },
+    {
+      "type": "rect",
+      "x": 118,
+      "y": 94,
+      "width": 10,
+      "height": 14,
+      "fill": "#c9d2d8",
+      "stroke": "#183447",
+      "stroke_width": 1
+    },
+    {
+      "type": "rect",
+      "x": 132,
+      "y": 94,
+      "width": 10,
+      "height": 14,
+      "fill": "#c9d2d8",
+      "stroke": "#183447",
+      "stroke_width": 1
+    },
+    {
+      "type": "line",
+      "x1": 115,
+      "y1": 28,
+      "x2": 115,
+      "y2": 89,
+      "stroke": "#183447",
+      "width": 3.2
+    },
+    {
+      "type": "roundrect",
+      "x": 99,
+      "y": 68,
+      "width": 32,
+      "height": 14,
+      "rx": 3,
+      "fill": "#f5c799",
+      "stroke": "#d97724",
+      "stroke_width": 1.4
+    },
+    {
+      "type": "rect",
+      "x": 109,
+      "y": 38,
+      "width": 12,
+      "height": 7,
+      "fill": "#167c80",
+      "stroke": "#183447",
+      "stroke_width": 0.9
+    },
+    {
+      "type": "text",
+      "x": 126,
+      "y": 38,
+      "text": "ASD4 + BH",
+      "size": 7,
+      "fill": "#183447"
+    },
+    {
+      "type": "text",
+      "x": 14,
+      "y": 172,
+      "text": "KGT x2 mesh at 90 deg inside F57",
+      "size": 7.5,
+      "fill": "#d97724"
+    }
+  ]
+}

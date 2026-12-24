@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="182" viewBox="0 0 460 182">
+<rect x="2" y="2" width="456" height="178" rx="8" ry="8" fill="#ffffff" stroke="#d7e2e8" stroke-width="1.0"/>
+<rect x="12" y="10" width="252.3" height="14.0" rx="7.0" ry="7.0" fill="#167c80"/>
+<text x="18" y="19.8" font-family="sans-serif" font-weight="bold" font-size="8" fill="#ffffff">12 | TWIN PNL WHITE ARMOR DECK, ROLL ARCHES, EXT &amp; RC</text>
+<rect x="46" y="36" width="274" height="118" rx="8" ry="8" fill="#c9d2d8" stroke="#647580" stroke-width="1.0"/>
+<rect x="76" y="42" width="214" height="44" rx="5" ry="5" fill="#ffffff" stroke="#167c80" stroke-width="1.8"/>
+<text x="134" y="67" font-family="sans-serif" font-size="8" fill="#183447">LEFT PNL (5x11 WHITE)</text>
+<rect x="76" y="104" width="214" height="44" rx="5" ry="5" fill="#ffffff" stroke="#167c80" stroke-width="1.8"/>
+<text x="132" y="129" font-family="sans-serif" font-size="8" fill="#183447">RIGHT PNL (5x11 WHITE)</text>
+<circle cx="96" cy="95" r="6.5" fill="#2b3945" stroke="#183447" stroke-width="1.0"/>
+<line x1="56" y1="95" x2="108" y2="95" stroke="#d97724" stroke-width="2.2"/>
+<text x="114" y="98" font-family="sans-serif" font-size="6.8" fill="#183447">Y=5 OPEN SLOT (RX + EXT + BAT SWITCH)</text>
+<circle cx="84" cy="50" r="4" fill="#dc2626" stroke="#183447" stroke-width="1.0"/>
+<circle cx="282" cy="50" r="4" fill="#dc2626" stroke="#183447" stroke-width="1.0"/>
+<circle cx="84" cy="78" r="4" fill="#dc2626" stroke="#183447" stroke-width="1.0"/>
+<circle cx="282" cy="78" r="4" fill="#dc2626" stroke="#183447" stroke-width="1.0"/>
+<circle cx="84" cy="112" r="4" fill="#dc2626" stroke="#183447" stroke-width="1.0"/>
+<circle cx="282" cy="112" r="4" fill="#dc2626" stroke="#183447" stroke-width="1.0"/>
+<circle cx="84" cy="140" r="4" fill="#dc2626" stroke="#183447" stroke-width="1.0"/>
+<circle cx="282" cy="140" r="4" fill="#dc2626" stroke="#183447" stroke-width="1.0"/>
+<rect x="340" y="50" width="102" height="90" rx="8" ry="8" fill="#cbe6e8" stroke="#167c80" stroke-width="1.4"/>
+<circle cx="368" cy="92" r="14" fill="#d97724" stroke="#183447" stroke-width="1.0"/>
+<circle cx="414" cy="92" r="14" fill="#d97724" stroke="#183447" stroke-width="1.0"/>
+<text x="356" y="130" font-family="sans-serif" font-size="7.5" fill="#183447">RC TRANSMITTER</text>
+<text x="54" y="170" font-family="sans-serif" font-size="7.8" fill="#647580">Red dots = 8x PRD quick-release pins | Arch 2x BB11 along outer roof edges</text>
+</svg>

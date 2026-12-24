@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="185" viewBox="0 0 230 185">
+<rect x="1" y="1" width="228" height="183" rx="8" ry="8" fill="#ffffff" stroke="#d7e2e8" stroke-width="1"/>
+<rect x="10" y="8" width="126.6" height="13.5" rx="6.8" ry="6.8" fill="#167c80"/>
+<text x="16" y="17.4" font-family="sans-serif" font-weight="bold" font-size="7.5" fill="#ffffff">6B - FRONT F57 RISER PIN MAP</text>
+<rect x="68.0" y="26.0" width="84.0" height="112.0" rx="3" ry="3" fill="#e6edf1" stroke="#647580"/>
+<rect x="87.6" y="45.6" width="44.8" height="72.8" fill="#ffffff" stroke="#647580"/>
+<circle cx="82.0" cy="124.0" r="3.9" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="96.0" cy="124.0" r="3.9" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="110.0" cy="124.0" r="3.9" fill="#2d3a42" stroke="#183447" stroke-width="0.9"/>
+<circle cx="124.0" cy="124.0" r="3.9" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="138.0" cy="124.0" r="3.9" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="82.0" cy="110.0" r="3.9" fill="#d97724" stroke="#183447" stroke-width="0.9"/>
+<circle cx="138.0" cy="110.0" r="3.9" fill="#d97724" stroke="#183447" stroke-width="0.9"/>
+<circle cx="82.0" cy="96.0" r="3.9" fill="#167c80" stroke="#183447" stroke-width="0.9"/>
+<circle cx="138.0" cy="96.0" r="3.9" fill="#167c80" stroke="#183447" stroke-width="0.9"/>
+<circle cx="82.0" cy="82.0" r="3.9" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="138.0" cy="82.0" r="3.9" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="82.0" cy="68.0" r="3.9" fill="#167c80" stroke="#183447" stroke-width="0.9"/>
+<circle cx="138.0" cy="68.0" r="3.9" fill="#167c80" stroke="#183447" stroke-width="0.9"/>
+<circle cx="82.0" cy="54.0" r="3.9" fill="#d97724" stroke="#183447" stroke-width="0.9"/>
+<circle cx="138.0" cy="54.0" r="3.9" fill="#d97724" stroke="#183447" stroke-width="0.9"/>
+<circle cx="82.0" cy="40.0" r="3.9" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="96.0" cy="40.0" r="3.9" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="110.0" cy="40.0" r="3.9" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="124.0" cy="40.0" r="3.9" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="138.0" cy="40.0" r="3.9" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<text x="82.0" y="147.0" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#647580">0</text>
+<text x="96.0" y="147.0" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#647580">1</text>
+<text x="110.0" y="147.0" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#647580">2</text>
+<text x="124.0" y="147.0" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#647580">3</text>
+<text x="138.0" y="147.0" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#647580">4</text>
+<text x="62.0" y="126.0" text-anchor="end" font-family="sans-serif" font-size="6.5" fill="#647580">0</text>
+<text x="62.0" y="112.0" text-anchor="end" font-family="sans-serif" font-size="6.5" fill="#647580">1</text>
+<text x="62.0" y="98.0" text-anchor="end" font-family="sans-serif" font-size="6.5" fill="#647580">2</text>
+<text x="62.0" y="84.0" text-anchor="end" font-family="sans-serif" font-size="6.5" fill="#647580">3</text>
+<text x="62.0" y="70.0" text-anchor="end" font-family="sans-serif" font-size="6.5" fill="#647580">4</text>
+<text x="62.0" y="56.0" text-anchor="end" font-family="sans-serif" font-size="6.5" fill="#647580">5</text>
+<text x="62.0" y="42.0" text-anchor="end" font-family="sans-serif" font-size="6.5" fill="#647580">6</text>
+<text x="14" y="154" font-family="sans-serif" font-size="7.1" fill="#167c80">Teal y=2,4: top P3B riser pins</text>
+<text x="14" y="166" font-family="sans-serif" font-size="7.1" fill="#d97724">Orange y=1,5: lower B5 P2B pins</text>
+<text x="14" y="178" font-family="sans-serif" font-size="7.1" fill="#183447">Dark (2,0): ASD4 pinion toward rear</text>
+</svg>

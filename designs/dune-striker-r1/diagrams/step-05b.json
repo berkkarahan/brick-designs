@@ -1,0 +1,130 @@
+{
+  "width": 236,
+  "height": 175,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 2,
+      "y": 2,
+      "width": 232,
+      "height": 171,
+      "rx": 8,
+      "fill": "#f8fafb",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1
+    },
+    {
+      "type": "badge",
+      "x": 12,
+      "y": 10,
+      "text": "5B | PINION HOLE (COL 3, ROW 1)",
+      "fill": "#167c80",
+      "text_color": "#ffffff",
+      "size": 8
+    },
+    {
+      "type": "text",
+      "x": 14,
+      "y": 165,
+      "text": "ASD vertical shaft + GRK sliding along row 0",
+      "size": 7.5,
+      "fill": "#647580"
+    },
+    {
+      "type": "hole_grid",
+      "x": 24,
+      "y": 46,
+      "cols": 7,
+      "rows": 5,
+      "pitch": 13,
+      "border_only": true,
+      "frame_fill": "#dfe6ea",
+      "frame_stroke": "#647580",
+      "x_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "y_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "highlights": [
+        {
+          "col": 3,
+          "row": 0,
+          "fill": "#167c80",
+          "stroke": "#183447"
+        },
+        {
+          "col": 2,
+          "row": 0,
+          "fill": "#e4f1f2",
+          "stroke": "#167c80"
+        },
+        {
+          "col": 4,
+          "row": 0,
+          "fill": "#e4f1f2",
+          "stroke": "#167c80"
+        }
+      ]
+    },
+    {
+      "type": "circle",
+      "cx": 76,
+      "cy": 98,
+      "r": 6,
+      "fill": "#d97724",
+      "stroke": "#183447",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "text",
+      "x": 136,
+      "y": 64,
+      "text": "STEERING AXIS:",
+      "size": 7,
+      "fill": "#183447"
+    },
+    {
+      "type": "text",
+      "x": 136,
+      "y": 78,
+      "text": "- Orange: ASD+GSD",
+      "size": 6.8,
+      "fill": "#d97724"
+    },
+    {
+      "type": "text",
+      "x": 140,
+      "y": 89,
+      "text": "at center col 3",
+      "size": 6.8,
+      "fill": "#647580"
+    },
+    {
+      "type": "text",
+      "x": 136,
+      "y": 106,
+      "text": "- Teal row 0:",
+      "size": 6.8,
+      "fill": "#167c80"
+    },
+    {
+      "type": "text",
+      "x": 140,
+      "y": 117,
+      "text": "GRK slide path",
+      "size": 6.8,
+      "fill": "#647580"
+    }
+  ]
+}

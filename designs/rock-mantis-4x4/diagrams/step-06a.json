@@ -1,0 +1,148 @@
+{
+  "width": 230,
+  "height": 185,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 1,
+      "y": 1,
+      "width": 228,
+      "height": 183,
+      "rx": 8,
+      "fill": "#ffffff",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1
+    },
+    {
+      "type": "badge",
+      "x": 10,
+      "y": 8,
+      "text": "6A - FRONT PUMPKIN + BRIDGES",
+      "fill": "#167c80",
+      "text_color": "#ffffff",
+      "size": 7.5,
+      "padding_x": 6,
+      "padding_y": 3
+    },
+    {
+      "type": "roundrect",
+      "x": 76,
+      "y": 74,
+      "width": 78,
+      "height": 42,
+      "rx": 4,
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1.4
+    },
+    {
+      "type": "line",
+      "x1": 34,
+      "y1": 95,
+      "x2": 196,
+      "y2": 95,
+      "stroke": "#d97724",
+      "width": 3.5
+    },
+    {
+      "type": "roundrect",
+      "x": 92,
+      "y": 83,
+      "width": 12,
+      "height": 24,
+      "rx": 2,
+      "fill": "#f5c799",
+      "stroke": "#d97724",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "roundrect",
+      "x": 103,
+      "y": 99,
+      "width": 24,
+      "height": 11,
+      "rx": 2,
+      "fill": "#f5c799",
+      "stroke": "#d97724",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "rect",
+      "x": 78,
+      "y": 50,
+      "width": 16,
+      "height": 24,
+      "fill": "#c9d2d8",
+      "stroke": "#183447",
+      "stroke_width": 1
+    },
+    {
+      "type": "rect",
+      "x": 136,
+      "y": 50,
+      "width": 16,
+      "height": 24,
+      "fill": "#c9d2d8",
+      "stroke": "#183447",
+      "stroke_width": 1
+    },
+    {
+      "type": "rect",
+      "x": 78,
+      "y": 116,
+      "width": 16,
+      "height": 24,
+      "fill": "#c9d2d8",
+      "stroke": "#183447",
+      "stroke_width": 1
+    },
+    {
+      "type": "rect",
+      "x": 136,
+      "y": 116,
+      "width": 16,
+      "height": 24,
+      "fill": "#c9d2d8",
+      "stroke": "#183447",
+      "stroke_width": 1
+    },
+    {
+      "type": "roundrect",
+      "x": 36,
+      "y": 36,
+      "width": 158,
+      "height": 14,
+      "rx": 4,
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1.5
+    },
+    {
+      "type": "roundrect",
+      "x": 36,
+      "y": 140,
+      "width": 158,
+      "height": 14,
+      "rx": 4,
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1.5
+    },
+    {
+      "type": "text",
+      "x": 16,
+      "y": 166,
+      "text": "B9 bridges at z=+/-3 leave 5L window",
+      "size": 7.2,
+      "fill": "#167c80"
+    },
+    {
+      "type": "text",
+      "x": 16,
+      "y": 178,
+      "text": "AX8 ends protrude 1.5L for UJ sockets",
+      "size": 7.2,
+      "fill": "#d97724"
+    }
+  ]
+}

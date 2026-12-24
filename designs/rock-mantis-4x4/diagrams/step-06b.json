@@ -1,0 +1,135 @@
+{
+  "width": 230,
+  "height": 185,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 1,
+      "y": 1,
+      "width": 228,
+      "height": 183,
+      "rx": 8,
+      "fill": "#ffffff",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1
+    },
+    {
+      "type": "badge",
+      "x": 10,
+      "y": 8,
+      "text": "6B - FRONT F57 RISER PIN MAP",
+      "fill": "#167c80",
+      "text_color": "#ffffff",
+      "size": 7.5,
+      "padding_x": 6,
+      "padding_y": 3
+    },
+    {
+      "type": "hole_grid",
+      "x": 68,
+      "y": 26,
+      "cols": 5,
+      "rows": 7,
+      "pitch": 14,
+      "border_only": true,
+      "frame_fill": "#e6edf1",
+      "frame_stroke": "#647580",
+      "x_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "y_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "highlights": [
+        {
+          "col": 0,
+          "row": 2,
+          "fill": "#167c80",
+          "stroke": "#183447"
+        },
+        {
+          "col": 0,
+          "row": 4,
+          "fill": "#167c80",
+          "stroke": "#183447"
+        },
+        {
+          "col": 4,
+          "row": 2,
+          "fill": "#167c80",
+          "stroke": "#183447"
+        },
+        {
+          "col": 4,
+          "row": 4,
+          "fill": "#167c80",
+          "stroke": "#183447"
+        },
+        {
+          "col": 0,
+          "row": 1,
+          "fill": "#d97724",
+          "stroke": "#183447"
+        },
+        {
+          "col": 0,
+          "row": 5,
+          "fill": "#d97724",
+          "stroke": "#183447"
+        },
+        {
+          "col": 4,
+          "row": 1,
+          "fill": "#d97724",
+          "stroke": "#183447"
+        },
+        {
+          "col": 4,
+          "row": 5,
+          "fill": "#d97724",
+          "stroke": "#183447"
+        },
+        {
+          "col": 2,
+          "row": 0,
+          "fill": "#2d3a42",
+          "stroke": "#183447"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 14,
+      "y": 154,
+      "text": "Teal y=2,4: top P3B riser pins",
+      "size": 7.1,
+      "fill": "#167c80"
+    },
+    {
+      "type": "text",
+      "x": 14,
+      "y": 166,
+      "text": "Orange y=1,5: lower B5 P2B pins",
+      "size": 7.1,
+      "fill": "#d97724"
+    },
+    {
+      "type": "text",
+      "x": 14,
+      "y": 178,
+      "text": "Dark (2,0): ASD4 pinion toward rear",
+      "size": 7.1,
+      "fill": "#183447"
+    }
+  ]
+}

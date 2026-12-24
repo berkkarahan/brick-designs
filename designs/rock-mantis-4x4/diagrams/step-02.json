@@ -1,0 +1,217 @@
+{
+  "width": 460,
+  "height": 180,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 1,
+      "y": 1,
+      "width": 458,
+      "height": 178,
+      "rx": 8,
+      "fill": "#ffffff",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1
+    },
+    {
+      "type": "badge",
+      "x": 10,
+      "y": 8,
+      "text": "02 - MXL DRIVE MOTOR + 3:1 SPUR REDUCTION",
+      "fill": "#167c80",
+      "text_color": "#ffffff",
+      "size": 7.5,
+      "padding_x": 6,
+      "padding_y": 3
+    },
+    {
+      "type": "roundrect",
+      "x": 110,
+      "y": 124,
+      "width": 256,
+      "height": 18,
+      "rx": 3,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.1
+    },
+    {
+      "type": "roundrect",
+      "x": 110,
+      "y": 80,
+      "width": 256,
+      "height": 18,
+      "rx": 3,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.1
+    },
+    {
+      "type": "rect",
+      "x": 122,
+      "y": 54,
+      "width": 14,
+      "height": 90,
+      "fill": "#9aa8b2",
+      "stroke": "#647580",
+      "stroke_width": 1
+    },
+    {
+      "type": "rect",
+      "x": 342,
+      "y": 54,
+      "width": 14,
+      "height": 90,
+      "fill": "#9aa8b2",
+      "stroke": "#647580",
+      "stroke_width": 1
+    },
+    {
+      "type": "line",
+      "x1": 70,
+      "y1": 133,
+      "x2": 400,
+      "y2": 133,
+      "stroke": "#647580",
+      "width": 3.0
+    },
+    {
+      "type": "roundrect",
+      "x": 224,
+      "y": 106,
+      "width": 14,
+      "height": 54,
+      "rx": 3,
+      "fill": "#9aa8b2",
+      "stroke": "#183447",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "text",
+      "x": 244,
+      "y": 156,
+      "text": "Prior G24 (z=0)",
+      "size": 7.5,
+      "fill": "#647580"
+    },
+    {
+      "type": "roundrect",
+      "x": 54,
+      "y": 60,
+      "width": 84,
+      "height": 46,
+      "rx": 8,
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1.6
+    },
+    {
+      "type": "text",
+      "x": 70,
+      "y": 86,
+      "text": "MXL Motor",
+      "size": 8.5,
+      "fill": "#183447"
+    },
+    {
+      "type": "circle",
+      "cx": 142,
+      "cy": 74,
+      "r": 3.5,
+      "fill": "#d97724",
+      "stroke": "#183447",
+      "stroke_width": 1
+    },
+    {
+      "type": "circle",
+      "cx": 142,
+      "cy": 96,
+      "r": 3.5,
+      "fill": "#d97724",
+      "stroke": "#183447",
+      "stroke_width": 1
+    },
+    {
+      "type": "line",
+      "x1": 138,
+      "y1": 89,
+      "x2": 304,
+      "y2": 89,
+      "stroke": "#d97724",
+      "width": 3.0
+    },
+    {
+      "type": "roundrect",
+      "x": 224,
+      "y": 78,
+      "width": 14,
+      "height": 24,
+      "rx": 2,
+      "fill": "#f5c799",
+      "stroke": "#d97724",
+      "stroke_width": 1.5
+    },
+    {
+      "type": "rect",
+      "x": 208,
+      "y": 83,
+      "width": 12,
+      "height": 12,
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1
+    },
+    {
+      "type": "rect",
+      "x": 242,
+      "y": 83,
+      "width": 12,
+      "height": 12,
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1
+    },
+    {
+      "type": "line",
+      "x1": 231,
+      "y1": 101,
+      "x2": 231,
+      "y2": 108,
+      "stroke": "#d97724",
+      "width": 2.0,
+      "arrow": true
+    },
+    {
+      "type": "text",
+      "x": 156,
+      "y": 38,
+      "text": "G8 (z=+2) -> G24 (z=0): 2L (16 mm) vertical 3:1 mesh",
+      "size": 8,
+      "fill": "#183447"
+    },
+    {
+      "type": "text",
+      "x": 156,
+      "y": 50,
+      "text": "ASO5 shaft + BLG x2 + P2B x2 motor face pins",
+      "size": 7.5,
+      "fill": "#d97724"
+    },
+    {
+      "type": "text",
+      "x": 56,
+      "y": 168,
+      "text": "Front 4WD output",
+      "size": 7.5,
+      "fill": "#167c80"
+    },
+    {
+      "type": "text",
+      "x": 356,
+      "y": 168,
+      "text": "Rear 4WD output",
+      "size": 7.5,
+      "fill": "#167c80"
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "width": 460,
+  "height": 180,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 2,
+      "y": 2,
+      "width": 456,
+      "height": 176,
+      "rx": 8,
+      "fill": "#ffffff",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "badge",
+      "x": 12,
+      "y": 10,
+      "text": "11 | WRAP-AROUND BB11 BUMPERS & TWIN LED RALLY LIGHT BAR",
+      "fill": "#167c80",
+      "text_color": "#ffffff",
+      "size": 8
+    },
+    {
+      "type": "roundrect",
+      "x": 96,
+      "y": 44,
+      "width": 268,
+      "height": 98,
+      "rx": 8,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "text",
+      "x": 192,
+      "y": 96,
+      "text": "11L X 15L CHASSIS",
+      "size": 8.5,
+      "fill": "#647580"
+    },
+    {
+      "type": "rect",
+      "x": 72,
+      "y": 66,
+      "width": 24,
+      "height": 10,
+      "fill": "#2b3945",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "rect",
+      "x": 72,
+      "y": 110,
+      "width": 24,
+      "height": 10,
+      "fill": "#2b3945",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "polyline",
+      "points": [
+        [
+          108,
+          34
+        ],
+        [
+          64,
+          58
+        ],
+        [
+          64,
+          128
+        ],
+        [
+          108,
+          152
+        ]
+      ],
+      "stroke": "#167c80",
+      "width": 5.5
+    },
+    {
+      "type": "roundrect",
+      "x": 74,
+      "y": 56,
+      "width": 12,
+      "height": 74,
+      "rx": 3,
+      "fill": "#f5c799",
+      "stroke": "#d97724",
+      "stroke_width": 1.4
+    },
+    {
+      "type": "circle",
+      "cx": 64,
+      "cy": 71,
+      "r": 7,
+      "fill": "#fef08a",
+      "stroke": "#d97724",
+      "stroke_width": 1.6
+    },
+    {
+      "type": "circle",
+      "cx": 64,
+      "cy": 115,
+      "r": 7,
+      "fill": "#fef08a",
+      "stroke": "#d97724",
+      "stroke_width": 1.6
+    },
+    {
+      "type": "rect",
+      "x": 364,
+      "y": 66,
+      "width": 24,
+      "height": 10,
+      "fill": "#2b3945",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "rect",
+      "x": 364,
+      "y": 110,
+      "width": 24,
+      "height": 10,
+      "fill": "#2b3945",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "polyline",
+      "points": [
+        [
+          352,
+          34
+        ],
+        [
+          396,
+          58
+        ],
+        [
+          396,
+          128
+        ],
+        [
+          352,
+          152
+        ]
+      ],
+      "stroke": "#167c80",
+      "width": 5.5
+    },
+    {
+      "type": "polyline",
+      "points": [
+        [
+          76,
+          93
+        ],
+        [
+          140,
+          93
+        ],
+        [
+          178,
+          93
+        ]
+      ],
+      "stroke": "#d97724",
+      "width": 2,
+      "arrow": true
+    },
+    {
+      "type": "text",
+      "x": 16,
+      "y": 46,
+      "text": "BB11 x2",
+      "size": 8,
+      "fill": "#183447"
+    },
+    {
+      "type": "text",
+      "x": 14,
+      "y": 96,
+      "text": "LED x1",
+      "size": 8,
+      "fill": "#183447"
+    },
+    {
+      "type": "text",
+      "x": 404,
+      "y": 96,
+      "text": "BB11 x2",
+      "size": 8,
+      "fill": "#183447"
+    },
+    {
+      "type": "text",
+      "x": 88,
+      "y": 168,
+      "text": "Seat both LED capsules into front B7 holes Y=3 & Y=7 with CS2 + BLG bezels",
+      "size": 7.8,
+      "fill": "#647580"
+    }
+  ]
+}

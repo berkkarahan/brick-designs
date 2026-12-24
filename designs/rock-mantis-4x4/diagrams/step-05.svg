@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="185" viewBox="0 0 460 185">
+<rect x="1" y="1" width="458" height="183" rx="8" ry="8" fill="#ffffff" stroke="#d7e2e8" stroke-width="1"/>
+<rect x="10" y="8" width="196.2" height="13.5" rx="6.8" ry="6.8" fill="#167c80"/>
+<text x="16" y="17.4" font-family="sans-serif" font-weight="bold" font-size="7.5" fill="#ffffff">05 - REAR 4-LINK + U-JOINT SHAFT + RED SHOCKS</text>
+<rect x="28" y="78" width="136" height="54" rx="5" ry="5" fill="#c9d2d8" stroke="#647580" stroke-width="1.2"/>
+<rect x="144" y="38" width="14" height="94" fill="#9aa8b2" stroke="#647580" stroke-width="1.1"/>
+<text x="46" y="108" font-family="sans-serif" font-size="8.5" fill="#647580">Central Chassis</text>
+<ellipse cx="385" cy="136" rx="29" ry="33" fill="#1f2933" stroke="#647580" stroke-width="1.2"/>
+<ellipse cx="380" cy="134" rx="29" ry="33" fill="#9aa8b2" stroke="#647580" stroke-width="1.2"/>
+<ellipse cx="380" cy="134" rx="16.240000000000002" ry="18.48" fill="#c9d2d8" stroke="#647580" stroke-width="1.0"/>
+<circle cx="380" cy="134" r="3.5" fill="#647580" stroke="#647580" stroke-width="0.8"/>
+<rect x="320" y="108" width="44" height="40" rx="4" ry="4" fill="#c9d2d8" stroke="#647580" stroke-width="1.2"/>
+<line x1="154" y1="126" x2="326" y2="142" stroke="#d97724" stroke-width="5.0"/>
+<circle cx="154" cy="126" r="4" fill="#ffffff" stroke="#183447" stroke-width="1"/>
+<circle cx="326" cy="142" r="4" fill="#ffffff" stroke="#183447" stroke-width="1"/>
+<line x1="156" y1="94" x2="326" y2="114" stroke="#167c80" stroke-width="4.5"/>
+<rect x="150" y="88" width="12" height="12" fill="#e4f1f2" stroke="#167c80" stroke-width="1.1"/>
+<rect x="320" y="108" width="12" height="12" fill="#e4f1f2" stroke="#167c80" stroke-width="1.1"/>
+<rect x="168" y="107" width="26" height="12" rx="3" ry="3" fill="#f5c799" stroke="#d97724" stroke-width="1.3"/>
+<line x1="194" y1="113" x2="288" y2="124" stroke="#183447" stroke-width="3.0"/>
+<rect x="288" y="119" width="26" height="12" rx="3" ry="3" fill="#f5c799" stroke="#d97724" stroke-width="1.3"/>
+<line x1="152" y1="44" x2="330" y2="108" stroke="#dc2626" stroke-width="5.0"/>
+<line x1="152" y1="44" x2="330" y2="108" stroke="#183447" stroke-width="1.0"/>
+<text x="206" y="50" font-family="sans-serif" font-size="8" fill="#dc2626">SR x2 red coilovers (P2G pivots)</text>
+<line x1="244" y1="54" x2="236" y2="71" stroke="#dc2626" stroke-width="1.2"/>
+<polygon points="236,71 241.69503536091216,65.94366019358267 236.26612314770617,63.3888779756034" fill="#dc2626"/>
+<text x="164" y="90" font-family="sans-serif" font-size="7.4" fill="#167c80">Upper B7 + CP2 gimbals</text>
+<text x="152" y="168" font-family="sans-serif" font-size="7.8" fill="#d97724">Lower SA x2 links + UJ-AX4-UJ in-phase propshaft</text>
+</svg>

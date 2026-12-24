@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="215" viewBox="0 0 460 215">
+<rect x="1" y="1" width="458" height="213" rx="8" ry="8" fill="#ffffff" stroke="#d7e2e8" stroke-width="1"/>
+<rect x="10" y="8" width="149.1" height="13.5" rx="6.8" ry="6.8" fill="#167c80"/>
+<text x="16" y="17.4" font-family="sans-serif" font-weight="bold" font-size="7.5" fill="#ffffff">COMPLETED 4WD CRAWLER LAYOUT</text>
+<polygon points="18,194 92,160 156,170 174,198 18,198" fill="#dde4e8" stroke="#647580" stroke-width="1.2"/>
+<polygon points="92,160 134,150 164,164 156,170" fill="#eef2f5" stroke="#647580" stroke-width="1.0"/>
+<line x1="18" y1="198" x2="442" y2="198" stroke="#bac6ce" stroke-width="1.5"/>
+<ellipse cx="161" cy="138" rx="21" ry="24" fill="#1f2933" stroke="#647580" stroke-width="1.2"/>
+<ellipse cx="156" cy="136" rx="21" ry="24" fill="#36434c" stroke="#647580" stroke-width="1.2"/>
+<ellipse cx="156" cy="136" rx="11.760000000000002" ry="13.440000000000001" fill="#c9d2d8" stroke="#647580" stroke-width="1.0"/>
+<circle cx="156" cy="136" r="3.5" fill="#647580" stroke="#647580" stroke-width="0.8"/>
+<ellipse cx="363" cy="156" rx="21" ry="24" fill="#1f2933" stroke="#647580" stroke-width="1.2"/>
+<ellipse cx="358" cy="154" rx="21" ry="24" fill="#36434c" stroke="#647580" stroke-width="1.2"/>
+<ellipse cx="358" cy="154" rx="11.760000000000002" ry="13.440000000000001" fill="#c9d2d8" stroke="#647580" stroke-width="1.0"/>
+<circle cx="358" cy="154" r="3.5" fill="#647580" stroke="#647580" stroke-width="0.8"/>
+<line x1="112" y1="144" x2="206" y2="148" stroke="#d97724" stroke-width="3.0"/>
+<line x1="118" y1="130" x2="206" y2="132" stroke="#167c80" stroke-width="2.6"/>
+<line x1="274" y1="148" x2="344" y2="166" stroke="#d97724" stroke-width="3.0"/>
+<line x1="274" y1="132" x2="340" y2="148" stroke="#167c80" stroke-width="2.6"/>
+<polygon points="186,126 286,126 298,148 176,148" fill="#9aa8b2" stroke="#183447" stroke-width="1.3"/>
+<rect x="204" y="94" width="74" height="30" rx="4" ry="4" fill="#c9d2d8" stroke="#183447" stroke-width="1.2"/>
+<rect x="162" y="98" width="24" height="22" rx="3" ry="3" fill="#e4f1f2" stroke="#167c80" stroke-width="1.2"/>
+<text x="167" y="112" font-family="sans-serif" font-size="7.5" fill="#167c80">RX</text>
+<text x="216" y="112" font-family="sans-serif" font-size="8" fill="#183447">BAT + MXL</text>
+<polygon points="190,134 194,86 202,86 198,134" fill="#2d3a42" stroke="#183447" stroke-width="1"/>
+<polygon points="282,134 278,86 286,86 290,134" fill="#2d3a42" stroke="#183447" stroke-width="1"/>
+<line x1="194" y1="90" x2="118" y2="124" stroke="#eab308" stroke-width="4.2"/>
+<line x1="194" y1="90" x2="118" y2="124" stroke="#183447" stroke-width="1.0"/>
+<line x1="284" y1="90" x2="342" y2="146" stroke="#dc2626" stroke-width="4.2"/>
+<line x1="284" y1="90" x2="342" y2="146" stroke="#183447" stroke-width="1.0"/>
+<polyline points="136,104 188,66 278,66 318,108" fill="none" stroke="#2d3a42" stroke-width="4.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="166,152 202,160 270,160 302,150" fill="none" stroke="#647580" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="190,60 278,60 286,70 196,70" fill="#ffffff" stroke="#167c80" stroke-width="1.4"/>
+<polygon points="130,100 186,64 194,72 138,108" fill="#ffffff" stroke="#167c80" stroke-width="1.4"/>
+<rect x="86" y="96" width="40" height="16" rx="3" ry="3" fill="#f5c799" stroke="#d97724" stroke-width="1.2"/>
+<text x="91" y="107" font-family="sans-serif" font-size="7" fill="#183447">LA+ML</text>
+<ellipse cx="105" cy="148" rx="25" ry="29" fill="#1f2933" stroke="#183447" stroke-width="1.2"/>
+<ellipse cx="100" cy="146" rx="25" ry="29" fill="#2d3a42" stroke="#183447" stroke-width="1.2"/>
+<ellipse cx="100" cy="146" rx="14.000000000000002" ry="16.240000000000002" fill="#e4f1f2" stroke="#183447" stroke-width="1.0"/>
+<circle cx="100" cy="146" r="3.5" fill="#183447" stroke="#183447" stroke-width="0.8"/>
+<ellipse cx="339" cy="170" rx="25" ry="29" fill="#1f2933" stroke="#183447" stroke-width="1.2"/>
+<ellipse cx="334" cy="168" rx="25" ry="29" fill="#2d3a42" stroke="#183447" stroke-width="1.2"/>
+<ellipse cx="334" cy="168" rx="14.000000000000002" ry="16.240000000000002" fill="#e4f1f2" stroke="#183447" stroke-width="1.0"/>
+<circle cx="334" cy="168" r="3.5" fill="#183447" stroke="#183447" stroke-width="0.8"/>
+<text x="26" y="42" font-family="sans-serif" font-size="8" fill="#183447">Front U-joint steered live axle + yellow coilovers</text>
+<line x1="106" y1="47" x2="106" y2="93" stroke="#167c80" stroke-width="1.3"/>
+<polygon points="106,93 109.0,86.0 103.0,86.0" fill="#167c80"/>
+<text x="274" y="42" font-family="sans-serif" font-size="8" fill="#183447">White 5x11 armor + bent roll cage</text>
+<line x1="318" y1="47" x2="264" y2="59" stroke="#167c80" stroke-width="1.3"/>
+<polygon points="264,59 271.4841007947436,60.410047975821264 270.1825180478317,54.552925614717545" fill="#167c80"/>
+<text x="286" y="209" font-family="sans-serif" font-size="7" fill="#647580">Schematic layout - verify fit physically</text>
+</svg>

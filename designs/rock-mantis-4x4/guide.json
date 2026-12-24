@@ -1,0 +1,1417 @@
+{
+  "kicker": "ROCK MANTIS 4X4 / ILLUSTRATED 4WD BUILD GUIDE",
+  "title": "Rock Mantis 4x4",
+  "subtitle": "Articulated 4-link live-axle 4WD RC rock crawler with 3:1 central transfer gearbox, axle-mounted 3:1 linear-actuator front steering, 4-corner coilovers, and exoskeleton cage.",
+  "workflow_steps": "1. SORT & MEASURE PARTS  ->  2. FOLLOW 13 BUILD STEPS  ->  3. VERIFY EACH CHECK",
+  "footer_left": "Rock Mantis 4x4 - Authored stock-strict prototype (physical checks required)",
+  "status": "prototype-needs-verification",
+  "hero_diagram": "diagrams/hero.json",
+  "hero_badge": "COMPLETED PROTOTYPE ARCHITECTURE",
+  "hero_caption": "Schematic vector overview; part shades, cable lengths, and mold proportions are illustrative and not a CAD collision check.",
+  "summary_highlights": {
+    "heading": "13 assembly steps | 46 part codes | 262 pieces (100% owned stock)",
+    "text": "Cropped kit photos - True-scale 1:1 A4 axle ruler - Isometric + 2D hole-grid views - Shaft stacking strips - 2-channel RC truth table"
+  },
+  "introduction": "Rock Mantis 4x4 pairs a central 3:1 XL-motor transfer case with front and rear 90-degree knob-gear locked-spool live axles, six universal joints, gimbaled 4-link suspension, four angled coilovers, and a zero-bump-steer front linear-actuator steering pod.",
+  "how_to_read": "How to read diagrams: Muted gray shapes show previously built structure. Teal (#167c80) and warm orange (#d97724) highlight parts added in the current step. Arrows mark insertion or motion direction.",
+  "before_starting": "1) Measure AX3 (24 mm), AX4 (32 mm), AX8 (64 mm), AX10 (80 mm), and AX12 (96 mm) on the Page 4 1:1 ruler (print at 100%). 2) Bench-test BAT, RX, RC, MXL, and ML unloaded before Step 02 (cells not included in stock). 3) Test LA stroke and end-stop slip clutch before Step 08.",
+  "verification_notes": [
+    "All 46 requirement codes fit within recorded owned stock ceilings (zero unmapped or unknown-only parts).",
+    "Gear tooth counts (candidate 8T/24T), frame hole dimensions, and pin friction types require physical verification during dry-fit.",
+    "Locked-spool front and rear knob-gear drives maximize climbing grip without differential spider gears, producing wider turning scrub on high-grip floors."
+  ],
+  "disclaimer": "This manual is an evidence-grounded assembly prototype based on supplied kit imagery and standard-equivalent 1L = 8 mm Technic geometry. No physical build or CAD collision simulation has been performed; never force a tight connection.",
+  "part_visuals": {
+    "CF1": {
+      "label": "5x11 H-frame",
+      "note": "Lower skid + upper deck",
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.43,
+        0.0,
+        0.2,
+        0.415
+      ]
+    },
+    "F57": {
+      "label": "5x7 frame",
+      "note": "Front & rear axle housings",
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.0,
+        0.0,
+        0.195,
+        0.268
+      ]
+    },
+    "PNL": {
+      "label": "5x11 panel",
+      "note": "White roof + sloped hood",
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.21,
+        0.0,
+        0.19,
+        0.41
+      ]
+    },
+    "B15": {
+      "label": "15L liftarm",
+      "note": "Longitudinal main rails",
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.955,
+        0.0,
+        0.045,
+        0.56
+      ]
+    },
+    "B9": {
+      "label": "9L liftarm",
+      "note": "Hub & kingpin bridges",
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.815,
+        0.0,
+        0.04,
+        0.34
+      ]
+    },
+    "B7": {
+      "label": "7L liftarm",
+      "note": "4x upper links + 1x tie-rod",
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.77,
+        0.0,
+        0.04,
+        0.26
+      ]
+    },
+    "B5": {
+      "label": "5L liftarm",
+      "note": "Risers, clevises, crossbars",
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.72,
+        0.0,
+        0.045,
+        0.19
+      ]
+    },
+    "B3": {
+      "label": "3L liftarm",
+      "note": "Axle bridge spacer risers",
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.68,
+        0.0,
+        0.04,
+        0.11
+      ]
+    },
+    "B2": {
+      "label": "2L liftarm",
+      "note": "Sloped hood corner tabs",
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.64,
+        0.0,
+        0.04,
+        0.078
+      ]
+    },
+    "BB11": {
+      "label": "11.5L bent",
+      "note": "2x roll cage + 2x sliders",
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.07,
+        0.448,
+        0.345,
+        0.142
+      ]
+    },
+    "BL35": {
+      "label": "3x5 L-beam",
+      "note": "4x towers + 2x BAT ears",
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.545,
+        0.57,
+        0.115,
+        0.19
+      ]
+    },
+    "BL24": {
+      "label": "2x4 L-beam",
+      "note": "Steering pod stanchions",
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.42,
+        0.605,
+        0.085,
+        0.155
+      ]
+    },
+    "BT3": {
+      "label": "3x3 T-beam",
+      "note": "Blue C-yoke knuckle plates",
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.275,
+        0.64,
+        0.12,
+        0.12
+      ]
+    },
+    "SA": {
+      "label": "Susp. arm",
+      "note": "Lower 4-link trailing arms",
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.408,
+        0.392,
+        0.165,
+        0.048
+      ]
+    },
+    "SY": {
+      "label": "Yellow shock",
+      "note": "Front angled coilovers",
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.55,
+        0.378,
+        0.105,
+        0.06
+      ]
+    },
+    "SR": {
+      "label": "Red shock",
+      "note": "Rear angled coilovers",
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.675,
+        0.38,
+        0.11,
+        0.06
+      ]
+    },
+    "LA": {
+      "label": "Linear act.",
+      "note": "Front axle steering ram",
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.145,
+        0.38,
+        0.125,
+        0.06
+      ]
+    },
+    "UJ": {
+      "label": "U-joint (3L)",
+      "note": "4x shafts + 2x knuckles",
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.58,
+        0.61,
+        0.08,
+        0.068
+      ]
+    },
+    "CH": {
+      "label": "H-connector",
+      "note": "Front tie-rod uprights",
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.87,
+        0.518,
+        0.115,
+        0.052
+      ]
+    },
+    "CP2": {
+      "label": "2L perp conn",
+      "note": "Upper 4-link roll gimbals",
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.03,
+        0.67,
+        0.05,
+        0.09
+      ]
+    },
+    "CP3P": {
+      "label": "3L 2-pin conn",
+      "note": "Rock-slider standoffs",
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.11,
+        0.64,
+        0.06,
+        0.12
+      ]
+    },
+    "CP3C": {
+      "label": "3L hub post",
+      "note": "Outboard wheel bearings",
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.2,
+        0.64,
+        0.06,
+        0.12
+      ]
+    },
+    "KGT": {
+      "label": "Tan knob gear",
+      "note": "90-deg front & rear spools",
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.655,
+        0.458,
+        0.1,
+        0.05
+      ]
+    },
+    "G8": {
+      "label": "8T dark gear",
+      "note": "Transfer & steer pinions",
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.64,
+        0.345,
+        0.055,
+        0.022
+      ]
+    },
+    "G24": {
+      "label": "24T dark gear",
+      "note": "3:1 transfer output gear",
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.52,
+        0.295,
+        0.065,
+        0.035
+      ]
+    },
+    "G24S": {
+      "label": "24T rnd gear",
+      "note": "3:1 LA steering input gear",
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.65,
+        0.295,
+        0.065,
+        0.035
+      ]
+    },
+    "WHL": {
+      "label": "Road wheel",
+      "note": "4WD wheel + tire units",
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.175,
+        0.6,
+        0.19,
+        0.088
+      ]
+    },
+    "ASD4": {
+      "label": "4L stop axle",
+      "note": "2x pinions + 2x wheel stubs",
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.755,
+        0.65,
+        0.16,
+        0.04
+      ]
+    },
+    "ASO5": {
+      "label": "5.5L stop axl",
+      "note": "XL pinion + LA tie-rod pin",
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.705,
+        0.535,
+        0.21,
+        0.04
+      ]
+    },
+    "AX3": {
+      "label": "3L axle",
+      "note": "24 mm ML pinion starter",
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.712,
+        0.665,
+        0.058,
+        0.04
+      ]
+    },
+    "AX4": {
+      "label": "4L axle",
+      "note": "32 mm propshaft links",
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.77,
+        0.655,
+        0.055,
+        0.05
+      ]
+    },
+    "AX8": {
+      "label": "8L axle",
+      "note": "64 mm front inner drive",
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.865,
+        0.635,
+        0.055,
+        0.07
+      ]
+    },
+    "AX10": {
+      "label": "10L axle",
+      "note": "80 mm central 4WD shaft",
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.94,
+        0.615,
+        0.058,
+        0.09
+      ]
+    },
+    "AX12": {
+      "label": "12L white axl",
+      "note": "96 mm rear solid wheel axl",
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.545,
+        0.965,
+        0.45,
+        0.033
+      ]
+    },
+    "BF": {
+      "label": "1L full bush",
+      "note": "Rear inboard hub spacers",
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.935,
+        0.38,
+        0.05,
+        0.032
+      ]
+    },
+    "BH": {
+      "label": "0.5L bush",
+      "note": "2x pinions + 4x wheel hubs",
+      "src": "inventory/sources/spare-parts-kit.png",
+      "crop": [
+        0.94,
+        0.432,
+        0.045,
+        0.021
+      ]
+    },
+    "BLG": {
+      "label": "Gray bush",
+      "note": "Gear & shaft lock collars",
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.06,
+        0.9,
+        0.05,
+        0.055
+      ]
+    },
+    "P2G": {
+      "label": "2L gray pin",
+      "note": "Low-friction link pivots",
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.165,
+        0.87,
+        0.045,
+        0.08
+      ]
+    },
+    "P2B": {
+      "label": "2L black pin",
+      "note": "Rigid frame & panel pins",
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.25,
+        0.87,
+        0.04,
+        0.08
+      ]
+    },
+    "P3B": {
+      "label": "3L black pin",
+      "note": "Towers, bridges & BAT ears",
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.43,
+        0.835,
+        0.045,
+        0.115
+      ]
+    },
+    "PA2B": {
+      "label": "2L axle-pin",
+      "note": "Hub posts, gimbals & cage",
+      "src": "inventory/sources/beam-frame-kit.jpg",
+      "crop": [
+        0.34,
+        0.865,
+        0.04,
+        0.085
+      ]
+    },
+    "MXL": {
+      "label": "XL motor",
+      "note": "4WD propulsion (Ch A)",
+      "src": "inventory/sources/motor-kit.png",
+      "crop": [
+        0.005,
+        0.29,
+        0.215,
+        0.135
+      ]
+    },
+    "ML": {
+      "label": "L motor",
+      "note": "LA steering drive (Ch B)",
+      "src": "inventory/sources/motor-kit.png",
+      "crop": [
+        0.24,
+        0.37,
+        0.18,
+        0.12
+      ]
+    },
+    "BAT": {
+      "label": "Battery box",
+      "note": "Power box (cells unowned)",
+      "src": "inventory/sources/motor-kit.png",
+      "crop": [
+        0.605,
+        0.43,
+        0.38,
+        0.15
+      ]
+    },
+    "RX": {
+      "label": "2-Ch receiver",
+      "note": "Keep black dome clear",
+      "src": "inventory/sources/motor-kit.png",
+      "crop": [
+        0.215,
+        0.485,
+        0.18,
+        0.105
+      ]
+    },
+    "RC": {
+      "label": "Dial remote",
+      "note": "2-Ch drive + steer remote",
+      "src": "inventory/sources/motor-kit.png",
+      "crop": [
+        0.005,
+        0.59,
+        0.35,
+        0.15
+      ]
+    }
+  },
+  "part_groups": [
+    {
+      "title": "1. Sort frames, panels & straight/angled liftarms",
+      "subtitle": "Structural skeleton, live-axle housings, bridge risers, exoskeleton roll cage, and white armor panels (75 pieces).",
+      "codes": [
+        "CF1",
+        "F57",
+        "PNL",
+        "B15",
+        "B9",
+        "B7",
+        "B5",
+        "B3",
+        "B2",
+        "BB11",
+        "BL35",
+        "BL24",
+        "BT3"
+      ],
+      "note": "Count holes physically: B2=2, B3=3, B5=5, B7=7, B9=9, B15=15. Confirm CF1 5x11 H-frame crossbars and F57 5x7 ports before pinning."
+    },
+    {
+      "title": "2. Sort suspension, steering, drivetrain & RC electronics",
+      "subtitle": "4-link arms, coilovers, linear actuator, U-joints, connectors, gears, wheels, motors, and 2-channel RC gear (52 pieces).",
+      "codes": [
+        "SA",
+        "SY",
+        "SR",
+        "LA",
+        "UJ",
+        "CH",
+        "CP2",
+        "CP3P",
+        "CP3C",
+        "KGT",
+        "G8",
+        "G24",
+        "G24S",
+        "WHL",
+        "MXL",
+        "ML",
+        "BAT",
+        "RX",
+        "RC"
+      ],
+      "warning": "Bench-test electronics first: Insert user-supplied batteries matching compartment polarity, pair RC to RX, verify independent forward/reverse on MXL and ML, and check LA stroke unloaded. Power OFF before Step 02."
+    },
+    {
+      "title": "3. Measure axles, bushes & Technic pins (1:1 ruler)",
+      "subtitle": "Only 5/30 spare-kit axles and 1/11 beam-kit axles used. Separate low-friction P2G pins from P2B/P3B friction pins (135 pieces).",
+      "codes": [
+        "ASD4",
+        "ASO5",
+        "AX3",
+        "AX4",
+        "AX8",
+        "AX10",
+        "AX12",
+        "BF",
+        "BH",
+        "BLG",
+        "P2G",
+        "P2B",
+        "P3B",
+        "PA2B"
+      ],
+      "axle_ruler": [
+        {
+          "code": "AX3",
+          "length_l": 3,
+          "quantity": 1,
+          "label": "AX3   3L = 24 mm (ML steering starter)"
+        },
+        {
+          "code": "AX4",
+          "length_l": 4,
+          "quantity": 2,
+          "label": "AX4   4L = 32 mm (Propshafts; also check ASD4 ~4L x4 & ASO5 ~5.5L x2)"
+        },
+        {
+          "code": "AX8",
+          "length_l": 8,
+          "quantity": 1,
+          "label": "AX8   8L = 64 mm (Front transverse inner drive shaft)"
+        },
+        {
+          "code": "AX10",
+          "length_l": 10,
+          "quantity": 1,
+          "label": "AX10  10L = 80 mm (Central 4WD transfer output shaft)"
+        },
+        {
+          "code": "AX12",
+          "length_l": 12,
+          "quantity": 1,
+          "label": "AX12  12L = 96 mm (Long white rear solid axle; 11L fallback noted)"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Assemble central skid-belly H-frame & 4WD output shaft",
+      "summary": "Build the double-deck 5x11 H-frame spine, four vertical shock towers, and lower 24T transfer shaft.",
+      "parts": [
+        {
+          "code": "CF1",
+          "quantity": 2
+        },
+        {
+          "code": "B15",
+          "quantity": 2
+        },
+        {
+          "code": "BL35",
+          "quantity": 4
+        },
+        {
+          "code": "G24",
+          "quantity": 1
+        },
+        {
+          "code": "AX10",
+          "quantity": 1
+        },
+        {
+          "code": "BLG",
+          "quantity": 4
+        },
+        {
+          "code": "P3B",
+          "quantity": 8
+        }
+      ],
+      "axle_sequence": {
+        "from_label": "REAR END (ROW 9.5)",
+        "to_label": "FRONT END (ROW 0.5)",
+        "items": [
+          {
+            "index": 1,
+            "code": "CF1",
+            "role": "Rear bar (8,2)"
+          },
+          {
+            "index": 2,
+            "code": "BLG",
+            "role": "Rear spacer"
+          },
+          {
+            "index": 3,
+            "code": "BLG",
+            "role": "Gear lock"
+          },
+          {
+            "index": 4,
+            "code": "G24",
+            "role": "24T output"
+          },
+          {
+            "index": 5,
+            "code": "BLG",
+            "role": "Gear lock"
+          },
+          {
+            "index": 6,
+            "code": "BLG",
+            "role": "Front spacer"
+          },
+          {
+            "index": 7,
+            "code": "CF1",
+            "role": "Front bar (2,2)"
+          }
+        ]
+      },
+      "diagrams": [
+        {
+          "diagram": "diagrams/step-01a.json",
+          "caption": "Twin CF1 H-frames, B15 rails, BL35 x4 towers, and AX10 shaft."
+        },
+        {
+          "diagram": "diagrams/step-01b.json",
+          "caption": "CF1 5x11 map: P3B at corners, AX10 through (2,2) and (8,2)."
+        }
+      ],
+      "instructions": [
+        "Lay one CF1 H-frame flat (z=0). Pass AX10 (80 mm) through rear crossbar (8,2), thread BLG x2, G24, and BLG x2 inside the center bay, and exit front crossbar (2,2) with 1.5L protruding fore and aft.",
+        "Pin B15 x2 (15L rails) along outer flanks row=0 and row=4 using P3B x8 at cols 0, 1, 9, and 10 (2L overhang fore and aft).",
+        "Stand four BL35 towers upright at the corners (5L legs up) and press the upper CF1 H-frame onto the P3B pins 2L above the lower deck (z=+2)."
+      ],
+      "check": "AX10 spins freely with zero axial walk, 1.5L protrudes equally fore/aft, and upper CF1 sits parallel 2L above lower CF1."
+    },
+    {
+      "title": "Mount XL drive motor & 3:1 transfer pinion",
+      "summary": "Install MXL on the upper H-frame deck so G8 meshes vertically into G24 for high-torque 4WD reduction.",
+      "parts": [
+        {
+          "code": "MXL",
+          "quantity": 1
+        },
+        {
+          "code": "G8",
+          "quantity": 1
+        },
+        {
+          "code": "ASO5",
+          "quantity": 1
+        },
+        {
+          "code": "BLG",
+          "quantity": 2
+        },
+        {
+          "code": "P2B",
+          "quantity": 2
+        }
+      ],
+      "diagram": "diagrams/step-02.json",
+      "callout": "Motor shaft note: Inspect MXL physically. If its black cross-axle is permanently fixed, slide G8 directly onto it; if MXL has a recessed socket, seat ASO5 through the upper CF1 crossbars (2,2) and (8,2).",
+      "instructions": [
+        "Insert two P2B friction pins into the front mounting holes flanking the MXL rotary output.",
+        "Pass ASO5 through the upper CF1 crossbar hole (2,2) at z=+2, thread BLG, G8 (candidate 8T pinion), and BLG directly above G24, and support the shaft tip in rear crossbar hole (8,2).",
+        "Press MXL onto the upper CF1 crossbar so G8 meshes cleanly with G24 across the 2L (16 mm) vertical center spacing. Dress MXL's attached cable upward between the rear shock towers."
+      ],
+      "check": "Turning AX10 by hand rotates G24 and G8 smoothly at a 3:1 ratio without binding or spreading the two H-frames."
+    },
+    {
+      "title": "Build rear live-axle pumpkin & 90-deg knob-gear spool",
+      "summary": "Assemble the locked-spool right-angle final drive inside a 5L-wide x 7L-long rear F57 housing.",
+      "parts": [
+        {
+          "code": "F57",
+          "quantity": 1
+        },
+        {
+          "code": "KGT",
+          "quantity": 2
+        },
+        {
+          "code": "ASD4",
+          "quantity": 1
+        },
+        {
+          "code": "AX12",
+          "quantity": 1
+        },
+        {
+          "code": "BH",
+          "quantity": 1
+        },
+        {
+          "code": "BLG",
+          "quantity": 2
+        }
+      ],
+      "axle_sequence": {
+        "from_label": "LEFT SIDE (COL 0)",
+        "to_label": "RIGHT SIDE (COL 4)",
+        "items": [
+          {
+            "index": 1,
+            "code": "F57",
+            "role": "Left wall (0,3)"
+          },
+          {
+            "index": 2,
+            "code": "KGT",
+            "role": "Driven gear (x=1)"
+          },
+          {
+            "index": 3,
+            "code": "BLG",
+            "role": "Center-right gap"
+          },
+          {
+            "index": 4,
+            "code": "BLG",
+            "role": "Right lock (x=3)"
+          },
+          {
+            "index": 5,
+            "code": "F57",
+            "role": "Right wall (4,3)"
+          }
+        ]
+      },
+      "diagrams": [
+        {
+          "diagram": "diagrams/step-03a.json",
+          "caption": "90-degree 1:1 KGT spool mesh inside Rear F57: zero spider gears required."
+        },
+        {
+          "diagram": "diagrams/step-03b.json",
+          "caption": "Rear F57 hole map (5 cols wide x 7 rows long): pinion at (2,6), AX12 across (0,3)-(4,3)."
+        }
+      ],
+      "instructions": [
+        "Orient one F57 horizontally with its 5-hole ends facing front/rear (cols 0..4) and 7-hole rails on left/right (rows 0..6).",
+        "From inside the F57 cavity, push ASD4 (4L stopped axle) forward through chassis-facing center hole (2,6) after sliding one KGT knob gear onto the inner stop end; lock the outside with BH (0.5L half-bush).",
+        "Slide AX12 (12L = 96 mm long white axle) transversely through left side port (0,3), thread the second KGT at x=1 (meshing at 90 degrees with the pinion lobes) plus BLG x2 on the right side, and exit right port (4,3) centered equally."
+      ],
+      "check": "Spinning ASD4 drives AX12 smoothly through 90 degrees with zero lobe skipping, and ASD4's flat inner gear face clears AX12 at row 3."
+    },
+    {
+      "title": "Add rear outboard hub bridges, bearings & rear wheels",
+      "summary": "Widen and brace the rear live axle in double shear out to x=-2 and x=+6, then mount both rear wheels.",
+      "parts": [
+        {
+          "code": "B3",
+          "quantity": 4
+        },
+        {
+          "code": "B9",
+          "quantity": 2
+        },
+        {
+          "code": "CP3C",
+          "quantity": 2
+        },
+        {
+          "code": "PA2B",
+          "quantity": 4
+        },
+        {
+          "code": "P3B",
+          "quantity": 2
+        },
+        {
+          "code": "P2B",
+          "quantity": 6
+        },
+        {
+          "code": "BF",
+          "quantity": 2
+        },
+        {
+          "code": "BH",
+          "quantity": 2
+        },
+        {
+          "code": "WHL",
+          "quantity": 2
+        }
+      ],
+      "diagram": "diagrams/step-04.json",
+      "instructions": [
+        "Place two B3 risers along rows 2..4 on top of F57 rails (cols 0 and 4, z=+1) and lay one B9 (9L dark-gray bridge) transversely across row 3 (z=+2, spanning x=-2..+6); lock both sides down into F57 (0,3) and (4,3) using P3B x2.",
+        "Pin two B3 risers underneath F57 rails (z=-1) at (0,2),(0,4),(4,2),(4,4) using P2B x4, then pin the lower B9 bridge across row 3 (z=-2, x=-2..+6) using P2B x2 at (0,3) and (4,3).",
+        "Slide BF (1L full bush) onto each side of AX12, insert PA2B axle-pins into top and bottom of two CP3C 3L center-pin posts, and snap the CP3C posts onto AX12 between the upper and lower B9 end holes at x=-2 and x=+6.",
+        "Slide BH (0.5L spacer) onto each outer AX12 tip (omit BH if your white axle measures 11L) and press WHL x2 rear wheels firmly onto the cross-axle ends."
+      ],
+      "check": "Both rear wheels sit square without camber sag, supported by outboard CP3C bearings, and rotate together smoothly when turning the ASD4 pinion."
+    },
+    {
+      "title": "Link rear 4-link suspension, U-joint shaft & red shocks",
+      "summary": "Connect the rear live axle to the central chassis with gimbaled 4-links, phased U-joints, and red coilovers.",
+      "parts": [
+        {
+          "code": "SA",
+          "quantity": 2
+        },
+        {
+          "code": "B7",
+          "quantity": 2
+        },
+        {
+          "code": "CP2",
+          "quantity": 4
+        },
+        {
+          "code": "UJ",
+          "quantity": 2
+        },
+        {
+          "code": "AX4",
+          "quantity": 1
+        },
+        {
+          "code": "SR",
+          "quantity": 2
+        },
+        {
+          "code": "P2G",
+          "quantity": 12
+        },
+        {
+          "code": "PA2B",
+          "quantity": 4
+        }
+      ],
+      "diagram": "diagrams/step-05.json",
+      "instructions": [
+        "Assemble the rear double-cardan propshaft: press UJ -> AX4 (4L) -> UJ with both inner U-joint yokes aligned in the EXACT SAME PLANE (in-phase), then slide one end onto the rear AX10 transfer stub and the other onto the rear ASD4 pinion.",
+        "Pivot two SA lower trailing arms from the rear lower B15 rail overhang back to the lower rear F57 side rails using four P2G low-friction gray pins (~6L pivot span matching the propshaft arc).",
+        "Build two roll-articulating upper links: fit CP2 perpendicular gimbals onto both ends of two B7 (7L) bars using PA2B x4, then pin them with P2G x4 from the upper CF1 rear rail to the upper rear B9 bridge.",
+        "Pin SR x2 (red coilover shocks) diagonally using P2G x4 from the top holes of the rear BL35 shock towers down to the rear upper B9 bridge."
+      ],
+      "check": "Press down and twist one rear tire: the rear axle articulates >20 degrees in roll and springs back cleanly while AX10 turns both rear wheels without U-joint binding."
+    },
+    {
+      "title": "Build front live-axle pumpkin & fixed kingpin bridges",
+      "summary": "Assemble the front 90-degree spool housing and elevated z=+/-3 kingpin bridges for C-yoke clearance.",
+      "parts": [
+        {
+          "code": "F57",
+          "quantity": 1
+        },
+        {
+          "code": "KGT",
+          "quantity": 2
+        },
+        {
+          "code": "ASD4",
+          "quantity": 1
+        },
+        {
+          "code": "AX8",
+          "quantity": 1
+        },
+        {
+          "code": "BH",
+          "quantity": 1
+        },
+        {
+          "code": "BLG",
+          "quantity": 2
+        },
+        {
+          "code": "B3",
+          "quantity": 6
+        },
+        {
+          "code": "B5",
+          "quantity": 2
+        },
+        {
+          "code": "B9",
+          "quantity": 2
+        },
+        {
+          "code": "P3B",
+          "quantity": 8
+        },
+        {
+          "code": "P2B",
+          "quantity": 4
+        }
+      ],
+      "diagrams": [
+        {
+          "diagram": "diagrams/step-06a.json",
+          "caption": "Front F57 spool drive on AX8 + z=+/-3 B9 kingpin bridges leaving a 5L C-yoke window."
+        },
+        {
+          "diagram": "diagrams/step-06b.json",
+          "caption": "Non-overlapping top P3B (y=2,4) vs bottom P2B (y=1,5) riser pin coordinates on Front F57."
+        }
+      ],
+      "instructions": [
+        "Orient the second F57 (5 cols wide x 7 rows long) with rear pinion hole (2,0) facing the chassis. Install ASD4 + KGT + BH longitudinally at (2,0) and slide AX8 (8L = 64 mm) transversely through (0,3)-(4,3) with the driven KGT at x=1 and BLG x2 on the right so 1.5L protrudes past each side.",
+        "Stack two B3 risers per side on top of F57 (z=+1 and z=+2 along rows 2..4, cols 0 and 4), pin down into F57 at y=2 and y=4 with P3B x4, then cap with the upper B9 kingpin bridge along row 3 (z=+3, x=-2..+6) pinned at y=3 with P3B x2.",
+        "Underneath F57, pin B5 x2 along rows 1..5 (z=-1, cols 0 and 4) using P2B x4 at y=1 and y=5, add B3 x2 at z=-2 (rows 2..4), and lock the lower B9 kingpin bridge at z=-3 (row 3, x=-2..+6) with P3B x2 at y=3."
+      ],
+      "check": "Upper and lower B9 bridges sit rigid and parallel at z=+3 and z=-3, and AX8 protrudes 1.5L cleanly into the center of both outboard windows."
+    },
+    {
+      "title": "Install U-joint C-yoke steering knuckles, tie-rod & front wheels",
+      "summary": "Center two CV U-joints on the kingpin axes inside blue BT3 C-yokes, link the laminated tie-rod, and mount front tires.",
+      "parts": [
+        {
+          "code": "UJ",
+          "quantity": 2
+        },
+        {
+          "code": "BT3",
+          "quantity": 4
+        },
+        {
+          "code": "CP3C",
+          "quantity": 2
+        },
+        {
+          "code": "CH",
+          "quantity": 2
+        },
+        {
+          "code": "PA2B",
+          "quantity": 4
+        },
+        {
+          "code": "P2B",
+          "quantity": 8
+        },
+        {
+          "code": "P2G",
+          "quantity": 6
+        },
+        {
+          "code": "B7",
+          "quantity": 1
+        },
+        {
+          "code": "B5",
+          "quantity": 2
+        },
+        {
+          "code": "ASD4",
+          "quantity": 2
+        },
+        {
+          "code": "BH",
+          "quantity": 2
+        },
+        {
+          "code": "WHL",
+          "quantity": 2
+        }
+      ],
+      "axle_sequence": {
+        "from_label": "OUTER WHEEL HUB",
+        "to_label": "KNUCKLE U-JOINT",
+        "items": [
+          {
+            "index": 1,
+            "code": "ASD4",
+            "role": "Outer stop head"
+          },
+          {
+            "index": 2,
+            "code": "WHL",
+            "role": "Front wheel hub"
+          },
+          {
+            "index": 3,
+            "code": "BH",
+            "role": "0.5L hub spacer"
+          },
+          {
+            "index": 4,
+            "code": "CP3C",
+            "role": "Center pin hole"
+          },
+          {
+            "index": 5,
+            "code": "UJ",
+            "role": "Outer CV socket"
+          }
+        ]
+      },
+      "diagram": "diagrams/step-07.json",
+      "instructions": [
+        "Slide UJ x2 onto AX8's ends so each cardan pivot aligns with kingpins x=-2 and x=+6. Sandwich CP3C outboard bearing posts (PA2B x4) and CH steering struts (P2B x4) between upper/lower blue BT3 C-yoke plates (z=+/-2), and pivot both C-yokes inside the B9 bridges on P2G x4 kingpins.",
+        "Laminate B7 with two overlapping B5 clevis bars (P2B x4) into a rigid 9-hole tie-rod and pin its ends across the left/right CH forward barrels with P2G x2.",
+        "Pass ASD4 x2 stopped stub axles inward through WHL front wheels, BH half-bushes, and CP3C center holes straight into the outer UJ sockets."
+      ],
+      "check": "Slide the tie-rod left/right while spinning the front pinion: both front wheels steer smoothly in unison without rubbing C-yokes or binding U-joints."
+    },
+    {
+      "title": "Mount folded 3:1 linear-actuator steering pod on front axle",
+      "summary": "Install LA and ML side-by-side atop the front kingpin bridge for high-force, zero-bump-steer front steering.",
+      "parts": [
+        {
+          "code": "LA",
+          "quantity": 1
+        },
+        {
+          "code": "ML",
+          "quantity": 1
+        },
+        {
+          "code": "BL24",
+          "quantity": 4
+        },
+        {
+          "code": "G8",
+          "quantity": 1
+        },
+        {
+          "code": "G24S",
+          "quantity": 1
+        },
+        {
+          "code": "AX3",
+          "quantity": 1
+        },
+        {
+          "code": "ASO5",
+          "quantity": 1
+        },
+        {
+          "code": "BLG",
+          "quantity": 2
+        },
+        {
+          "code": "P2B",
+          "quantity": 6
+        },
+        {
+          "code": "P2G",
+          "quantity": 1
+        }
+      ],
+      "diagram": "diagrams/step-08.json",
+      "callout": "Actuator pre-center: Before dropping ASO5 into the tie-rod, turn G24S by hand until LA's piston rod is at exact mid-stroke (~1.5L extended), and align the front wheels straight ahead.",
+      "instructions": [
+        "Bolt two BL24 stanchions on the left side and two BL24 stanchions on the right side of the front upper B9 kingpin bridge (z=+3) using P2B x4.",
+        "Anchor LA's cylinder trunnion hole between the right BL24 stanchions with one P2G pivot pin so its rotary input axle points left along the front lane; slide G24S (24T-candidate round gear) and one BLG onto LA's input axle.",
+        "Pin ML parallel 2L behind LA onto the left BL24 stanchions with P2B x2, fitting G8 (8T-candidate pinion, using AX3 if ML has a female socket) so G8 meshes cleanly with G24S across the 2L spacing.",
+        "With LA centered at mid-stroke and wheels pointed straight, drop ASO5 vertically through LA's piston rod eye into the double-shear tie-rod clevis slot at x=+2 and secure underneath with one BLG bush."
+      ],
+      "check": "LA's leadscrew holds front steering angle firmly against hand deflection on the tires; turning G8 rotates G24S 3:1 to sweep steering smoothly left and right."
+    },
+    {
+      "title": "Link front 4-link suspension, U-joint shaft & yellow shocks",
+      "summary": "Join the complete steered front axle to the central skid chassis with gimbaled 4-links, phased U-joints, and yellow coilovers.",
+      "parts": [
+        {
+          "code": "SA",
+          "quantity": 2
+        },
+        {
+          "code": "B7",
+          "quantity": 2
+        },
+        {
+          "code": "CP2",
+          "quantity": 4
+        },
+        {
+          "code": "UJ",
+          "quantity": 2
+        },
+        {
+          "code": "AX4",
+          "quantity": 1
+        },
+        {
+          "code": "SY",
+          "quantity": 2
+        },
+        {
+          "code": "P2G",
+          "quantity": 12
+        },
+        {
+          "code": "PA2B",
+          "quantity": 4
+        }
+      ],
+      "diagram": "diagrams/step-09.json",
+      "instructions": [
+        "Assemble the front double-cardan propshaft (UJ -> AX4 -> UJ) with both inner U-joint yokes aligned in-phase, coupling the front AX10 transfer output stub to the front ASD4 axle pinion.",
+        "Connect two SA lower leading arms from the front lower B15 rail overhang forward to the front F57 lower rails using P2G x4 low-friction pins.",
+        "Assemble two gimbaled upper links from B7 x2, CP2 x4, and PA2B x4, then pin them with P2G x4 between the upper CF1 front rail and the front upper B9 bridge.",
+        "Mount SY x2 (yellow coilover shocks) diagonally with P2G x4 from the top of the front BL35 shock towers down to the front upper B9 bridge. Loop ML's cable loosely with slack for full droop."
+      ],
+      "check": "All four wheels rest level; twisting front vs rear axles in opposite directions demonstrates deep diagonal crawler articulation with zero bump steer on the front tires."
+    },
+    {
+      "title": "Install upper battery cradle, receiver & stage remote",
+      "summary": "Mount BAT and RX securely above the central transfer deck and prepare RC for channel pairing.",
+      "parts": [
+        {
+          "code": "BL35",
+          "quantity": 2
+        },
+        {
+          "code": "B5",
+          "quantity": 2
+        },
+        {
+          "code": "BAT",
+          "quantity": 1
+        },
+        {
+          "code": "RX",
+          "quantity": 1
+        },
+        {
+          "code": "RC",
+          "quantity": 1
+        },
+        {
+          "code": "P3B",
+          "quantity": 4
+        },
+        {
+          "code": "P2B",
+          "quantity": 4
+        }
+      ],
+      "diagram": "diagrams/step-10.json",
+      "instructions": [
+        "Pin two B5 crossbars across the upper CF1 deck (one forward shelf for RX, one rear shock-tower brace) using P2B x2.",
+        "Mount RX onto the forward B5 shelf using P2B x2 with its black sensor dome facing upward and clear of surrounding beams.",
+        "Pin the remaining two BL35 brackets upright at the front and rear of the central battery bay with P3B x2, set BAT between them, and slide two P3B quick-release retaining pins through BAT's Technic mounting ears. Stage RC nearby with power switches OFF."
+      ],
+      "check": "BAT is locked against roll during steep climbs yet releases cleanly by pulling two P3B ear pins; RX's dome and power switch remain unobstructed."
+    },
+    {
+      "title": "Build exoskeleton roll cage & lower rock sliders",
+      "summary": "Frame the cab with overhead BB11 roll-cage arches and protect the side flanks with angled BB11 rock sliders.",
+      "parts": [
+        {
+          "code": "BB11",
+          "quantity": 4
+        },
+        {
+          "code": "CP3P",
+          "quantity": 4
+        },
+        {
+          "code": "B5",
+          "quantity": 2
+        },
+        {
+          "code": "PA2B",
+          "quantity": 8
+        },
+        {
+          "code": "P2B",
+          "quantity": 8
+        }
+      ],
+      "diagram": "diagrams/step-11.json",
+      "instructions": [
+        "Insert PA2B axle-pins into both end cross-axle holes of two BB11 (11.5L double-bent beams) and arch them overhead from the front BL35 shock towers to the rear BL35 shock towers as left and right roll-cage rails.",
+        "Tie the left and right overhead BB11 arches 5L apart across the cab roof using two B5 crossbars and four P2B pins.",
+        "Pin four CP3P lateral standoffs outward along the left and right B15 chassis rails using P2B x4, then lock the remaining two BB11 beams horizontally/angled along the lower flanks with PA2B x4 as rock sliders."
+      ],
+      "check": "Lifting the crawler gently by the overhead roll cage feels solid, and full-lock front tires clear the front tips of the lower rock sliders at full compression."
+    },
+    {
+      "title": "Fit white 5x11 roof canopy & sloped front hood armor",
+      "summary": "Pin both white PNL armor shells onto the exoskeleton cage to complete the Rock Mantis 4x4 silhouette.",
+      "parts": [
+        {
+          "code": "PNL",
+          "quantity": 2
+        },
+        {
+          "code": "B2",
+          "quantity": 4
+        },
+        {
+          "code": "P2B",
+          "quantity": 8
+        }
+      ],
+      "diagram": "diagrams/step-12.json",
+      "instructions": [
+        "Set one white PNL (5x11 panel) across the overhead roll-cage B5 crossbars above BAT and fasten its four corner pin holes with P2B x4, keeping the forward RX dome window uncovered.",
+        "Attach four B2 (2-hole tabs) to the forward roll-cage A-pillar and front shock-tower holes with P2B x4, then snap the second white PNL across them as a sloped front hood shell over the steering bay."
+      ],
+      "check": "Both white panels sit rattle-free without pressing on any motor wire, RX dome, BAT switch, or front shock spring."
+    },
+    {
+      "title": "Wire RC channels, pair remote & run crawler bench test",
+      "summary": "Connect existing motor/receiver leads (no new parts added), verify steering stroke limits, and test 4WD crawling.",
+      "parts": [],
+      "diagram": "diagrams/step-13.json",
+      "instructions": [
+        "Confirm BAT and RC power switches are OFF and compatible user-supplied cells are installed observing compartment polarity markings. Plug RX's main power lead into BAT.",
+        "Connect MXL (central 4WD drive motor) to RX Channel A, and connect ML (front linear-actuator steering motor) to RX Channel B. Tuck all slack loops inside the roll cage well clear of AX10, U-joints, and tires.",
+        "Hold the crawler lifted off the table, switch BAT and RC ON on matching channel numbers, and pulse Channel A lightly to confirm all four wheels turn in the same forward/reverse direction.",
+        "Pulse Channel B in short taps to verify left/right linear-actuator steering travel; release the dial immediately at full lock if LA has no internal slip-clutch click."
+      ],
+      "table": {
+        "title": "ROCK MANTIS 4x4 - TWO-CHANNEL CONTROL & MOTION TRUTH TABLE",
+        "headers": [
+          "Desired Maneuver",
+          "Ch A (MXL 4WD Drive)",
+          "Ch B (ML + LA Steering)",
+          "Expected Crawler Response"
+        ],
+        "rows": [
+          [
+            "Crawl straight forward",
+            "Forward (slow-med)",
+            "Released (hold angle)",
+            "All 4 locked-spool wheels pull forward"
+          ],
+          [
+            "Crawl straight reverse",
+            "Reverse (slow-med)",
+            "Released (hold angle)",
+            "All 4 wheels back down obstacle"
+          ],
+          [
+            "Steer left on rock",
+            "Forward or stopped",
+            "Pulse Left -> release",
+            "LA pushes tie-rod right; front wheels hold left"
+          ],
+          [
+            "Steer right on rock",
+            "Forward or stopped",
+            "Pulse Right -> release",
+            "LA pulls tie-rod left; front wheels hold right"
+          ],
+          [
+            "Return wheels straight",
+            "Stopped or rolling",
+            "Tap opposite to center",
+            "LA centers tie-rod; leadscrew resists kickback"
+          ],
+          [
+            "Emergency / end-lock stop",
+            "Release to neutral",
+            "Release immediately",
+            "Prevents stalling ML at LA travel end-stop"
+          ]
+        ]
+      },
+      "check": "All 4 tires drive in the same direction, steering holds angle without back-driving, zero wires touch spinning U-joints, and suspension articulates freely over a 40-50 mm indoor book step."
+    }
+  ],
+  "final_summary": {
+    "title": "Final reconciliation, pre-crawl checklist & provenance",
+    "subtitle": "Every piece added across Steps 01-13 reconciles identically with designs/rock-mantis-4x4/parts.json (262 total pieces).",
+    "rows": [
+      {
+        "part": "CF1 / F57 / PNL (frames & panels)",
+        "total": "2 / 2 / 2",
+        "distribution": "CF1: S01 x2 | F57: S03 x1, S06 x1 | PNL: S12 x2"
+      },
+      {
+        "part": "B15 / B9 / B7 (long liftarms)",
+        "total": "2 / 4 / 5",
+        "distribution": "B15: S01 x2 | B9: S04 x2, S06 x2 | B7: S05 x2, S07 x1, S09 x2"
+      },
+      {
+        "part": "B5 / B3 / B2 (short liftarms)",
+        "total": "8 / 10 / 4",
+        "distribution": "B5: S06-S11 (2 each) | B3: S04 x4, S06 x6 | B2: S12 x4"
+      },
+      {
+        "part": "BB11 / BL35 / BL24 / BT3 (angled)",
+        "total": "4 / 6 / 4 / 4",
+        "distribution": "BB11: S11 x4 | BL35: S01 x4, S10 x2 | BL24: S08 x4 | BT3: S07 x4"
+      },
+      {
+        "part": "SA / SY / SR / LA (susp. & steer)",
+        "total": "4 / 2 / 2 / 1",
+        "distribution": "SA: S05 x2, S09 x2 | SY: S09 x2 | SR: S05 x2 | LA: S08 x1"
+      },
+      {
+        "part": "UJ / CH / CP2 / CP3P / CP3C",
+        "total": "6 / 2 / 8 / 4 / 4",
+        "distribution": "UJ: S05,S07,S09 (2 ea) | CH: S07 x2 | CP2: S05,S09 | CP3P: S11 | CP3C: S04,S07"
+      },
+      {
+        "part": "KGT / G8 / G24 / G24S / WHL",
+        "total": "4 / 2 / 1 / 1 / 4",
+        "distribution": "KGT: S03,S06 | G8: S02,S08 | G24: S01 | G24S: S08 | WHL: S04 x2, S07 x2"
+      },
+      {
+        "part": "ASD4 / ASO5 / AX3..AX10 / AX12",
+        "total": "4 / 2 / 5 / 1",
+        "distribution": "ASD4: S03,S06,S07 | ASO5: S02,S08 | Spare axles: 5/30 | Beam white axle: 1/11"
+      },
+      {
+        "part": "BF / BH / BLG (axle bushes)",
+        "total": "2 / 6 / 12",
+        "distribution": "BF: S04 x2 | BH: S03 x1, S04 x2, S06 x1, S07 x2 | BLG: S01-S03, S06, S08"
+      },
+      {
+        "part": "P2G / P2B / P3B / PA2B (pins)",
+        "total": "31 / 46 / 22 / 24",
+        "distribution": "P2G: pivots | P2B: rigid structure | P3B: towers/bridges/BAT | PA2B: posts/cage"
+      },
+      {
+        "part": "MXL / ML / BAT / RX / RC (RC kit)",
+        "total": "1 each (5)",
+        "distribution": "MXL: S02 | ML: S08 | BAT, RX, RC: S10 (wired & tested in S13)"
+      }
+    ],
+    "pre_run_check": "1) Both fore and aft double-U-joint propshafts are phased with inner yokes aligned. 2) Front linear actuator LA is centered at mid-stroke with straight wheels and end-stop behavior verified. 3) All motor/receiver wires sit clear of U-joints, gears, and tires. 4) Start crawling tests lifted off the ground at lowest speed.",
+    "limitations": "Scope & honesty limits: Authored from product evidence (inventory/parts.json) without physical build or CAD simulation. Locked-spool front/rear drives scrub during tight turns on high-grip floors. User-supplied batteries required.",
+    "references": [
+      "Owned stock ledger & receipts: inventory/parts.json (checked via tools/inventory.mjs check --strict)",
+      "Product photo evidence: inventory/sources/beam-frame-kit.jpg, spare-parts-kit.png, motor-kit.png",
+      "Adversarial verification audit: designs/rock-mantis-4x4/VERIFICATION.md"
+    ]
+  }
+}
