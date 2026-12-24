@@ -1,0 +1,219 @@
+{
+  "width": 460,
+  "height": 175,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 2,
+      "y": 2,
+      "width": 456,
+      "height": 171,
+      "rx": 8,
+      "fill": "#f8fafb",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1
+    },
+    {
+      "type": "badge",
+      "x": 12,
+      "y": 10,
+      "text": "STEP 09 | 90-DEGREE BEVEL & BULL-GEAR SOLID REAR DRIVETRAIN",
+      "fill": "#167c80",
+      "text_color": "#ffffff",
+      "size": 8
+    },
+    {
+      "type": "text",
+      "x": 14,
+      "y": 165,
+      "text": "Left: top cutaway of upper F57 bevel stage | Right: side drop from GDG to GLRG",
+      "size": 7.5,
+      "fill": "#647580"
+    },
+    {
+      "type": "roundrect",
+      "x": 26,
+      "y": 50,
+      "width": 48,
+      "height": 54,
+      "rx": 6,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "text",
+      "x": 38,
+      "y": 80,
+      "text": "MXL",
+      "size": 8,
+      "fill": "#647580"
+    },
+    {
+      "type": "roundrect",
+      "x": 76,
+      "y": 38,
+      "width": 146,
+      "height": 98,
+      "rx": 5,
+      "fill": "#dfe6ea",
+      "stroke": "#647580",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "rect",
+      "x": 72,
+      "y": 74,
+      "width": 72,
+      "height": 6,
+      "fill": "#2d3b45",
+      "stroke": "#183447",
+      "stroke_width": 0.9
+    },
+    {
+      "type": "roundrect",
+      "x": 116,
+      "y": 64,
+      "width": 12,
+      "height": 26,
+      "rx": 2,
+      "fill": "#f5c799",
+      "stroke": "#d97724",
+      "stroke_width": 1.5
+    },
+    {
+      "type": "text",
+      "x": 82,
+      "y": 60,
+      "text": "~5L AXS + GBT#1",
+      "size": 7,
+      "fill": "#d97724"
+    },
+    {
+      "type": "rect",
+      "x": 142,
+      "y": 30,
+      "width": 6,
+      "height": 114,
+      "fill": "#2d3b45",
+      "stroke": "#183447",
+      "stroke_width": 0.9
+    },
+    {
+      "type": "roundrect",
+      "x": 132,
+      "y": 66,
+      "width": 26,
+      "height": 10,
+      "rx": 2,
+      "fill": "#f5c799",
+      "stroke": "#d97724",
+      "stroke_width": 1.5
+    },
+    {
+      "type": "roundrect",
+      "x": 130,
+      "y": 98,
+      "width": 30,
+      "height": 12,
+      "rx": 2,
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1.5
+    },
+    {
+      "type": "text",
+      "x": 162,
+      "y": 75,
+      "text": "GBT#2 (90 deg)",
+      "size": 7,
+      "fill": "#d97724"
+    },
+    {
+      "type": "text",
+      "x": 162,
+      "y": 108,
+      "text": "GDG spur",
+      "size": 7,
+      "fill": "#167c80"
+    },
+    {
+      "type": "line",
+      "x1": 244,
+      "y1": 34,
+      "x2": 244,
+      "y2": 152,
+      "stroke": "#d7e2e8",
+      "width": 1.2
+    },
+    {
+      "type": "circle",
+      "cx": 330,
+      "cy": 64,
+      "r": 16,
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1.6
+    },
+    {
+      "type": "circle",
+      "cx": 330,
+      "cy": 64,
+      "r": 4,
+      "fill": "#2d3b45",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "text",
+      "x": 354,
+      "y": 67,
+      "text": "GDG (~7L shaft)",
+      "size": 7.5,
+      "fill": "#167c80"
+    },
+    {
+      "type": "circle",
+      "cx": 330,
+      "cy": 114,
+      "r": 30,
+      "fill": "#f5c799",
+      "stroke": "#d97724",
+      "stroke_width": 1.8
+    },
+    {
+      "type": "circle",
+      "cx": 330,
+      "cy": 114,
+      "r": 5,
+      "fill": "#2d3b45",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "text",
+      "x": 366,
+      "y": 116,
+      "text": "GLRG bull gear",
+      "size": 7.5,
+      "fill": "#d97724"
+    },
+    {
+      "type": "text",
+      "x": 366,
+      "y": 129,
+      "text": "on ~11L live AXS",
+      "size": 7,
+      "fill": "#183447"
+    },
+    {
+      "type": "badge",
+      "x": 266,
+      "y": 144,
+      "text": "BLG x6 LOCK ALL 3 SHAFTS",
+      "fill": "#183447",
+      "text_color": "#ffffff",
+      "size": 7
+    }
+  ]
+}

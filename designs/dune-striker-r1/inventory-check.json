@@ -1,0 +1,792 @@
+{
+  "design": "Dune Striker R1",
+  "origin": "authored",
+  "strict": true,
+  "status": "needs_verification",
+  "buildable_within_recorded_stock": true,
+  "rows": [
+    {
+      "part_id": "frame-5x11-dark-gray",
+      "codes": [
+        "F511"
+      ],
+      "description": "5 x 11 open-center H-frame, dark gray",
+      "required": 2,
+      "match_status": "tentative",
+      "notes": [
+        "Main inline chassis spine frames; count holes and verify 5 x 11 geometry physically."
+      ],
+      "candidates": [],
+      "owned_known": 2,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "frame-5x7",
+      "codes": [
+        "F57"
+      ],
+      "description": "5 x 7 rectangular Technic frame",
+      "required": 4,
+      "match_status": "tentative",
+      "notes": [
+        "2 in front sprung steering module (lower rack cradle + upper worm lid), 2 in rear trailing-arm gearbox pod."
+      ],
+      "candidates": [],
+      "owned_known": 4,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "panel-5x11-white",
+      "codes": [
+        "PNL11"
+      ],
+      "description": "5 x 11 rectangular side panel, white",
+      "required": 2,
+      "match_status": "tentative",
+      "notes": [
+        "Left and right desert buggy side pods; confirm corner pin-hole spacing physically."
+      ],
+      "candidates": [],
+      "owned_known": 2,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "beam-15l-light-gray",
+      "codes": [
+        "BL15"
+      ],
+      "description": "15-hole straight liftarm, light gray",
+      "required": 2,
+      "match_status": "exact",
+      "notes": [
+        "Lower longitudinal chassis rails splicing front and rear 5 x 11 spine frames."
+      ],
+      "candidates": [],
+      "owned_known": 4,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "beam-13l-white",
+      "codes": [
+        "BW13"
+      ],
+      "description": "13-hole straight liftarm, white",
+      "required": 2,
+      "match_status": "exact",
+      "notes": [
+        "Upper longitudinal battery-bay and receiver deck rails."
+      ],
+      "candidates": [],
+      "owned_known": 4,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "beam-9l-dark-gray",
+      "codes": [
+        "BD9"
+      ],
+      "description": "9-hole straight liftarm, dark gray",
+      "required": 2,
+      "match_status": "exact",
+      "notes": [
+        "Upper trailing swing-arm rails tying rear gearbox pod to main spine hinge."
+      ],
+      "candidates": [],
+      "owned_known": 4,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "beam-7l-light-gray",
+      "codes": [
+        "BL7"
+      ],
+      "description": "7-hole straight liftarm, light gray",
+      "required": 4,
+      "match_status": "exact",
+      "notes": [
+        "2 battery floor cross-supports, 1 front bumper bar, 1 rear shock-tower cross-brace."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "beam-5l-gray",
+      "codes": [
+        "BG5"
+      ],
+      "description": "5-hole straight liftarm, gray",
+      "required": 7,
+      "match_status": "exact",
+      "notes": [
+        "1 front tower brace, 4 front parallel suspension links, 2 roll-cage roof crossbars."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "beam-3l-dark-gray",
+      "codes": [
+        "BD3"
+      ],
+      "description": "3-hole straight liftarm, dark gray",
+      "required": 6,
+      "match_status": "exact",
+      "notes": [
+        "2 inner spine splice plates and 4 front outboard kingpin yokes."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "beam-bent-11-5l-dark-gray",
+      "codes": [
+        "BENT11"
+      ],
+      "description": "Double-bent 11.5L liftarm, dark gray",
+      "required": 4,
+      "match_status": "tentative",
+      "notes": [
+        "2 main cabin roll-cage arches and 2 rear engine-bay buttresses; end axle holes verified visually."
+      ],
+      "candidates": [],
+      "owned_known": 8,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "beam-l-3x5-black",
+      "codes": [
+        "BL35"
+      ],
+      "description": "3 x 5 L-shaped liftarm, black",
+      "required": 4,
+      "match_status": "exact",
+      "notes": [
+        "2 front shock towers and 2 rear shock towers."
+      ],
+      "candidates": [],
+      "owned_known": 6,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "beam-l-2x4-light-gray",
+      "codes": [
+        "BL24"
+      ],
+      "description": "2 x 4 L-shaped liftarm, light gray",
+      "required": 4,
+      "match_status": "exact",
+      "notes": [
+        "Vertical side plates clamping upper and lower rear 5 x 7 gearbox frames with selectable hole spacing."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "beam-t-3x3-blue",
+      "codes": [
+        "BT33"
+      ],
+      "description": "3 x 3 T-shaped liftarm, blue",
+      "required": 2,
+      "match_status": "exact",
+      "notes": [
+        "Forward steering lever arms attached to left and right steering knuckles."
+      ],
+      "candidates": [],
+      "owned_known": 8,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "shock-yellow",
+      "codes": [
+        "SYEL"
+      ],
+      "description": "Yellow coil-spring shock absorber",
+      "required": 2,
+      "match_status": "exact",
+      "notes": [
+        "Front suspension coil shocks; verify uncompressed length and spring stiffness physically."
+      ],
+      "candidates": [],
+      "owned_known": 2,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "shock-red",
+      "codes": [
+        "SRED"
+      ],
+      "description": "Red coil-spring shock absorber",
+      "required": 2,
+      "match_status": "exact",
+      "notes": [
+        "Rear trailing-arm coil shocks; verify length and stiffness relative to yellow front shocks."
+      ],
+      "candidates": [],
+      "owned_known": 2,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "suspension-arm",
+      "codes": [
+        "SARM"
+      ],
+      "description": "Long molded suspension arm",
+      "required": 2,
+      "match_status": "tentative",
+      "notes": [
+        "Lower triangulated trailing links on rear drive pod; align rear pin row to physical arm length."
+      ],
+      "candidates": [],
+      "owned_known": 4,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "connector-h",
+      "codes": [
+        "CH"
+      ],
+      "description": "H-shaped steering knuckle connector",
+      "required": 2,
+      "match_status": "exact",
+      "notes": [
+        "Left and right front pivoting steering hubs."
+      ],
+      "candidates": [],
+      "owned_known": 4,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "connector-straight-three",
+      "codes": [
+        "CS3"
+      ],
+      "description": "Straight three-hole tie-rod connector",
+      "required": 2,
+      "match_status": "exact",
+      "notes": [
+        "Left and right steering tie-rods linking gear rack to blue T-beam steering arms."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "connector-perp-3l-2pin-gray",
+      "codes": [
+        "CP3"
+      ],
+      "description": "3L perpendicular 2-pin connector, gray",
+      "required": 8,
+      "match_status": "tentative",
+      "notes": [
+        "2 front subframe shock risers, 4 roll-cage roof gussets, 2 front LED headlamp pods."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "worm-small-gray",
+      "codes": [
+        "GWM"
+      ],
+      "description": "Small worm gear, gray",
+      "required": 1,
+      "match_status": "tentative",
+      "notes": [
+        "Self-locking front steering worm reduction driven by M-looking motor; check mesh pitch."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "upper-gear-light-gray",
+      "codes": [
+        "GUG"
+      ],
+      "description": "Upper spur gear, light gray",
+      "required": 1,
+      "match_status": "tentative",
+      "notes": [
+        "Worm-driven spur wheel on front vertical steering pinion shaft; verify tooth count and mesh."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "small-dark-gear",
+      "codes": [
+        "GSD"
+      ],
+      "description": "Small pinion gear, dark gray",
+      "required": 1,
+      "match_status": "tentative",
+      "notes": [
+        "Candidate 8-tooth lower steering pinion engaging black gear rack; verify tooth mesh physically."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "gear-rack-black",
+      "codes": [
+        "GRK"
+      ],
+      "description": "Black steering gear rack",
+      "required": 1,
+      "match_status": "tentative",
+      "notes": [
+        "Transverse sliding rack on front sprung subframe; check travel limits to prevent worm stall."
+      ],
+      "candidates": [],
+      "owned_known": 4,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "flat-bevel-tan",
+      "codes": [
+        "GBT"
+      ],
+      "description": "Flat bevel gear, tan",
+      "required": 2,
+      "match_status": "tentative",
+      "notes": [
+        "90-degree bevel pair transferring longitudinal XL-motor torque to transverse rear countershaft."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "upper-gear-dark-gray",
+      "codes": [
+        "GDG"
+      ],
+      "description": "Upper spur gear, dark gray",
+      "required": 1,
+      "match_status": "tentative",
+      "notes": [
+        "Countershaft driving spur pinion inside rear swing pod; verify tooth count and center spacing."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "large-ring-gear-black",
+      "codes": [
+        "GLRG"
+      ],
+      "description": "Large spoked bull gear, black",
+      "required": 1,
+      "match_status": "tentative",
+      "notes": [
+        "Driven bull gear on solid rear live axle; tune vertical side-plate holes for smooth mesh."
+      ],
+      "candidates": [],
+      "owned_known": 4,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "road-wheel-tire",
+      "codes": [
+        "WHL"
+      ],
+      "description": "Road wheel with tire assembly",
+      "required": 4,
+      "match_status": "exact",
+      "notes": [
+        "2 front steered wheels on offset stop-axles and 2 rear driven wheels on solid live axle."
+      ],
+      "candidates": [],
+      "owned_known": 4,
+      "has_unknown_quantity": false,
+      "missing": 0,
+      "status": "covered_by_recorded_stock"
+    },
+    {
+      "part_id": "motor-xl-looking",
+      "codes": [
+        "MXL"
+      ],
+      "description": "Large cylindrical drive motor (XL-looking)",
+      "required": 1,
+      "match_status": "tentative",
+      "notes": [
+        "Primary rear-wheel propulsion motor mounted inside rear swing-arm pod; attached lead included."
+      ],
+      "candidates": [],
+      "owned_known": 1,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "motor-m-looking",
+      "codes": [
+        "MM"
+      ],
+      "description": "Slim steering motor (M-looking)",
+      "required": 1,
+      "match_status": "tentative",
+      "notes": [
+        "On-subframe front worm-steering motor; pulse remote inputs and avoid hard end-stop stall."
+      ],
+      "candidates": [],
+      "owned_known": 1,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "battery-large",
+      "codes": [
+        "BAT"
+      ],
+      "description": "Large battery box with mounting ears",
+      "required": 1,
+      "match_status": "tentative",
+      "notes": [
+        "Mounted low in central spine; cells (AA/AAA) are not recorded in owned stock."
+      ],
+      "candidates": [],
+      "owned_known": 1,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "receiver-looking",
+      "codes": [
+        "RX"
+      ],
+      "description": "Two-channel receiver unit (white/black dome)",
+      "required": 1,
+      "match_status": "tentative",
+      "notes": [
+        "Mounted on upper cockpit deck; bench-test independent drive and steering channels before build."
+      ],
+      "candidates": [],
+      "owned_known": 1,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "remote-dial",
+      "codes": [
+        "RC"
+      ],
+      "description": "Dial remote controller assembly",
+      "required": 1,
+      "match_status": "tentative",
+      "notes": [
+        "Handheld transmitter; batteries not recorded in stock. Verify proportional vs bang-bang output."
+      ],
+      "candidates": [],
+      "owned_known": 1,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "led-pair",
+      "codes": [
+        "LED"
+      ],
+      "description": "Wired twin LED headlight pair",
+      "required": 1,
+      "match_status": "tentative",
+      "notes": [
+        "One wired Y-pair seated in front nose headlamp pods; verify plug stacking on battery/receiver."
+      ],
+      "candidates": [],
+      "owned_known": 1,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "extension-lead",
+      "codes": [
+        "EXT"
+      ],
+      "description": "Extension power/motor lead",
+      "required": 1,
+      "match_status": "tentative",
+      "notes": [
+        "Extends front sprung steering motor lead back to mid-chassis receiver with suspension slack."
+      ],
+      "candidates": [],
+      "owned_known": 1,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "axle-stop-offset-black",
+      "codes": [
+        "ASO"
+      ],
+      "description": "Black axle with offset stop collar (~5.5L)",
+      "required": 2,
+      "match_status": "tentative",
+      "notes": [
+        "Left and right front wheel stub axles through H-connector steering knuckles; measure collar offset."
+      ],
+      "candidates": [],
+      "owned_known": 4,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "axle-stop-dark-gray",
+      "codes": [
+        "ASD"
+      ],
+      "description": "Dark gray axle with end stop (~4L)",
+      "required": 1,
+      "match_status": "tentative",
+      "notes": [
+        "Front vertical steering shaft carrying worm-wheel spur gear above and rack pinion below."
+      ],
+      "candidates": [],
+      "owned_known": 4,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "spare-axle-assortment",
+      "codes": [
+        "AXS"
+      ],
+      "description": "Mixed-length axles from spare-parts kit",
+      "required": 4,
+      "match_status": "tentative",
+      "notes": [
+        "4 of 30 mixed axles across 4 distinct sizes: 1x ~5L bevel input, 1x ~6L worm shaft, 1x ~7L countershaft, 1x ~11L rear live axle."
+      ],
+      "candidates": [],
+      "owned_known": 30,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "beam-kit-axle-assortment",
+      "codes": [
+        "AXB"
+      ],
+      "description": "Mixed-length pivot axles from beam/frame kit",
+      "required": 2,
+      "match_status": "tentative",
+      "notes": [
+        "2 of 11 mixed axles (~7L and ~8L) forming front main swing-arm hinge and lower trailing-arm cross-pin."
+      ],
+      "candidates": [],
+      "owned_known": 11,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "bush-full",
+      "codes": [
+        "BF"
+      ],
+      "description": "Full axle bush (spare-parts kit)",
+      "required": 9,
+      "match_status": "tentative",
+      "notes": [
+        "3 in front worm/pinion gearbox and 6 locking front stub axles and rear live-axle wheels."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "bush-half",
+      "codes": [
+        "BH"
+      ],
+      "description": "Half axle bush (spare-parts kit)",
+      "required": 4,
+      "match_status": "tentative",
+      "notes": [
+        "2 inner rub-free knuckle spacers and 2 outer spacers on front wheel stub axles."
+      ],
+      "candidates": [],
+      "owned_known": 10,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "bush-light-gray",
+      "codes": [
+        "BLG"
+      ],
+      "description": "Light gray axle bush (beam/frame kit)",
+      "required": 10,
+      "match_status": "tentative",
+      "notes": [
+        "6 spacing/retaining rear gearbox shafts and 4 locking rear trailing-arm pivot axles."
+      ],
+      "candidates": [],
+      "owned_known": 50,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "pin-2l-black",
+      "codes": [
+        "P2B"
+      ],
+      "description": "2L black Technic pin (beam/frame kit)",
+      "required": 42,
+      "match_status": "tentative",
+      "notes": [
+        "Primary structural friction pins for twin-frame spine, shock towers, and front steering yokes."
+      ],
+      "candidates": [],
+      "owned_known": 50,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "pin-black",
+      "codes": [
+        "PBK"
+      ],
+      "description": "Black pin/connector (spare-parts kit)",
+      "required": 34,
+      "match_status": "tentative",
+      "notes": [
+        "Structural pins for steering motor, rear gearbox box, battery ears, receiver, and white side pods; verify 2L friction fit."
+      ],
+      "candidates": [],
+      "owned_known": 50,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "pin-2l-gray",
+      "codes": [
+        "P2G"
+      ],
+      "description": "2L gray Technic pin, candidate frictionless",
+      "required": 20,
+      "match_status": "tentative",
+      "notes": [
+        "Low-friction pivot pins for front 4-bar suspension links (8), steering tie-rods (4), and 4 coil shocks (8)."
+      ],
+      "candidates": [],
+      "owned_known": 50,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "pin-3l-black",
+      "codes": [
+        "P3B"
+      ],
+      "description": "3L black Technic pin",
+      "required": 6,
+      "match_status": "tentative",
+      "notes": [
+        "2 vertical front steering kingpins (swap with gray pins if friction is tight) and 4 front gearbox corner posts."
+      ],
+      "candidates": [],
+      "owned_known": 50,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    },
+    {
+      "part_id": "pin-axle-2l-black",
+      "codes": [
+        "PA2"
+      ],
+      "description": "2L black axle-pin connector",
+      "required": 16,
+      "match_status": "tentative",
+      "notes": [
+        "Joins end axle-holes of 4 bent roll-cage liftarms to perpendicular roof gussets, shock towers, and LED pods."
+      ],
+      "candidates": [],
+      "owned_known": 50,
+      "has_unknown_quantity": false,
+      "missing": null,
+      "status": "needs_verification"
+    }
+  ],
+  "stock_reserved": false
+}

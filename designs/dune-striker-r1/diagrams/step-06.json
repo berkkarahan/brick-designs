@@ -1,0 +1,190 @@
+{
+  "width": 460,
+  "height": 175,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 2,
+      "y": 2,
+      "width": 456,
+      "height": 171,
+      "rx": 8,
+      "fill": "#f8fafb",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1
+    },
+    {
+      "type": "badge",
+      "x": 12,
+      "y": 10,
+      "text": "STEP 06 | ENCLOSED WORM-TO-SPUR STEERING REDUCTION",
+      "fill": "#167c80",
+      "text_color": "#ffffff",
+      "size": 8
+    },
+    {
+      "type": "text",
+      "x": 14,
+      "y": 165,
+      "text": "Self-locking GWM worm drives GUG spur wheel on common ASD vertical shaft",
+      "size": 7.5,
+      "fill": "#647580"
+    },
+    {
+      "type": "roundrect",
+      "x": 86,
+      "y": 118,
+      "width": 250,
+      "height": 18,
+      "rx": 4,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "text",
+      "x": 150,
+      "y": 130,
+      "text": "LOWER F57 + GRK RACK (STEP 05)",
+      "size": 7.5,
+      "fill": "#647580"
+    },
+    {
+      "type": "rect",
+      "x": 196,
+      "y": 54,
+      "width": 7,
+      "height": 64,
+      "fill": "#2d3b45",
+      "stroke": "#183447",
+      "stroke_width": 1
+    },
+    {
+      "type": "roundrect",
+      "x": 182,
+      "y": 104,
+      "width": 35,
+      "height": 10,
+      "rx": 2,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1
+    },
+    {
+      "type": "roundrect",
+      "x": 191,
+      "y": 91,
+      "width": 17,
+      "height": 11,
+      "rx": 2,
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "roundrect",
+      "x": 170,
+      "y": 73,
+      "width": 59,
+      "height": 14,
+      "rx": 3,
+      "fill": "#f5c799",
+      "stroke": "#d97724",
+      "stroke_width": 1.5
+    },
+    {
+      "type": "text",
+      "x": 114,
+      "y": 83,
+      "text": "GUG spur gear",
+      "size": 7.5,
+      "fill": "#d97724"
+    },
+    {
+      "type": "roundrect",
+      "x": 86,
+      "y": 48,
+      "width": 250,
+      "height": 18,
+      "rx": 4,
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1.5
+    },
+    {
+      "type": "text",
+      "x": 144,
+      "y": 60,
+      "text": "UPPER F57 LID (ONTO 4x P3B POSTS)",
+      "size": 7.5,
+      "fill": "#167c80"
+    },
+    {
+      "type": "rect",
+      "x": 236,
+      "y": 76,
+      "width": 154,
+      "height": 6,
+      "fill": "#2d3b45",
+      "stroke": "#183447",
+      "stroke_width": 1
+    },
+    {
+      "type": "roundrect",
+      "x": 244,
+      "y": 70,
+      "width": 14,
+      "height": 18,
+      "rx": 2,
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1.3
+    },
+    {
+      "type": "roundrect",
+      "x": 261,
+      "y": 67,
+      "width": 40,
+      "height": 24,
+      "rx": 5,
+      "fill": "#f5c799",
+      "stroke": "#d97724",
+      "stroke_width": 1.6
+    },
+    {
+      "type": "text",
+      "x": 268,
+      "y": 82,
+      "text": "GWM",
+      "size": 8,
+      "fill": "#183447"
+    },
+    {
+      "type": "roundrect",
+      "x": 304,
+      "y": 70,
+      "width": 14,
+      "height": 18,
+      "rx": 2,
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1.3
+    },
+    {
+      "type": "text",
+      "x": 244,
+      "y": 106,
+      "text": "BF + GWM + BF on ~6L AXS shaft",
+      "size": 7.5,
+      "fill": "#167c80"
+    },
+    {
+      "type": "text",
+      "x": 344,
+      "y": 96,
+      "text": "Tail to MM ->",
+      "size": 7.5,
+      "fill": "#d97724"
+    }
+  ]
+}

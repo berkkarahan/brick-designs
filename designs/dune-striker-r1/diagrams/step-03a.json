@@ -1,0 +1,182 @@
+{
+  "width": 236,
+  "height": 175,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 2,
+      "y": 2,
+      "width": 232,
+      "height": 171,
+      "rx": 8,
+      "fill": "#f8fafb",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1
+    },
+    {
+      "type": "badge",
+      "x": 12,
+      "y": 10,
+      "text": "3A | 4-BAR PARALLEL LINKS",
+      "fill": "#167c80",
+      "text_color": "#ffffff",
+      "size": 8
+    },
+    {
+      "type": "text",
+      "x": 14,
+      "y": 165,
+      "text": "Zero bump-steer parallel suspension arc",
+      "size": 7.5,
+      "fill": "#647580"
+    },
+    {
+      "type": "roundrect",
+      "x": 146,
+      "y": 98,
+      "width": 76,
+      "height": 22,
+      "rx": 4,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "roundrect",
+      "x": 162,
+      "y": 46,
+      "width": 16,
+      "height": 54,
+      "rx": 3,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "text",
+      "x": 150,
+      "y": 133,
+      "text": "Front F511 nose",
+      "size": 7,
+      "fill": "#647580"
+    },
+    {
+      "type": "roundrect",
+      "x": 28,
+      "y": 94,
+      "width": 56,
+      "height": 18,
+      "rx": 4,
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1.5
+    },
+    {
+      "type": "text",
+      "x": 40,
+      "y": 106,
+      "text": "F57 #1",
+      "size": 7.5,
+      "fill": "#167c80"
+    },
+    {
+      "type": "roundrect",
+      "x": 66,
+      "y": 66,
+      "width": 14,
+      "height": 30,
+      "rx": 3,
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1.4
+    },
+    {
+      "type": "text",
+      "x": 42,
+      "y": 60,
+      "text": "CP3 x2",
+      "size": 7.2,
+      "fill": "#167c80"
+    },
+    {
+      "type": "line",
+      "x1": 73,
+      "y1": 74,
+      "x2": 154,
+      "y2": 80,
+      "stroke": "#d97724",
+      "width": 5
+    },
+    {
+      "type": "line",
+      "x1": 73,
+      "y1": 104,
+      "x2": 154,
+      "y2": 110,
+      "stroke": "#d97724",
+      "width": 5
+    },
+    {
+      "type": "circle",
+      "cx": 73,
+      "cy": 74,
+      "r": 3.5,
+      "fill": "#ffffff",
+      "stroke": "#183447",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "circle",
+      "cx": 154,
+      "cy": 80,
+      "r": 3.5,
+      "fill": "#ffffff",
+      "stroke": "#183447",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "circle",
+      "cx": 73,
+      "cy": 104,
+      "r": 3.5,
+      "fill": "#ffffff",
+      "stroke": "#183447",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "circle",
+      "cx": 154,
+      "cy": 110,
+      "r": 3.5,
+      "fill": "#ffffff",
+      "stroke": "#183447",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "text",
+      "x": 88,
+      "y": 66,
+      "text": "BG5 x4 parallel arms",
+      "size": 7,
+      "fill": "#d97724"
+    },
+    {
+      "type": "text",
+      "x": 86,
+      "y": 126,
+      "text": "P2G x8 free-spin pivots",
+      "size": 7,
+      "fill": "#183447"
+    },
+    {
+      "type": "line",
+      "x1": 18,
+      "y1": 112,
+      "x2": 18,
+      "y2": 72,
+      "stroke": "#167c80",
+      "width": 1.8,
+      "arrow": true
+    }
+  ]
+}

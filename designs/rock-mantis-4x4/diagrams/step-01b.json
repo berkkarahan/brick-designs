@@ -1,0 +1,137 @@
+{
+  "width": 230,
+  "height": 162,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 1,
+      "y": 1,
+      "width": 228,
+      "height": 160,
+      "rx": 8,
+      "fill": "#ffffff",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1
+    },
+    {
+      "type": "badge",
+      "x": 10,
+      "y": 8,
+      "text": "1B - CF1 5x11 H-FRAME MAP",
+      "fill": "#167c80",
+      "text_color": "#ffffff",
+      "size": 7.5,
+      "padding_x": 6,
+      "padding_y": 3
+    },
+    {
+      "type": "hole_grid",
+      "x": 28,
+      "y": 32,
+      "cols": 11,
+      "rows": 5,
+      "pitch": 14.5,
+      "border_only": false,
+      "frame_fill": "#e6edf1",
+      "frame_stroke": "#647580",
+      "x_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "y_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "highlights": [
+        {
+          "col": 0,
+          "row": 0,
+          "fill": "#167c80",
+          "stroke": "#183447"
+        },
+        {
+          "col": 0,
+          "row": 4,
+          "fill": "#167c80",
+          "stroke": "#183447"
+        },
+        {
+          "col": 10,
+          "row": 0,
+          "fill": "#167c80",
+          "stroke": "#183447"
+        },
+        {
+          "col": 10,
+          "row": 4,
+          "fill": "#167c80",
+          "stroke": "#183447"
+        },
+        {
+          "col": 1,
+          "row": 0,
+          "fill": "#167c80",
+          "stroke": "#183447"
+        },
+        {
+          "col": 1,
+          "row": 4,
+          "fill": "#167c80",
+          "stroke": "#183447"
+        },
+        {
+          "col": 9,
+          "row": 0,
+          "fill": "#167c80",
+          "stroke": "#183447"
+        },
+        {
+          "col": 9,
+          "row": 4,
+          "fill": "#167c80",
+          "stroke": "#183447"
+        },
+        {
+          "col": 2,
+          "row": 2,
+          "fill": "#d97724",
+          "stroke": "#183447"
+        },
+        {
+          "col": 8,
+          "row": 2,
+          "fill": "#d97724",
+          "stroke": "#183447"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 16,
+      "y": 140,
+      "text": "Teal: P3B x8 tower + B15 rail pins",
+      "size": 7.2,
+      "fill": "#167c80"
+    },
+    {
+      "type": "text",
+      "x": 16,
+      "y": 152,
+      "text": "Orange (2,2) & (8,2): AX10 crossbars",
+      "size": 7.2,
+      "fill": "#d97724"
+    }
+  ]
+}

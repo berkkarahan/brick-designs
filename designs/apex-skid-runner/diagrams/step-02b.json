@@ -1,0 +1,155 @@
+{
+  "width": 225,
+  "height": 195,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 2,
+      "y": 2,
+      "width": 221,
+      "height": 191,
+      "rx": 8,
+      "fill": "#ffffff",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "badge",
+      "x": 10,
+      "y": 10,
+      "text": "2B | FH11 (5X11) TIE POINTS",
+      "fill": "#d97724",
+      "text_color": "#ffffff",
+      "size": 7.5
+    },
+    {
+      "type": "hole_grid",
+      "x": 34,
+      "y": 32,
+      "cols": 5,
+      "rows": 11,
+      "pitch": 11,
+      "border_only": true,
+      "frame_fill": "#cbe6e8",
+      "frame_stroke": "#167c80",
+      "x_labels": [
+        "X5",
+        "X6",
+        "X7",
+        "X8",
+        "X9"
+      ],
+      "y_labels": [
+        "Y0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "highlights": [
+        {
+          "col": 1,
+          "row": 1,
+          "fill": "#d97724",
+          "stroke": "#183447"
+        },
+        {
+          "col": 3,
+          "row": 1,
+          "fill": "#d97724",
+          "stroke": "#183447"
+        },
+        {
+          "col": 1,
+          "row": 9,
+          "fill": "#d97724",
+          "stroke": "#183447"
+        },
+        {
+          "col": 3,
+          "row": 9,
+          "fill": "#d97724",
+          "stroke": "#183447"
+        },
+        {
+          "col": 0,
+          "row": 4,
+          "fill": "#167c80",
+          "stroke": "#183447"
+        },
+        {
+          "col": 4,
+          "row": 4,
+          "fill": "#167c80",
+          "stroke": "#183447"
+        },
+        {
+          "col": 0,
+          "row": 6,
+          "fill": "#167c80",
+          "stroke": "#183447"
+        },
+        {
+          "col": 4,
+          "row": 6,
+          "fill": "#167c80",
+          "stroke": "#183447"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 118,
+      "y": 68,
+      "text": "Orange = P3B",
+      "size": 8,
+      "fill": "#183447"
+    },
+    {
+      "type": "text",
+      "x": 118,
+      "y": 80,
+      "text": "vertical pins",
+      "size": 8,
+      "fill": "#647580"
+    },
+    {
+      "type": "text",
+      "x": 118,
+      "y": 106,
+      "text": "Teal = CP3",
+      "size": 8,
+      "fill": "#183447"
+    },
+    {
+      "type": "text",
+      "x": 118,
+      "y": 118,
+      "text": "90-deg gussets",
+      "size": 8,
+      "fill": "#647580"
+    },
+    {
+      "type": "text",
+      "x": 118,
+      "y": 144,
+      "text": "Y5 = 1-stud",
+      "size": 8,
+      "fill": "#183447"
+    },
+    {
+      "type": "text",
+      "x": 118,
+      "y": 156,
+      "text": "center channel",
+      "size": 8,
+      "fill": "#647580"
+    }
+  ]
+}

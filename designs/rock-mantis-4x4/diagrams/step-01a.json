@@ -1,0 +1,193 @@
+{
+  "width": 230,
+  "height": 162,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 1,
+      "y": 1,
+      "width": 228,
+      "height": 160,
+      "rx": 8,
+      "fill": "#ffffff",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1
+    },
+    {
+      "type": "badge",
+      "x": 10,
+      "y": 8,
+      "text": "1A - SKID H-FRAMES + TOWERS",
+      "fill": "#167c80",
+      "text_color": "#ffffff",
+      "size": 7.5,
+      "padding_x": 6,
+      "padding_y": 3
+    },
+    {
+      "type": "polygon",
+      "points": [
+        [
+          38,
+          120
+        ],
+        [
+          164,
+          102
+        ],
+        [
+          196,
+          120
+        ],
+        [
+          70,
+          138
+        ]
+      ],
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1.4
+    },
+    {
+      "type": "polygon",
+      "points": [
+        [
+          24,
+          127
+        ],
+        [
+          178,
+          105
+        ],
+        [
+          182,
+          111
+        ],
+        [
+          28,
+          133
+        ]
+      ],
+      "fill": "#dce5ea",
+      "stroke": "#183447",
+      "stroke_width": 1.1
+    },
+    {
+      "type": "line",
+      "x1": 32,
+      "y1": 130,
+      "x2": 204,
+      "y2": 106,
+      "stroke": "#d97724",
+      "width": 3.0
+    },
+    {
+      "type": "ellipse",
+      "cx": 118,
+      "cy": 118,
+      "rx": 9,
+      "ry": 13,
+      "fill": "#f5c799",
+      "stroke": "#d97724",
+      "stroke_width": 1.5
+    },
+    {
+      "type": "circle",
+      "cx": 102,
+      "cy": 120,
+      "r": 3.8,
+      "fill": "#c9d2d8",
+      "stroke": "#183447",
+      "stroke_width": 1
+    },
+    {
+      "type": "circle",
+      "cx": 134,
+      "cy": 116,
+      "r": 3.8,
+      "fill": "#c9d2d8",
+      "stroke": "#183447",
+      "stroke_width": 1
+    },
+    {
+      "type": "rect",
+      "x": 52,
+      "y": 58,
+      "width": 8,
+      "height": 64,
+      "fill": "#2d3a42",
+      "stroke": "#183447",
+      "stroke_width": 1
+    },
+    {
+      "type": "rect",
+      "x": 152,
+      "y": 46,
+      "width": 8,
+      "height": 64,
+      "fill": "#2d3a42",
+      "stroke": "#183447",
+      "stroke_width": 1
+    },
+    {
+      "type": "rect",
+      "x": 76,
+      "y": 66,
+      "width": 8,
+      "height": 64,
+      "fill": "#2d3a42",
+      "stroke": "#183447",
+      "stroke_width": 1
+    },
+    {
+      "type": "rect",
+      "x": 176,
+      "y": 54,
+      "width": 8,
+      "height": 64,
+      "fill": "#2d3a42",
+      "stroke": "#183447",
+      "stroke_width": 1
+    },
+    {
+      "type": "polygon",
+      "points": [
+        [
+          38,
+          86
+        ],
+        [
+          164,
+          68
+        ],
+        [
+          196,
+          86
+        ],
+        [
+          70,
+          104
+        ]
+      ],
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1.4
+    },
+    {
+      "type": "text",
+      "x": 14,
+      "y": 38,
+      "text": "BL35 x4 vertical corner towers",
+      "size": 7.5,
+      "fill": "#183447"
+    },
+    {
+      "type": "text",
+      "x": 14,
+      "y": 152,
+      "text": "AX10 + G24 + BLG x4 in lower CF1",
+      "size": 7.5,
+      "fill": "#d97724"
+    }
+  ]
+}

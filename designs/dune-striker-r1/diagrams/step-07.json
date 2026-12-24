@@ -1,0 +1,193 @@
+{
+  "width": 460,
+  "height": 175,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 2,
+      "y": 2,
+      "width": 456,
+      "height": 171,
+      "rx": 8,
+      "fill": "#f8fafb",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1
+    },
+    {
+      "type": "badge",
+      "x": 12,
+      "y": 10,
+      "text": "STEP 07 | STEERING M-MOTOR, EXTENSION LOOP & YELLOW SHOCKS",
+      "fill": "#167c80",
+      "text_color": "#ffffff",
+      "size": 8
+    },
+    {
+      "type": "text",
+      "x": 14,
+      "y": 165,
+      "text": "Side view: mount MM onto worm tail | route EXT with suspension slack | pin SYEL x2",
+      "size": 7.5,
+      "fill": "#647580"
+    },
+    {
+      "type": "roundrect",
+      "x": 46,
+      "y": 74,
+      "width": 94,
+      "height": 54,
+      "rx": 6,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "text",
+      "x": 58,
+      "y": 104,
+      "text": "FRONT F57x2",
+      "size": 7.5,
+      "fill": "#647580"
+    },
+    {
+      "type": "line",
+      "x1": 140,
+      "y1": 96,
+      "x2": 242,
+      "y2": 104,
+      "stroke": "#647580",
+      "width": 4
+    },
+    {
+      "type": "line",
+      "x1": 140,
+      "y1": 118,
+      "x2": 242,
+      "y2": 126,
+      "stroke": "#647580",
+      "width": 4
+    },
+    {
+      "type": "roundrect",
+      "x": 242,
+      "y": 42,
+      "width": 22,
+      "height": 94,
+      "rx": 4,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "roundrect",
+      "x": 264,
+      "y": 108,
+      "width": 154,
+      "height": 24,
+      "rx": 4,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "text",
+      "x": 292,
+      "y": 123,
+      "text": "MAIN CHASSIS SPINE",
+      "size": 7.5,
+      "fill": "#647580"
+    },
+    {
+      "type": "roundrect",
+      "x": 140,
+      "y": 66,
+      "width": 66,
+      "height": 28,
+      "rx": 5,
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1.6
+    },
+    {
+      "type": "text",
+      "x": 150,
+      "y": 83,
+      "text": "MM + PBK x2",
+      "size": 7.5,
+      "fill": "#167c80"
+    },
+    {
+      "type": "polyline",
+      "points": [
+        [
+          206,
+          80
+        ],
+        [
+          228,
+          86
+        ],
+        [
+          226,
+          102
+        ],
+        [
+          278,
+          96
+        ],
+        [
+          354,
+          96
+        ]
+      ],
+      "stroke": "#167c80",
+      "width": 2.4,
+      "arrow": true
+    },
+    {
+      "type": "badge",
+      "x": 280,
+      "y": 74,
+      "text": "EXT SLACK LOOP TO RX",
+      "fill": "#167c80",
+      "text_color": "#ffffff",
+      "size": 7
+    },
+    {
+      "type": "line",
+      "x1": 250,
+      "y1": 50,
+      "x2": 134,
+      "y2": 76,
+      "stroke": "#d97724",
+      "width": 6
+    },
+    {
+      "type": "circle",
+      "cx": 250,
+      "cy": 50,
+      "r": 4,
+      "fill": "#ffffff",
+      "stroke": "#183447",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "circle",
+      "cx": 134,
+      "cy": 76,
+      "r": 4,
+      "fill": "#ffffff",
+      "stroke": "#183447",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "badge",
+      "x": 150,
+      "y": 38,
+      "text": "SYEL x2 + P2G x4",
+      "fill": "#d97724",
+      "text_color": "#ffffff",
+      "size": 7.5
+    }
+  ]
+}

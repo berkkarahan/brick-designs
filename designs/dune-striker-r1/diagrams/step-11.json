@@ -1,0 +1,228 @@
+{
+  "width": 460,
+  "height": 165,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 2,
+      "y": 2,
+      "width": 456,
+      "height": 161,
+      "rx": 8,
+      "fill": "#f8fafb",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1
+    },
+    {
+      "type": "badge",
+      "x": 12,
+      "y": 10,
+      "text": "STEP 11 | FRONT STUB AXLES & REAR LIVE-AXLE WHEEL LOCKUP",
+      "fill": "#167c80",
+      "text_color": "#ffffff",
+      "size": 8
+    },
+    {
+      "type": "text",
+      "x": 14,
+      "y": 155,
+      "text": "Left: Front free-spinning ASO hub (x2) | Right: Rear driven ~11L live axle hub (x2)",
+      "size": 7.5,
+      "fill": "#647580"
+    },
+    {
+      "type": "roundrect",
+      "x": 26,
+      "y": 58,
+      "width": 30,
+      "height": 50,
+      "rx": 4,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "text",
+      "x": 33,
+      "y": 86,
+      "text": "CH",
+      "size": 8,
+      "fill": "#647580"
+    },
+    {
+      "type": "rect",
+      "x": 18,
+      "y": 80,
+      "width": 176,
+      "height": 6,
+      "fill": "#2d3b45",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "rect",
+      "x": 58,
+      "y": 74,
+      "width": 5,
+      "height": 18,
+      "fill": "#d97724",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "text",
+      "x": 20,
+      "y": 124,
+      "text": "ASO (~5.5L stop axle)",
+      "size": 7.2,
+      "fill": "#d97724"
+    },
+    {
+      "type": "roundrect",
+      "x": 74,
+      "y": 71,
+      "width": 11,
+      "height": 24,
+      "rx": 2,
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1.3
+    },
+    {
+      "type": "roundrect",
+      "x": 96,
+      "y": 44,
+      "width": 44,
+      "height": 78,
+      "rx": 8,
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1.6
+    },
+    {
+      "type": "text",
+      "x": 106,
+      "y": 86,
+      "text": "WHL",
+      "size": 8.5,
+      "fill": "#167c80"
+    },
+    {
+      "type": "roundrect",
+      "x": 150,
+      "y": 71,
+      "width": 11,
+      "height": 24,
+      "rx": 2,
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1.3
+    },
+    {
+      "type": "roundrect",
+      "x": 168,
+      "y": 68,
+      "width": 16,
+      "height": 30,
+      "rx": 3,
+      "fill": "#f5c799",
+      "stroke": "#d97724",
+      "stroke_width": 1.4
+    },
+    {
+      "type": "text",
+      "x": 72,
+      "y": 138,
+      "text": "BH -> WHL -> BH -> BF (x2 front)",
+      "size": 7.2,
+      "fill": "#183447"
+    },
+    {
+      "type": "line",
+      "x1": 228,
+      "y1": 34,
+      "x2": 228,
+      "y2": 144,
+      "stroke": "#d7e2e8",
+      "width": 1.2
+    },
+    {
+      "type": "roundrect",
+      "x": 250,
+      "y": 58,
+      "width": 32,
+      "height": 50,
+      "rx": 4,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "text",
+      "x": 256,
+      "y": 86,
+      "text": "F57",
+      "size": 8,
+      "fill": "#647580"
+    },
+    {
+      "type": "rect",
+      "x": 244,
+      "y": 80,
+      "width": 186,
+      "height": 6,
+      "fill": "#c9d2d8",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "roundrect",
+      "x": 294,
+      "y": 68,
+      "width": 16,
+      "height": 30,
+      "rx": 3,
+      "fill": "#f5c799",
+      "stroke": "#d97724",
+      "stroke_width": 1.4
+    },
+    {
+      "type": "roundrect",
+      "x": 322,
+      "y": 44,
+      "width": 48,
+      "height": 78,
+      "rx": 8,
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1.6
+    },
+    {
+      "type": "text",
+      "x": 334,
+      "y": 86,
+      "text": "WHL",
+      "size": 8.5,
+      "fill": "#167c80"
+    },
+    {
+      "type": "roundrect",
+      "x": 382,
+      "y": 68,
+      "width": 16,
+      "height": 30,
+      "rx": 3,
+      "fill": "#f5c799",
+      "stroke": "#d97724",
+      "stroke_width": 1.4
+    },
+    {
+      "type": "text",
+      "x": 286,
+      "y": 138,
+      "text": "BF -> WHL -> BF on ~11L live axle (x2)",
+      "size": 7.2,
+      "fill": "#183447"
+    }
+  ]
+}

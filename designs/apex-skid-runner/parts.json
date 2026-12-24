@@ -1,0 +1,417 @@
+{
+  "schema_version": 1,
+  "origin": "authored",
+  "name": "Apex Skid-Runner",
+  "status": "prototype-needs-verification",
+  "notes": "4-wheel independent swing-arm coil-spring RC skid-steer rally brawler using 100% owned stock (340 pieces across 51 codes). Asymmetric left L-motor and right XL-motor drivetrains use speed-compensation gearing feeding four corner 90-degree bevel final drives and twin-universal-joint half-shafts. Schematic prototype; no physical build, CAD collision check, or electrical test performed.",
+  "requirements": [
+    {
+      "code": "F57",
+      "description": "5 x 7 rectangular gearbox frame",
+      "quantity": 4,
+      "part_id": "frame-5x7",
+      "match_status": "tentative",
+      "notes": "Four corner bevel-gearbox pods (FL, RL, FR, RR); verify 5 x 7 hole count and cross-hole layout physically."
+    },
+    {
+      "code": "FH11",
+      "description": "5 x 11 open-center H-frame, dark gray",
+      "quantity": 2,
+      "part_id": "frame-5x11-dark-gray",
+      "match_status": "tentative",
+      "notes": "Lower and upper central spine bridging left/right and front/rear pods; verify 5 x 11 hole geometry."
+    },
+    {
+      "code": "PNL",
+      "description": "5 x 11 white armor canopy panel",
+      "quantity": 2,
+      "part_id": "panel-5x11-white",
+      "match_status": "tentative",
+      "notes": "Left and right quick-release roof/side armor deck panels; verify corner pin-hole spacing."
+    },
+    {
+      "code": "B15",
+      "description": "15-hole straight liftarm, light gray",
+      "quantity": 4,
+      "part_id": "beam-15l-light-gray",
+      "match_status": "exact",
+      "notes": "Full-length 15L longitudinal chassis rails tying front and rear 5 x 7 gearbox pods."
+    },
+    {
+      "code": "B11",
+      "description": "11-hole straight liftarm, light gray",
+      "quantity": 4,
+      "part_id": "beam-11l-light-gray",
+      "match_status": "exact",
+      "notes": "Front and rear upper/lower 11L transverse chassis crossmembers."
+    },
+    {
+      "code": "B9",
+      "description": "9-hole straight liftarm, dark gray",
+      "quantity": 4,
+      "part_id": "beam-9l-dark-gray",
+      "match_status": "exact",
+      "notes": "Double-bar front and rear transverse shock-tower strut braces."
+    },
+    {
+      "code": "B7",
+      "description": "7-hole straight liftarm, light gray",
+      "quantity": 3,
+      "part_id": "beam-7l-light-gray",
+      "match_status": "exact",
+      "notes": "2x upper battery deck rails and 1x front twin-LED rally lamp bar."
+    },
+    {
+      "code": "B5",
+      "description": "5-hole straight liftarm, gray",
+      "quantity": 8,
+      "part_id": "beam-5l-gray",
+      "match_status": "exact",
+      "notes": "4x upper parallel camber control links, 2x motor rear straps, 2x receiver cradle bars."
+    },
+    {
+      "code": "B3",
+      "description": "3-hole straight liftarm, dark gray",
+      "quantity": 8,
+      "part_id": "beam-3l-dark-gray",
+      "match_status": "exact",
+      "notes": "2x battery ear brackets, 4x front/rear bumper standoffs, 2x center cable-tidy clips."
+    },
+    {
+      "code": "BB11",
+      "description": "Double-bent liftarm 11.5L, dark gray",
+      "quantity": 6,
+      "part_id": "beam-bent-11-5l-dark-gray",
+      "match_status": "tentative",
+      "notes": "2x front bull-bar bumper, 2x rear skid bumper, 2x upper canopy roll arches; verify bend angle."
+    },
+    {
+      "code": "BT3",
+      "description": "3 x 3 T-shaped liftarm, blue",
+      "quantity": 8,
+      "part_id": "beam-t-3x3-blue",
+      "match_status": "exact",
+      "notes": "Paired double-shear shock towers at all four corners (2 per corner)."
+    },
+    {
+      "code": "BL35",
+      "description": "3 x 5 L-shaped liftarm, black",
+      "quantity": 4,
+      "part_id": "beam-l-3x5-black",
+      "match_status": "exact",
+      "notes": "Left and right vertical multi-hole motor mounting bulkheads (2 per side)."
+    },
+    {
+      "code": "BL24",
+      "description": "2 x 4 L-shaped liftarm, light gray",
+      "quantity": 8,
+      "part_id": "beam-l-2x4-light-gray",
+      "match_status": "exact",
+      "notes": "Double-shear lower suspension clevis brackets (2 per corner)."
+    },
+    {
+      "code": "SA",
+      "description": "Long lower suspension wishbone arm",
+      "quantity": 4,
+      "part_id": "suspension-arm",
+      "match_status": "tentative",
+      "notes": "One independent lower swing arm per corner; verify exact length against B5 upper link."
+    },
+    {
+      "code": "SHY",
+      "description": "Yellow coil-spring shock absorber",
+      "quantity": 2,
+      "part_id": "shock-yellow",
+      "match_status": "exact",
+      "notes": "Front-left and front-right independent suspension springs; check stroke and spring rate."
+    },
+    {
+      "code": "SHR",
+      "description": "Red coil-spring shock absorber",
+      "quantity": 2,
+      "part_id": "shock-red",
+      "match_status": "exact",
+      "notes": "Rear-left and rear-right independent suspension springs; check stroke and spring rate."
+    },
+    {
+      "code": "CH",
+      "description": "H-shaped wheel upright connector",
+      "quantity": 4,
+      "part_id": "connector-h",
+      "match_status": "exact",
+      "notes": "Outboard suspension hub uprights (1 per corner); verify wheel stub axle spins freely in center hole."
+    },
+    {
+      "code": "UJ",
+      "description": "3L universal joint coupler",
+      "quantity": 10,
+      "part_id": "universal-joint",
+      "match_status": "tentative",
+      "notes": "8x articulated wheel half-shaft joints (2 per corner) plus 2x inline center longitudinal shaft couplers."
+    },
+    {
+      "code": "WHL",
+      "description": "Road wheel and rubber tire assembly",
+      "quantity": 4,
+      "part_id": "road-wheel-tire",
+      "match_status": "exact",
+      "notes": "Four driven skid-steer rally wheels; kept as complete wheel-and-tire assemblies."
+    },
+    {
+      "code": "CP3",
+      "description": "3L perpendicular 2-pin connector, gray",
+      "quantity": 4,
+      "part_id": "connector-perp-3l-2pin-gray",
+      "match_status": "tentative",
+      "notes": "90-degree gussets tying horizontal center H-frames to vertical gearbox pods."
+    },
+    {
+      "code": "CP2",
+      "description": "2L perpendicular axle/pin connector, gray",
+      "quantity": 8,
+      "part_id": "connector-perp-2l-gray",
+      "match_status": "tentative",
+      "notes": "Upper camber-link inboard hinge mounts (2 per corner); verify pin vs axle hole orientation."
+    },
+    {
+      "code": "CS2",
+      "description": "2-hole short straight connector",
+      "quantity": 4,
+      "part_id": "connector-short-two",
+      "match_status": "exact",
+      "notes": "2x receiver retention clips and 2x front rally lamp bezel collars."
+    },
+    {
+      "code": "G12T",
+      "description": "Small tan bevel/spur gear (candidate 12T)",
+      "quantity": 4,
+      "part_id": "lower-gear-tan",
+      "match_status": "tentative",
+      "notes": "Longitudinal bevel driver gears inside all 4 corner 5 x 7 pods; verify tooth count and 90-deg mesh."
+    },
+    {
+      "code": "G20T",
+      "description": "Medium tan bevel/spur gear (candidate 20T)",
+      "quantity": 4,
+      "part_id": "upper-gear-tan",
+      "match_status": "tentative",
+      "notes": "Transverse bevel output gears inside all 4 corner 5 x 7 pods; verify tooth count and 90-deg mesh."
+    },
+    {
+      "code": "G20L",
+      "description": "Medium light-gray gear (candidate 20T)",
+      "quantity": 1,
+      "part_id": "upper-gear-light-gray",
+      "match_status": "tentative",
+      "notes": "Left L-motor primary driver gear on 2-stud center distance; verify tooth count and mesh."
+    },
+    {
+      "code": "G12L",
+      "description": "Small light-gray gear (candidate 12T)",
+      "quantity": 1,
+      "part_id": "lower-gear-light-gray",
+      "match_status": "tentative",
+      "notes": "Left longitudinal shaft driven gear meshing with G20L on 2-stud center distance."
+    },
+    {
+      "code": "GRG",
+      "description": "Large black ring/spoked gear (candidate 36T)",
+      "quantity": 1,
+      "part_id": "large-ring-gear-black",
+      "match_status": "tentative",
+      "notes": "Right XL-motor speed-compensation step-up driver on 3-stud center distance; verify tooth count."
+    },
+    {
+      "code": "G12D",
+      "description": "Small dark-gray gear (candidate 12T)",
+      "quantity": 1,
+      "part_id": "lower-gear-dark-gray",
+      "match_status": "tentative",
+      "notes": "Right longitudinal shaft driven gear meshing with GRG on 3-stud center distance."
+    },
+    {
+      "code": "ML",
+      "description": "Medium rectangular L-looking motor",
+      "quantity": 1,
+      "part_id": "motor-l-looking",
+      "match_status": "tentative",
+      "notes": "Left-side skid drivetrain motor (attached cable included); visual estimate count."
+    },
+    {
+      "code": "MXL",
+      "description": "Large cylindrical XL-looking motor",
+      "quantity": 1,
+      "part_id": "motor-xl-looking",
+      "match_status": "tentative",
+      "notes": "Right-side skid drivetrain motor geared up via GRG/G12D to match L-motor wheel RPM."
+    },
+    {
+      "code": "BAT",
+      "description": "Large battery box with mounting ears",
+      "quantity": 1,
+      "part_id": "battery-large",
+      "match_status": "tentative",
+      "notes": "Centerline power pack; required household batteries are not owned/included."
+    },
+    {
+      "code": "RX",
+      "description": "Dual-output RC receiver unit",
+      "quantity": 1,
+      "part_id": "receiver-looking",
+      "match_status": "tentative",
+      "notes": "Mounted forward on centerline; confirm independent Ch A (Left) and Ch B (Right) motor control."
+    },
+    {
+      "code": "RC",
+      "description": "Dial remote controller",
+      "quantity": 1,
+      "part_id": "remote-dial",
+      "match_status": "tentative",
+      "notes": "Dual-channel skid-steer transmitter; required batteries not owned/included."
+    },
+    {
+      "code": "LED",
+      "description": "Wired twin LED light harness",
+      "quantity": 1,
+      "part_id": "led-pair",
+      "match_status": "tentative",
+      "notes": "One wired pair providing left and right front rally lamps in front B7 light bar."
+    },
+    {
+      "code": "EXT",
+      "description": "Extension power/light lead",
+      "quantity": 1,
+      "part_id": "extension-lead",
+      "match_status": "tentative",
+      "notes": "Strain-relieved wiring harness bridge from front LED harness to centerline power bay."
+    },
+    {
+      "code": "ASO",
+      "description": "Black axle with offset stop collar (~5.5L)",
+      "quantity": 4,
+      "part_id": "axle-stop-offset-black",
+      "match_status": "tentative",
+      "notes": "Outboard wheel stub axles passing through WHL and CH into outer UJ (1 per wheel)."
+    },
+    {
+      "code": "ASD",
+      "description": "Dark-gray axle with end stop (~4L)",
+      "quantity": 4,
+      "part_id": "axle-stop-dark-gray",
+      "match_status": "tentative",
+      "notes": "Lower suspension-arm inboard hinge pivot shafts inside BL24 clevises (1 per corner)."
+    },
+    {
+      "code": "ASW",
+      "description": "White axle with end stop (~5L)",
+      "quantity": 2,
+      "part_id": "axle-stop-white",
+      "match_status": "tentative",
+      "notes": "Primary motor output shafts for left ML (G20L) and right MXL (GRG)."
+    },
+    {
+      "code": "AXL",
+      "description": "Medium longitudinal drive axle (~7L-8L)",
+      "quantity": 4,
+      "part_id": "spare-axle-assortment",
+      "match_status": "tentative",
+      "notes": "Four ~7L-8L longitudinal bevel shafts (FL, RL, FR, RR) selected from 30-piece spare axle assortment."
+    },
+    {
+      "code": "AXS",
+      "description": "Short half-shaft coupler axle (~2L-3L)",
+      "quantity": 4,
+      "part_id": "spare-axle-assortment",
+      "match_status": "tentative",
+      "notes": "Four ~2L-3L short axles linking inner and outer UJs (combined spare-axle-assortment demand = 8 of 30)."
+    },
+    {
+      "code": "AXT",
+      "description": "Transverse corner gearbox output axle (~6L)",
+      "quantity": 4,
+      "part_id": "beam-kit-axle-assortment",
+      "match_status": "tentative",
+      "notes": "Four ~6L transverse output shafts from 11-piece beam-kit assortment (or swap from spare assortment by measured length)."
+    },
+    {
+      "code": "BF",
+      "description": "Full axle bush (1L)",
+      "quantity": 8,
+      "part_id": "bush-full",
+      "match_status": "tentative",
+      "notes": "Bevel-gear axial thrust spacers inside the four 5 x 7 corner gearboxes (2 per corner)."
+    },
+    {
+      "code": "BH",
+      "description": "Half axle bush (0.5L)",
+      "quantity": 8,
+      "part_id": "bush-half",
+      "match_status": "tentative",
+      "notes": "Fine mesh-lash shims inside the four 5 x 7 corner gearboxes (2 per corner)."
+    },
+    {
+      "code": "BLG",
+      "description": "Light-gray axle bush collar",
+      "quantity": 18,
+      "part_id": "bush-light-gray",
+      "match_status": "tentative",
+      "notes": "4x motor gear retainers, 4x lower arm pivot locks, 8x wheel hub spacers, 2x lamp collars."
+    },
+    {
+      "code": "P2B",
+      "description": "2L black Technic pin (beam/frame kit)",
+      "quantity": 40,
+      "part_id": "pin-2l-black",
+      "match_status": "tentative",
+      "notes": "Primary chassis rail, crossmember, motor mount, and strut-bar structural pins."
+    },
+    {
+      "code": "PBK",
+      "description": "Black pin connector (spare-parts kit)",
+      "quantity": 34,
+      "part_id": "pin-black",
+      "match_status": "tentative",
+      "notes": "Lower suspension clevis mounts, battery/receiver deck rails, and bumper standoff pins; verify 2L friction fit."
+    },
+    {
+      "code": "P3B",
+      "description": "3L black long Technic pin",
+      "quantity": 40,
+      "part_id": "pin-3l-black",
+      "match_status": "tentative",
+      "notes": "Double-shear pins for center H-frames, motor bulkheads, shock towers, uprights, and bumpers."
+    },
+    {
+      "code": "P2G",
+      "description": "2L gray pivot pin (candidate frictionless)",
+      "quantity": 16,
+      "part_id": "pin-2l-gray",
+      "match_status": "tentative",
+      "notes": "8x upper camber-link hinges and 8x upper/lower shock eyes; confirm free rotation physically."
+    },
+    {
+      "code": "PA2",
+      "description": "2L black axle-pin connector",
+      "quantity": 14,
+      "part_id": "pin-axle-2l-black",
+      "match_status": "tentative",
+      "notes": "8x upper suspension CP2 brackets, 2x lamp bezel mounts, 4x roof roll-arch anchors."
+    },
+    {
+      "code": "PRD",
+      "description": "Red quick-release pin connector",
+      "quantity": 8,
+      "part_id": "pin-red",
+      "match_status": "tentative",
+      "notes": "Tool-free corner pins securing left and right white PNL canopy armor plates."
+    },
+    {
+      "code": "PBL",
+      "description": "Blue retention pin connector",
+      "quantity": 6,
+      "part_id": "pin-blue",
+      "match_status": "tentative",
+      "notes": "4x receiver cradle clips and 2x centerline cable-tidy retainers."
+    }
+  ]
+}

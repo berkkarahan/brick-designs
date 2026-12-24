@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="175" viewBox="0 0 236 175">
+<rect x="2" y="2" width="232" height="171" rx="8" ry="8" fill="#f8fafb" stroke="#d7e2e8" stroke-width="1"/>
+<rect x="12" y="10" width="119.9" height="14.0" rx="7.0" ry="7.0" fill="#167c80"/>
+<text x="18" y="19.8" font-family="sans-serif" font-weight="bold" font-size="8" fill="#ffffff">3A | 4-BAR PARALLEL LINKS</text>
+<text x="14" y="165" font-family="sans-serif" font-size="7.5" fill="#647580">Zero bump-steer parallel suspension arc</text>
+<rect x="146" y="98" width="76" height="22" rx="4" ry="4" fill="#c9d2d8" stroke="#647580" stroke-width="1.2"/>
+<rect x="162" y="46" width="16" height="54" rx="3" ry="3" fill="#c9d2d8" stroke="#647580" stroke-width="1.2"/>
+<text x="150" y="133" font-family="sans-serif" font-size="7" fill="#647580">Front F511 nose</text>
+<rect x="28" y="94" width="56" height="18" rx="4" ry="4" fill="#e4f1f2" stroke="#167c80" stroke-width="1.5"/>
+<text x="40" y="106" font-family="sans-serif" font-size="7.5" fill="#167c80">F57 #1</text>
+<rect x="66" y="66" width="14" height="30" rx="3" ry="3" fill="#e4f1f2" stroke="#167c80" stroke-width="1.4"/>
+<text x="42" y="60" font-family="sans-serif" font-size="7.2" fill="#167c80">CP3 x2</text>
+<line x1="73" y1="74" x2="154" y2="80" stroke="#d97724" stroke-width="5"/>
+<line x1="73" y1="104" x2="154" y2="110" stroke="#d97724" stroke-width="5"/>
+<circle cx="73" cy="74" r="3.5" fill="#ffffff" stroke="#183447" stroke-width="1.2"/>
+<circle cx="154" cy="80" r="3.5" fill="#ffffff" stroke="#183447" stroke-width="1.2"/>
+<circle cx="73" cy="104" r="3.5" fill="#ffffff" stroke="#183447" stroke-width="1.2"/>
+<circle cx="154" cy="110" r="3.5" fill="#ffffff" stroke="#183447" stroke-width="1.2"/>
+<text x="88" y="66" font-family="sans-serif" font-size="7" fill="#d97724">BG5 x4 parallel arms</text>
+<text x="86" y="126" font-family="sans-serif" font-size="7" fill="#183447">P2G x8 free-spin pivots</text>
+<line x1="18" y1="112" x2="18" y2="72" stroke="#167c80" stroke-width="1.8"/>
+<polygon points="18,72 15.0,79.0 21.0,79.0" fill="#167c80"/>
+</svg>

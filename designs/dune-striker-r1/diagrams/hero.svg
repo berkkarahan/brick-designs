@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="182" viewBox="0 0 460 182">
+<rect x="2" y="2" width="456" height="178" rx="8" ry="8" fill="#f8fafb" stroke="#d7e2e8" stroke-width="1"/>
+<rect x="12" y="10" width="189.8" height="14.0" rx="7.0" ry="7.0" fill="#167c80"/>
+<text x="18" y="19.8" font-family="sans-serif" font-weight="bold" font-size="8" fill="#ffffff">DUNE STRIKER R1 - SCHEMATIC PROTOTYPE</text>
+<ellipse cx="340" cy="96" rx="24" ry="30" fill="#1e293b" stroke="#183447" stroke-width="1.2"/>
+<ellipse cx="336" cy="94" rx="24" ry="30" fill="#647580" stroke="#183447" stroke-width="1.2"/>
+<ellipse cx="336" cy="94" rx="13.440000000000001" ry="16.8" fill="#dfe6ea" stroke="#183447" stroke-width="1"/>
+<circle cx="336" cy="94" r="2.5" fill="#647580" stroke="#183447" stroke-width="0.8"/>
+<ellipse cx="130" cy="98" rx="22" ry="28" fill="#1e293b" stroke="#183447" stroke-width="1.2"/>
+<ellipse cx="126" cy="96" rx="22" ry="28" fill="#647580" stroke="#183447" stroke-width="1.2"/>
+<ellipse cx="126" cy="96" rx="12.32" ry="15.680000000000001" fill="#dfe6ea" stroke="#183447" stroke-width="1"/>
+<circle cx="126" cy="96" r="2.5" fill="#647580" stroke="#183447" stroke-width="0.8"/>
+<polygon points="280,102 362,92 372,118 286,126" fill="#e4f1f2" stroke="#167c80" stroke-width="1.4"/>
+<rect x="288" y="95" width="44" height="22" rx="6" ry="6" fill="#c9d2d8" stroke="#183447" stroke-width="1.2"/>
+<text x="299" y="109" font-family="sans-serif" font-size="7.5" fill="#183447">MXL</text>
+<polygon points="136,114 292,108 296,124 140,130" fill="#c9d2d8" stroke="#183447" stroke-width="1.3"/>
+<polygon points="156,94 276,90 280,120 160,124" fill="#ffffff" stroke="#167c80" stroke-width="1.6"/>
+<text x="168" y="110" font-family="sans-serif" font-size="7" fill="#167c80">PNL11 POD (BAT LOW)</text>
+<rect x="222" y="72" width="36" height="18" rx="4" ry="4" fill="#ffffff" stroke="#183447" stroke-width="1.2"/>
+<ellipse cx="240" cy="72" rx="10" ry="5" fill="#2d3b45" stroke="#183447" stroke-width="1"/>
+<text x="233" y="84" font-family="sans-serif" font-size="7" fill="#183447">RX</text>
+<polyline points="152,92 190,48 254,48 286,86" fill="none" stroke="#2d3b45" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="254,48 322,82" fill="none" stroke="#2d3b45" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="188" y="30" width="80.5" height="13.0" rx="6.5" ry="6.5" fill="#2d3b45"/>
+<text x="194" y="39.0" font-family="sans-serif" font-weight="bold" font-size="7" fill="#ffffff">BENT11 ROLL CAGE</text>
+<polygon points="82,102 150,98 154,120 86,124" fill="#e4f1f2" stroke="#167c80" stroke-width="1.4"/>
+<rect x="102" y="86" width="36" height="16" rx="4" ry="4" fill="#f5c799" stroke="#d97724" stroke-width="1.2"/>
+<text x="106" y="97" font-family="sans-serif" font-size="6.5" fill="#183447">MM+GWM</text>
+<line x1="154" y1="74" x2="132" y2="104" stroke="#eab308" stroke-width="3.5"/>
+<line x1="284" y1="72" x2="318" y2="100" stroke="#dc2626" stroke-width="3.5"/>
+<rect x="54" y="58" width="65.3" height="13.0" rx="6.5" ry="6.5" fill="#d97724"/>
+<text x="60" y="67.0" font-family="sans-serif" font-weight="bold" font-size="7" fill="#ffffff">SYEL x2 FRONT</text>
+<rect x="316" y="52" width="62.2" height="13.0" rx="6.5" ry="6.5" fill="#d97724"/>
+<text x="322" y="61.0" font-family="sans-serif" font-weight="bold" font-size="7" fill="#ffffff">SRED x2 REAR</text>
+<circle cx="76" cy="108" r="5" fill="#fef08a" stroke="#d97724" stroke-width="1.5"/>
+<circle cx="84" cy="115" r="5" fill="#fef08a" stroke="#d97724" stroke-width="1.5"/>
+<text x="22" y="114" font-family="sans-serif" font-size="7.5" fill="#d97724">LED PAIR</text>
+<ellipse cx="112" cy="128" rx="24" ry="30" fill="#1e293b" stroke="#167c80" stroke-width="1.2"/>
+<ellipse cx="108" cy="126" rx="24" ry="30" fill="#334155" stroke="#167c80" stroke-width="1.2"/>
+<ellipse cx="108" cy="126" rx="13.440000000000001" ry="16.8" fill="#e4f1f2" stroke="#167c80" stroke-width="1"/>
+<circle cx="108" cy="126" r="2.5" fill="#d97724" stroke="#183447" stroke-width="0.8"/>
+<ellipse cx="358" cy="126" rx="26" ry="32" fill="#1e293b" stroke="#167c80" stroke-width="1.2"/>
+<ellipse cx="354" cy="124" rx="26" ry="32" fill="#334155" stroke="#167c80" stroke-width="1.2"/>
+<ellipse cx="354" cy="124" rx="14.560000000000002" ry="17.92" fill="#e4f1f2" stroke="#167c80" stroke-width="1"/>
+<circle cx="354" cy="124" r="2.5" fill="#d97724" stroke="#183447" stroke-width="0.8"/>
+<text x="64" y="169" font-family="sans-serif" font-size="7.5" fill="#167c80">Front 4-bar + worm-rack steering</text>
+<text x="290" y="169" font-family="sans-serif" font-size="7.5" fill="#167c80">Triangulated pod + solid rear axle</text>
+</svg>

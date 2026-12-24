@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="225" height="195" viewBox="0 0 225 195">
+<rect x="2" y="2" width="221" height="191" rx="8" ry="8" fill="#ffffff" stroke="#d7e2e8" stroke-width="1.0"/>
+<rect x="10" y="10" width="116.1" height="13.5" rx="6.8" ry="6.8" fill="#d97724"/>
+<text x="16" y="19.4" font-family="sans-serif" font-weight="bold" font-size="7.5" fill="#ffffff">1B | F57 (7X5) PIN HOLE MAP</text>
+<rect x="38.0" y="34.0" width="144.0" height="108.0" rx="3" ry="3" fill="#cbe6e8" stroke="#167c80"/>
+<rect x="63.2" y="59.2" width="93.6" height="57.6" fill="#ffffff" stroke="#167c80"/>
+<circle cx="56.0" cy="124.0" r="5.0" fill="#d97724" stroke="#183447" stroke-width="0.9"/>
+<circle cx="74.0" cy="124.0" r="5.0" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="92.0" cy="124.0" r="5.0" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="110.0" cy="124.0" r="5.0" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="128.0" cy="124.0" r="5.0" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="146.0" cy="124.0" r="5.0" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="164.0" cy="124.0" r="5.0" fill="#d97724" stroke="#183447" stroke-width="0.9"/>
+<circle cx="56.0" cy="106.0" r="5.0" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="164.0" cy="106.0" r="5.0" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="56.0" cy="88.0" r="5.0" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="164.0" cy="88.0" r="5.0" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="56.0" cy="70.0" r="5.0" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="164.0" cy="70.0" r="5.0" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="56.0" cy="52.0" r="5.0" fill="#d97724" stroke="#183447" stroke-width="0.9"/>
+<circle cx="74.0" cy="52.0" r="5.0" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="92.0" cy="52.0" r="5.0" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="110.0" cy="52.0" r="5.0" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="128.0" cy="52.0" r="5.0" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="146.0" cy="52.0" r="5.0" fill="#ffffff" stroke="#647580" stroke-width="0.9"/>
+<circle cx="164.0" cy="52.0" r="5.0" fill="#d97724" stroke="#183447" stroke-width="0.9"/>
+<text x="56.0" y="151.0" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#647580">0</text>
+<text x="74.0" y="151.0" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#647580">1</text>
+<text x="92.0" y="151.0" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#647580">2</text>
+<text x="110.0" y="151.0" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#647580">3</text>
+<text x="128.0" y="151.0" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#647580">4</text>
+<text x="146.0" y="151.0" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#647580">5</text>
+<text x="164.0" y="151.0" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#647580">6</text>
+<text x="32.0" y="126.0" text-anchor="end" font-family="sans-serif" font-size="6.5" fill="#647580">0</text>
+<text x="32.0" y="108.0" text-anchor="end" font-family="sans-serif" font-size="6.5" fill="#647580">1</text>
+<text x="32.0" y="90.0" text-anchor="end" font-family="sans-serif" font-size="6.5" fill="#647580">2</text>
+<text x="32.0" y="72.0" text-anchor="end" font-family="sans-serif" font-size="6.5" fill="#647580">3</text>
+<text x="32.0" y="54.0" text-anchor="end" font-family="sans-serif" font-size="6.5" fill="#647580">4</text>
+<text x="20" y="173" font-family="sans-serif" font-size="7.4" fill="#183447">Orange = P2B pins at (0,0), (6,0), (0,4), (6,4)</text>
+<text x="20" y="185" font-family="sans-serif" font-size="7.4" fill="#647580">4 pins per pod x 4 pods = 16x P2B</text>
+</svg>

@@ -1,0 +1,190 @@
+{
+  "width": 460,
+  "height": 175,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 2,
+      "y": 2,
+      "width": 456,
+      "height": 171,
+      "rx": 8,
+      "fill": "#f8fafb",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1
+    },
+    {
+      "type": "badge",
+      "x": 12,
+      "y": 10,
+      "text": "STEP 10 | COAXIAL REAR TRAILING-ARM HINGE & RED COIL SHOCKS",
+      "fill": "#167c80",
+      "text_color": "#ffffff",
+      "size": 8
+    },
+    {
+      "type": "text",
+      "x": 14,
+      "y": 165,
+      "text": "BD9 and SARM share front ~8L AXB hinge axle -> single-axis swing with zero bind",
+      "size": 7.5,
+      "fill": "#647580"
+    },
+    {
+      "type": "roundrect",
+      "x": 40,
+      "y": 106,
+      "width": 154,
+      "height": 22,
+      "rx": 4,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "roundrect",
+      "x": 156,
+      "y": 40,
+      "width": 20,
+      "height": 68,
+      "rx": 4,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "text",
+      "x": 54,
+      "y": 120,
+      "text": "REAR F511 SPINE",
+      "size": 7.5,
+      "fill": "#647580"
+    },
+    {
+      "type": "roundrect",
+      "x": 268,
+      "y": 72,
+      "width": 132,
+      "height": 68,
+      "rx": 6,
+      "fill": "#dfe6ea",
+      "stroke": "#647580",
+      "stroke_width": 1.3
+    },
+    {
+      "type": "text",
+      "x": 292,
+      "y": 106,
+      "text": "REAR XL DRIVE POD",
+      "size": 7.5,
+      "fill": "#647580"
+    },
+    {
+      "type": "circle",
+      "cx": 348,
+      "cy": 122,
+      "r": 8,
+      "fill": "#2d3b45",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "line",
+      "x1": 182,
+      "y1": 116,
+      "x2": 274,
+      "y2": 84,
+      "stroke": "#647580",
+      "width": 5
+    },
+    {
+      "type": "line",
+      "x1": 182,
+      "y1": 116,
+      "x2": 298,
+      "y2": 126,
+      "stroke": "#167c80",
+      "width": 6
+    },
+    {
+      "type": "circle",
+      "cx": 182,
+      "cy": 116,
+      "r": 6.5,
+      "fill": "#d97724",
+      "stroke": "#183447",
+      "stroke_width": 1.4
+    },
+    {
+      "type": "circle",
+      "cx": 298,
+      "cy": 126,
+      "r": 5.5,
+      "fill": "#d97724",
+      "stroke": "#183447",
+      "stroke_width": 1.3
+    },
+    {
+      "type": "text",
+      "x": 116,
+      "y": 148,
+      "text": "Coaxial ~8L AXB + BLG x2",
+      "size": 7.5,
+      "fill": "#d97724"
+    },
+    {
+      "type": "text",
+      "x": 274,
+      "y": 152,
+      "text": "SARM x2 + ~7L AXB + BLG x2",
+      "size": 7.5,
+      "fill": "#167c80"
+    },
+    {
+      "type": "line",
+      "x1": 168,
+      "y1": 48,
+      "x2": 274,
+      "y2": 78,
+      "stroke": "#dc2626",
+      "width": 6
+    },
+    {
+      "type": "circle",
+      "cx": 168,
+      "cy": 48,
+      "r": 4,
+      "fill": "#ffffff",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "circle",
+      "cx": 274,
+      "cy": 78,
+      "r": 4,
+      "fill": "#ffffff",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "badge",
+      "x": 194,
+      "y": 36,
+      "text": "SRED x2 + P2G x4",
+      "fill": "#d97724",
+      "text_color": "#ffffff",
+      "size": 7.5
+    },
+    {
+      "type": "line",
+      "x1": 414,
+      "y1": 122,
+      "x2": 414,
+      "y2": 82,
+      "stroke": "#167c80",
+      "width": 1.8,
+      "arrow": true
+    }
+  ]
+}

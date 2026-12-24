@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="225" height="190" viewBox="0 0 225 190">
+<rect x="2" y="2" width="221" height="186" rx="8" ry="8" fill="#ffffff" stroke="#d7e2e8" stroke-width="1.0"/>
+<rect x="10" y="10" width="143.1" height="13.2" rx="6.6" ry="6.6" fill="#167c80"/>
+<text x="16" y="19.1" font-family="sans-serif" font-weight="bold" font-size="7.2" fill="#ffffff">5A | RIGHT MXL OVERDRIVE (3-STUD)</text>
+<rect x="18" y="128" width="188" height="30" rx="4" ry="4" fill="#c9d2d8" stroke="#647580" stroke-width="1.0"/>
+<rect x="14" y="140" width="196" height="6" fill="#183447" stroke="#183447" stroke-width="1.0"/>
+<rect x="96" y="40" width="16" height="118" rx="3" ry="3" fill="#2b3945" stroke="#183447" stroke-width="1.0"/>
+<rect x="112" y="40" width="90" height="54" rx="12" ry="12" fill="#cbe6e8" stroke="#167c80" stroke-width="1.5"/>
+<text x="120" y="70" font-family="sans-serif" font-size="8.2" fill="#183447">MXL (XL-Motor)</text>
+<rect x="186" y="42" width="10" height="86" rx="3" ry="3" fill="#9aa8b2" stroke="#183447" stroke-width="1.0"/>
+<rect x="54" y="65" width="58" height="5" fill="#ffffff" stroke="#183447" stroke-width="1.0"/>
+<rect x="66" y="36" width="16" height="64" rx="3" ry="3" fill="#d97724" stroke="#183447" stroke-width="1.3"/>
+<rect x="67" y="129" width="14" height="26" rx="2" ry="2" fill="#f5c799" stroke="#d97724" stroke-width="1.3"/>
+<line x1="74" y1="102" x2="74" y2="127" stroke="#167c80" stroke-width="1.6"/>
+<polygon points="74,127 77.0,120.0 71.0,120.0" fill="#167c80"/>
+<text x="12" y="60" font-family="sans-serif" font-size="7.5" fill="#183447">GRG (~36T)</text>
+<text x="12" y="122" font-family="sans-serif" font-size="7.5" fill="#183447">G12D (~12T)</text>
+<text x="14" y="176" font-family="sans-serif" font-size="7.5" fill="#647580">3-stud spacing: ~3.0x shaft overdrive</text>
+</svg>

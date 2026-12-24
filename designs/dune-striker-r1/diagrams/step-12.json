@@ -1,0 +1,213 @@
+{
+  "width": 460,
+  "height": 175,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 2,
+      "y": 2,
+      "width": 456,
+      "height": 171,
+      "rx": 8,
+      "fill": "#f8fafb",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1
+    },
+    {
+      "type": "badge",
+      "x": 12,
+      "y": 10,
+      "text": "STEP 12 | BATTERY CORE, RECEIVER DECK, SIDE PODS & REMOTE",
+      "fill": "#167c80",
+      "text_color": "#ffffff",
+      "size": 8
+    },
+    {
+      "type": "text",
+      "x": 14,
+      "y": 165,
+      "text": "Keep BAT power OFF | seat BAT low in spine | pin RX on top | close PNL11 x2 flanks",
+      "size": 7.5,
+      "fill": "#647580"
+    },
+    {
+      "type": "roundrect",
+      "x": 64,
+      "y": 126,
+      "width": 236,
+      "height": 18,
+      "rx": 4,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "text",
+      "x": 118,
+      "y": 138,
+      "text": "CENTRAL SPINE + BL7 FLOOR",
+      "size": 7.2,
+      "fill": "#647580"
+    },
+    {
+      "type": "roundrect",
+      "x": 102,
+      "y": 64,
+      "width": 112,
+      "height": 32,
+      "rx": 5,
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1.6
+    },
+    {
+      "type": "text",
+      "x": 124,
+      "y": 83,
+      "text": "BAT (PBK x2)",
+      "size": 8.5,
+      "fill": "#167c80"
+    },
+    {
+      "type": "line",
+      "x1": 158,
+      "y1": 38,
+      "x2": 158,
+      "y2": 60,
+      "stroke": "#167c80",
+      "width": 1.8,
+      "arrow": true
+    },
+    {
+      "type": "roundrect",
+      "x": 224,
+      "y": 54,
+      "width": 58,
+      "height": 28,
+      "rx": 4,
+      "fill": "#f5c799",
+      "stroke": "#d97724",
+      "stroke_width": 1.5
+    },
+    {
+      "type": "ellipse",
+      "cx": 253,
+      "cy": 52,
+      "rx": 14,
+      "ry": 6,
+      "fill": "#2d3b45",
+      "stroke": "#183447",
+      "stroke_width": 1
+    },
+    {
+      "type": "text",
+      "x": 232,
+      "y": 72,
+      "text": "RX (PBK x2)",
+      "size": 7.5,
+      "fill": "#183447"
+    },
+    {
+      "type": "roundrect",
+      "x": 86,
+      "y": 95,
+      "width": 176,
+      "height": 27,
+      "rx": 4,
+      "fill": "#ffffff",
+      "stroke": "#d97724",
+      "stroke_width": 1.6
+    },
+    {
+      "type": "circle",
+      "cx": 96,
+      "cy": 102,
+      "r": 2.8,
+      "fill": "#2d3b45",
+      "stroke": "#183447",
+      "stroke_width": 0.8
+    },
+    {
+      "type": "circle",
+      "cx": 252,
+      "cy": 102,
+      "r": 2.8,
+      "fill": "#2d3b45",
+      "stroke": "#183447",
+      "stroke_width": 0.8
+    },
+    {
+      "type": "circle",
+      "cx": 96,
+      "cy": 115,
+      "r": 2.8,
+      "fill": "#2d3b45",
+      "stroke": "#183447",
+      "stroke_width": 0.8
+    },
+    {
+      "type": "circle",
+      "cx": 252,
+      "cy": 115,
+      "r": 2.8,
+      "fill": "#2d3b45",
+      "stroke": "#183447",
+      "stroke_width": 0.8
+    },
+    {
+      "type": "text",
+      "x": 110,
+      "y": 111,
+      "text": "PNL11 x2 SIDE PODS (PBK x8)",
+      "size": 7.5,
+      "fill": "#d97724"
+    },
+    {
+      "type": "roundrect",
+      "x": 334,
+      "y": 54,
+      "width": 98,
+      "height": 74,
+      "rx": 10,
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1.5
+    },
+    {
+      "type": "circle",
+      "cx": 360,
+      "cy": 84,
+      "r": 14,
+      "fill": "#f5c799",
+      "stroke": "#d97724",
+      "stroke_width": 1.4
+    },
+    {
+      "type": "roundrect",
+      "x": 392,
+      "y": 66,
+      "width": 26,
+      "height": 38,
+      "rx": 4,
+      "fill": "#ffffff",
+      "stroke": "#183447",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "text",
+      "x": 352,
+      "y": 120,
+      "text": "RC REMOTE",
+      "size": 7.5,
+      "fill": "#167c80"
+    },
+    {
+      "type": "text",
+      "x": 324,
+      "y": 144,
+      "text": "(AA/AAA cells not in stock)",
+      "size": 7,
+      "fill": "#647580"
+    }
+  ]
+}

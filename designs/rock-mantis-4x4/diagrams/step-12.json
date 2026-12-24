@@ -1,0 +1,232 @@
+{
+  "width": 460,
+  "height": 180,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 1,
+      "y": 1,
+      "width": 458,
+      "height": 178,
+      "rx": 8,
+      "fill": "#ffffff",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1
+    },
+    {
+      "type": "badge",
+      "x": 10,
+      "y": 8,
+      "text": "12 - WHITE 5x11 ROOF CANOPY + SLOPED HOOD ARMOR",
+      "fill": "#167c80",
+      "text_color": "#ffffff",
+      "size": 7.5,
+      "padding_x": 6,
+      "padding_y": 3
+    },
+    {
+      "type": "ellipse",
+      "cx": 91,
+      "cy": 142,
+      "rx": 23,
+      "ry": 26,
+      "fill": "#1f2933",
+      "stroke": "#647580",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "ellipse",
+      "cx": 86,
+      "cy": 140,
+      "rx": 23,
+      "ry": 26,
+      "fill": "#9aa8b2",
+      "stroke": "#647580",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "ellipse",
+      "cx": 86,
+      "cy": 140,
+      "rx": 12.88,
+      "ry": 14.560000000000002,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "circle",
+      "cx": 86,
+      "cy": 140,
+      "r": 3.5,
+      "fill": "#647580",
+      "stroke": "#647580",
+      "stroke_width": 0.8
+    },
+    {
+      "type": "ellipse",
+      "cx": 379,
+      "cy": 142,
+      "rx": 23,
+      "ry": 26,
+      "fill": "#1f2933",
+      "stroke": "#647580",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "ellipse",
+      "cx": 374,
+      "cy": 140,
+      "rx": 23,
+      "ry": 26,
+      "fill": "#9aa8b2",
+      "stroke": "#647580",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "ellipse",
+      "cx": 374,
+      "cy": 140,
+      "rx": 12.88,
+      "ry": 14.560000000000002,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "circle",
+      "cx": 374,
+      "cy": 140,
+      "r": 3.5,
+      "fill": "#647580",
+      "stroke": "#647580",
+      "stroke_width": 0.8
+    },
+    {
+      "type": "roundrect",
+      "x": 146,
+      "y": 90,
+      "width": 168,
+      "height": 44,
+      "rx": 5,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.1
+    },
+    {
+      "type": "polyline",
+      "points": [
+        [
+          128,
+          102
+        ],
+        [
+          178,
+          52
+        ],
+        [
+          282,
+          52
+        ],
+        [
+          332,
+          102
+        ]
+      ],
+      "stroke": "#9aa8b2",
+      "width": 4.5
+    },
+    {
+      "type": "polygon",
+      "points": [
+        [
+          180,
+          40
+        ],
+        [
+          286,
+          40
+        ],
+        [
+          294,
+          52
+        ],
+        [
+          188,
+          52
+        ]
+      ],
+      "fill": "#e4f1f2",
+      "stroke": "#167c80",
+      "stroke_width": 1.8
+    },
+    {
+      "type": "polygon",
+      "points": [
+        [
+          112,
+          96
+        ],
+        [
+          174,
+          50
+        ],
+        [
+          184,
+          60
+        ],
+        [
+          122,
+          106
+        ]
+      ],
+      "fill": "#f5c799",
+      "stroke": "#d97724",
+      "stroke_width": 1.8
+    },
+    {
+      "type": "line",
+      "x1": 234,
+      "y1": 25,
+      "x2": 234,
+      "y2": 38,
+      "stroke": "#167c80",
+      "width": 1.8,
+      "arrow": true
+    },
+    {
+      "type": "line",
+      "x1": 134,
+      "y1": 50,
+      "x2": 146,
+      "y2": 66,
+      "stroke": "#d97724",
+      "width": 1.8,
+      "arrow": true
+    },
+    {
+      "type": "text",
+      "x": 244,
+      "y": 33,
+      "text": "Roof PNL (P2B x4 corners)",
+      "size": 8,
+      "fill": "#167c80"
+    },
+    {
+      "type": "text",
+      "x": 30,
+      "y": 45,
+      "text": "Hood PNL on B2 x4 tabs",
+      "size": 8,
+      "fill": "#d97724"
+    },
+    {
+      "type": "text",
+      "x": 122,
+      "y": 170,
+      "text": "Leave RX black dome window and BAT power switch accessible",
+      "size": 7.8,
+      "fill": "#183447"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "width": 225,
+  "height": 190,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 2,
+      "y": 2,
+      "width": 221,
+      "height": 186,
+      "rx": 8,
+      "fill": "#ffffff",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "badge",
+      "x": 10,
+      "y": 10,
+      "text": "5B | RIGHT BL35 VERTICAL PLATE",
+      "fill": "#d97724",
+      "text_color": "#ffffff",
+      "size": 7.5
+    },
+    {
+      "type": "hole_grid",
+      "x": 38,
+      "y": 36,
+      "cols": 3,
+      "rows": 5,
+      "pitch": 20,
+      "border_only": false,
+      "frame_fill": "#c9d2d8",
+      "frame_stroke": "#183447",
+      "x_labels": [
+        "Y7",
+        "Y8",
+        "Y9"
+      ],
+      "y_labels": [
+        "Z0",
+        "Z1",
+        "Z2",
+        "Z3",
+        "Z4"
+      ],
+      "highlights": [
+        {
+          "col": 1,
+          "row": 0,
+          "fill": "#167c80",
+          "stroke": "#183447"
+        },
+        {
+          "col": 1,
+          "row": 3,
+          "fill": "#d97724",
+          "stroke": "#183447"
+        },
+        {
+          "col": 0,
+          "row": 3,
+          "fill": "#2b3945",
+          "stroke": "#183447"
+        },
+        {
+          "col": 2,
+          "row": 3,
+          "fill": "#2b3945",
+          "stroke": "#183447"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 124,
+      "y": 52,
+      "text": "(Y8, Z3) = ASW",
+      "size": 7.8,
+      "fill": "#183447"
+    },
+    {
+      "type": "text",
+      "x": 124,
+      "y": 64,
+      "text": "MXL motor output",
+      "size": 7.5,
+      "fill": "#647580"
+    },
+    {
+      "type": "text",
+      "x": 124,
+      "y": 94,
+      "text": "3 studs above Z0",
+      "size": 7.8,
+      "fill": "#183447"
+    },
+    {
+      "type": "text",
+      "x": 124,
+      "y": 106,
+      "text": "matches XL RPM",
+      "size": 7.5,
+      "fill": "#647580"
+    },
+    {
+      "type": "text",
+      "x": 124,
+      "y": 140,
+      "text": "(Y8, Z0) = AXL",
+      "size": 7.8,
+      "fill": "#183447"
+    },
+    {
+      "type": "text",
+      "x": 124,
+      "y": 152,
+      "text": "Right drive line",
+      "size": 7.5,
+      "fill": "#647580"
+    }
+  ]
+}

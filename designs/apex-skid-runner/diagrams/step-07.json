@@ -1,0 +1,263 @@
+{
+  "width": 460,
+  "height": 185,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 2,
+      "y": 2,
+      "width": 456,
+      "height": 181,
+      "rx": 8,
+      "fill": "#ffffff",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "badge",
+      "x": 12,
+      "y": 10,
+      "text": "07 | PARALLELOGRAM UPPER B5 LINKS & CH WHEEL UPRIGHTS",
+      "fill": "#167c80",
+      "text_color": "#ffffff",
+      "size": 8
+    },
+    {
+      "type": "roundrect",
+      "x": 154,
+      "y": 52,
+      "width": 152,
+      "height": 74,
+      "rx": 6,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "text",
+      "x": 188,
+      "y": 92,
+      "text": "11L CHASSIS CORE",
+      "size": 8.5,
+      "fill": "#647580"
+    },
+    {
+      "type": "polygon",
+      "points": [
+        [
+          68,
+          134
+        ],
+        [
+          154,
+          124
+        ],
+        [
+          154,
+          132
+        ],
+        [
+          68,
+          142
+        ]
+      ],
+      "fill": "#9aa8b2",
+      "stroke": "#647580",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "polygon",
+      "points": [
+        [
+          306,
+          124
+        ],
+        [
+          392,
+          134
+        ],
+        [
+          392,
+          142
+        ],
+        [
+          306,
+          132
+        ]
+      ],
+      "fill": "#9aa8b2",
+      "stroke": "#647580",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "roundrect",
+      "x": 142,
+      "y": 60,
+      "width": 16,
+      "height": 20,
+      "rx": 3,
+      "fill": "#cbe6e8",
+      "stroke": "#167c80",
+      "stroke_width": 1.4
+    },
+    {
+      "type": "roundrect",
+      "x": 302,
+      "y": 60,
+      "width": 16,
+      "height": 20,
+      "rx": 3,
+      "fill": "#cbe6e8",
+      "stroke": "#167c80",
+      "stroke_width": 1.4
+    },
+    {
+      "type": "polygon",
+      "points": [
+        [
+          70,
+          78
+        ],
+        [
+          148,
+          66
+        ],
+        [
+          148,
+          74
+        ],
+        [
+          70,
+          86
+        ]
+      ],
+      "fill": "#cbe6e8",
+      "stroke": "#167c80",
+      "stroke_width": 1.5
+    },
+    {
+      "type": "polygon",
+      "points": [
+        [
+          312,
+          66
+        ],
+        [
+          390,
+          78
+        ],
+        [
+          390,
+          86
+        ],
+        [
+          312,
+          74
+        ]
+      ],
+      "fill": "#cbe6e8",
+      "stroke": "#167c80",
+      "stroke_width": 1.5
+    },
+    {
+      "type": "roundrect",
+      "x": 54,
+      "y": 74,
+      "width": 20,
+      "height": 72,
+      "rx": 4,
+      "fill": "#f5c799",
+      "stroke": "#d97724",
+      "stroke_width": 1.6
+    },
+    {
+      "type": "circle",
+      "cx": 64,
+      "cy": 110,
+      "r": 5,
+      "fill": "#ffffff",
+      "stroke": "#183447",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "roundrect",
+      "x": 386,
+      "y": 74,
+      "width": 20,
+      "height": 72,
+      "rx": 4,
+      "fill": "#f5c799",
+      "stroke": "#d97724",
+      "stroke_width": 1.6
+    },
+    {
+      "type": "circle",
+      "cx": 396,
+      "cy": 110,
+      "r": 5,
+      "fill": "#ffffff",
+      "stroke": "#183447",
+      "stroke_width": 1.2
+    },
+    {
+      "type": "circle",
+      "cx": 64,
+      "cy": 82,
+      "r": 3.5,
+      "fill": "#167c80",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "circle",
+      "cx": 64,
+      "cy": 138,
+      "r": 3.5,
+      "fill": "#2b3945",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "circle",
+      "cx": 396,
+      "cy": 82,
+      "r": 3.5,
+      "fill": "#167c80",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "circle",
+      "cx": 396,
+      "cy": 138,
+      "r": 3.5,
+      "fill": "#2b3945",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "text",
+      "x": 16,
+      "y": 62,
+      "text": "CH upright + B5 link",
+      "size": 8,
+      "fill": "#183447"
+    },
+    {
+      "type": "text",
+      "x": 344,
+      "y": 62,
+      "text": "B5 link + CH upright",
+      "size": 8,
+      "fill": "#183447"
+    },
+    {
+      "type": "text",
+      "x": 112,
+      "y": 170,
+      "text": "Center hole in CH stays aligned with AXT across full suspension stroke",
+      "size": 7.8,
+      "fill": "#647580"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="180" viewBox="0 0 460 180">
+<rect x="1" y="1" width="458" height="178" rx="8" ry="8" fill="#ffffff" stroke="#d7e2e8" stroke-width="1"/>
+<rect x="10" y="8" width="186.4" height="13.5" rx="6.8" ry="6.8" fill="#167c80"/>
+<text x="16" y="17.4" font-family="sans-serif" font-weight="bold" font-size="7.5" fill="#ffffff">04 - REAR OUTBOARD HUB BRIDGES + WHEELS</text>
+<rect x="186" y="74" width="88" height="44" rx="4" ry="4" fill="#c9d2d8" stroke="#647580" stroke-width="1.2"/>
+<line x1="68" y1="96" x2="392" y2="96" stroke="#9aa8b2" stroke-width="3.5"/>
+<rect x="188" y="62" width="18" height="12" fill="#f5c799" stroke="#d97724" stroke-width="1.1"/>
+<rect x="254" y="62" width="18" height="12" fill="#f5c799" stroke="#d97724" stroke-width="1.1"/>
+<rect x="188" y="118" width="18" height="12" fill="#f5c799" stroke="#d97724" stroke-width="1.1"/>
+<rect x="254" y="118" width="18" height="12" fill="#f5c799" stroke="#d97724" stroke-width="1.1"/>
+<rect x="132" y="48" width="196" height="14" rx="4" ry="4" fill="#e4f1f2" stroke="#167c80" stroke-width="1.4"/>
+<rect x="132" y="130" width="196" height="14" rx="4" ry="4" fill="#e4f1f2" stroke="#167c80" stroke-width="1.4"/>
+<rect x="138" y="62" width="16" height="68" rx="4" ry="4" fill="#f5c799" stroke="#d97724" stroke-width="1.4"/>
+<rect x="306" y="62" width="16" height="68" rx="4" ry="4" fill="#f5c799" stroke="#d97724" stroke-width="1.4"/>
+<rect x="162" y="89" width="14" height="14" fill="#e4f1f2" stroke="#167c80" stroke-width="1"/>
+<rect x="284" y="89" width="14" height="14" fill="#e4f1f2" stroke="#167c80" stroke-width="1"/>
+<rect x="124" y="90" width="9" height="12" fill="#d97724" stroke="#183447" stroke-width="1"/>
+<rect x="327" y="90" width="9" height="12" fill="#d97724" stroke="#183447" stroke-width="1"/>
+<rect x="42" y="52" width="44" height="88" rx="8" ry="8" fill="#2d3a42" stroke="#183447" stroke-width="1.4"/>
+<rect x="374" y="52" width="44" height="88" rx="8" ry="8" fill="#2d3a42" stroke="#183447" stroke-width="1.4"/>
+<line x1="92" y1="96" x2="116" y2="96" stroke="#d97724" stroke-width="2.0"/>
+<polygon points="116,96 109.0,93.0 109.0,99.0" fill="#d97724"/>
+<line x1="368" y1="96" x2="344" y2="96" stroke="#d97724" stroke-width="2.0"/>
+<polygon points="344,96 351.0,99.0 351.0,93.0" fill="#d97724"/>
+<text x="166" y="41" font-family="sans-serif" font-size="8" fill="#167c80">Upper &amp; Lower B9 bridges + B3 x4 risers</text>
+<text x="120" y="165" font-family="sans-serif" font-size="7.8" fill="#183447">CP3C x2 posts (PA2B x4) + BF x2 inboard + BH x2 outboard + WHL x2</text>
+</svg>

@@ -1,0 +1,340 @@
+{
+  "width": 460,
+  "height": 154,
+  "primitives": [
+    {
+      "type": "roundrect",
+      "x": 2,
+      "y": 2,
+      "width": 456,
+      "height": 150,
+      "rx": 8,
+      "fill": "#ffffff",
+      "stroke": "#d7e2e8",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "badge",
+      "x": 12,
+      "y": 8,
+      "text": "03 | 4-CORNER 90-DEG BEVEL GEARBOXES & INLINE UJ SHAFTS",
+      "fill": "#167c80",
+      "text_color": "#ffffff",
+      "size": 7.5
+    },
+    {
+      "type": "roundrect",
+      "x": 48,
+      "y": 32,
+      "width": 144,
+      "height": 42,
+      "rx": 5,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "rect",
+      "x": 62,
+      "y": 39,
+      "width": 116,
+      "height": 28,
+      "fill": "#ffffff",
+      "stroke": "#647580",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "roundrect",
+      "x": 268,
+      "y": 32,
+      "width": 144,
+      "height": 42,
+      "rx": 5,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "rect",
+      "x": 282,
+      "y": 39,
+      "width": 116,
+      "height": 28,
+      "fill": "#ffffff",
+      "stroke": "#647580",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "roundrect",
+      "x": 48,
+      "y": 90,
+      "width": 144,
+      "height": 42,
+      "rx": 5,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "rect",
+      "x": 62,
+      "y": 97,
+      "width": 116,
+      "height": 28,
+      "fill": "#ffffff",
+      "stroke": "#647580",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "roundrect",
+      "x": 268,
+      "y": 90,
+      "width": 144,
+      "height": 42,
+      "rx": 5,
+      "fill": "#c9d2d8",
+      "stroke": "#647580",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "rect",
+      "x": 282,
+      "y": 97,
+      "width": 116,
+      "height": 28,
+      "fill": "#ffffff",
+      "stroke": "#647580",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "rect",
+      "x": 40,
+      "y": 50,
+      "width": 170,
+      "height": 5,
+      "fill": "#183447",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "rect",
+      "x": 250,
+      "y": 50,
+      "width": 170,
+      "height": 5,
+      "fill": "#183447",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "roundrect",
+      "x": 210,
+      "y": 46,
+      "width": 40,
+      "height": 13,
+      "rx": 4,
+      "fill": "#cbe6e8",
+      "stroke": "#167c80",
+      "stroke_width": 1.5
+    },
+    {
+      "type": "text",
+      "x": 223,
+      "y": 55,
+      "text": "UJ",
+      "size": 7.5,
+      "fill": "#183447"
+    },
+    {
+      "type": "rect",
+      "x": 40,
+      "y": 108,
+      "width": 170,
+      "height": 5,
+      "fill": "#183447",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "rect",
+      "x": 250,
+      "y": 108,
+      "width": 170,
+      "height": 5,
+      "fill": "#183447",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "roundrect",
+      "x": 210,
+      "y": 104,
+      "width": 40,
+      "height": 13,
+      "rx": 4,
+      "fill": "#cbe6e8",
+      "stroke": "#167c80",
+      "stroke_width": 1.5
+    },
+    {
+      "type": "text",
+      "x": 223,
+      "y": 113,
+      "text": "UJ",
+      "size": 7.5,
+      "fill": "#183447"
+    },
+    {
+      "type": "rect",
+      "x": 96,
+      "y": 22,
+      "width": 6,
+      "height": 30,
+      "fill": "#167c80",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "rect",
+      "x": 358,
+      "y": 22,
+      "width": 6,
+      "height": 30,
+      "fill": "#167c80",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "rect",
+      "x": 96,
+      "y": 112,
+      "width": 6,
+      "height": 30,
+      "fill": "#167c80",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "rect",
+      "x": 358,
+      "y": 112,
+      "width": 6,
+      "height": 30,
+      "fill": "#167c80",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "rect",
+      "x": 105,
+      "y": 45,
+      "width": 9,
+      "height": 15,
+      "fill": "#d97724",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "rect",
+      "x": 88,
+      "y": 40,
+      "width": 20,
+      "height": 7,
+      "fill": "#f5c799",
+      "stroke": "#d97724",
+      "stroke_width": 1.3
+    },
+    {
+      "type": "rect",
+      "x": 345,
+      "y": 45,
+      "width": 9,
+      "height": 15,
+      "fill": "#d97724",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "rect",
+      "x": 350,
+      "y": 40,
+      "width": 20,
+      "height": 7,
+      "fill": "#f5c799",
+      "stroke": "#d97724",
+      "stroke_width": 1.3
+    },
+    {
+      "type": "rect",
+      "x": 105,
+      "y": 103,
+      "width": 9,
+      "height": 15,
+      "fill": "#d97724",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "rect",
+      "x": 88,
+      "y": 116,
+      "width": 20,
+      "height": 7,
+      "fill": "#f5c799",
+      "stroke": "#d97724",
+      "stroke_width": 1.3
+    },
+    {
+      "type": "rect",
+      "x": 345,
+      "y": 103,
+      "width": 9,
+      "height": 15,
+      "fill": "#d97724",
+      "stroke": "#183447",
+      "stroke_width": 1.0
+    },
+    {
+      "type": "rect",
+      "x": 350,
+      "y": 116,
+      "width": 20,
+      "height": 7,
+      "fill": "#f5c799",
+      "stroke": "#d97724",
+      "stroke_width": 1.3
+    },
+    {
+      "type": "text",
+      "x": 112,
+      "y": 29,
+      "text": "FL AXT | G12T->G20T",
+      "size": 7.2,
+      "fill": "#183447"
+    },
+    {
+      "type": "text",
+      "x": 274,
+      "y": 29,
+      "text": "G12T->G20T | RL AXT",
+      "size": 7.2,
+      "fill": "#183447"
+    },
+    {
+      "type": "text",
+      "x": 112,
+      "y": 145,
+      "text": "FR AXT | G12T->G20T + BF/BH shims",
+      "size": 7.2,
+      "fill": "#183447"
+    },
+    {
+      "type": "text",
+      "x": 370,
+      "y": 145,
+      "text": "RR AXT",
+      "size": 7.2,
+      "fill": "#183447"
+    }
+  ]
+}
