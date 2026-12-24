@@ -1,5 +1,6 @@
 {
   "schema_version": 1,
+  "origin": "imported",
   "name": "Mini Palet R1",
   "status": "prototype-needs-verification",
   "notes": "Extracted from original PDF pages 2-4 and 19; required counts are not owned stock. No physical build or CAD collision test.",

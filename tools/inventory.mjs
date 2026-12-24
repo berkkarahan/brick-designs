@@ -94,6 +94,7 @@ export function validateInventory(inv) {
 }
 export function validateDesign(design, inv) {
   assert(plain(design) && design.schema_version === 1 && nonempty(design.name), 'Invalid design document');
+  if (design.origin !== undefined) assert(['authored', 'imported'].includes(design.origin), 'Invalid design origin');
   assert(Array.isArray(design.requirements) && design.requirements.length > 0, 'Design needs requirements');
   const ids = new Set(inv.parts.map(p => p.id));
   const codes = new Set();
@@ -121,9 +122,63 @@ export function summarize(part) {
     known_quantity: known, has_unknown_quantity: unknown, reliable_quantity: reliable,
     identity_status: part.identity_status, notes: part.notes || '' };
 }
-export function checkDesign(inv, design) {
+export function summarizeInventory(inv) {
+  validateInventory(inv);
+  const byCategory = new Map();
+  const unknownOnlyParts = [];
+  const assortmentParts = [];
+  let totalKnown = 0, totalReliable = 0;
+  for (const part of inv.parts) {
+    const s = summarize(part);
+    totalKnown += s.known_quantity;
+    totalReliable += s.reliable_quantity;
+    let cat = byCategory.get(s.category);
+    if (!cat) {
+      cat = { category: s.category, part_types: 0, known_pieces: 0, reliable_pieces: 0,
+        inferred_parts: 0, unknown_quantity_parts: 0, part_ids: [] };
+      byCategory.set(s.category, cat);
+    }
+    cat.part_types += 1;
+    cat.known_pieces += s.known_quantity;
+    cat.reliable_pieces += s.reliable_quantity;
+    if (s.identity_status !== 'identified') cat.inferred_parts += 1;
+    if (s.has_unknown_quantity) cat.unknown_quantity_parts += 1;
+    cat.part_ids.push(s.part_id);
+    if (s.known_quantity === 0 && s.has_unknown_quantity) unknownOnlyParts.push(s.part_id);
+    if (/assortment|mixed/i.test(s.name + ' ' + s.notes)) assortmentParts.push(s.part_id);
+  }
+  const categories = [...byCategory.values()].sort((a, b) => a.category.localeCompare(b.category));
+  const warnings = [];
+  if (unknownOnlyParts.length > 0) {
+    warnings.push('Unknown-only stock (cannot be relied on in authored designs until physically counted): ' + unknownOnlyParts.join(', '));
+  }
+  if (assortmentParts.length > 0) {
+    warnings.push('Mixed-size assortment pools (cannot guarantee arbitrary per-length sub-counts): ' + assortmentParts.join(', '));
+  }
+  if (!byCategory.has('beams') && !byCategory.has('liftarms')) {
+    warnings.push('No straight Technic liftarm beams are recorded in stock; structural designs must use owned frames, blocks, and connectors.');
+  }
+  if (!byCategory.has('bricks') && !byCategory.has('plates')) {
+    warnings.push('No standard bricks or plates are recorded in stock; design exclusively with owned Technic parts.');
+  }
+  const frames = byCategory.get('frames');
+  if (frames && frames.known_pieces <= 4) {
+    warnings.push('Limited structural frames in stock: ' + frames.known_pieces + ' known pieces.');
+  }
+  return {
+    total_part_types: inv.parts.length,
+    total_known_pieces: totalKnown,
+    total_reliable_pieces: totalReliable,
+    categories,
+    unknown_only_parts: unknownOnlyParts,
+    affordance_warnings: warnings
+  };
+}
+export function checkDesign(inv, design, options = {}) {
   validateInventory(inv);
   validateDesign(design, inv);
+  const origin = design.origin || 'authored';
+  const strict = Boolean(options.strict) || origin === 'authored';
   const groups = new Map();
   for (const row of design.requirements) {
     const key = row.part_id || 'unresolved:' + row.code;
@@ -139,22 +194,79 @@ export function checkDesign(inv, design) {
   const rows = [...groups.values()].map(group => {
     const part = inv.parts.find(p => p.id === group.part_id);
     const stock = part ? summarize(part) : null;
-    // A tentative mapping cannot prove either sufficient stock or a definite shortage.
-    const verifiedMatch = stock && group.match_status === 'exact' && stock.identity_status === 'identified';
-    let status = 'needs_verification', missing = null;
-    if (verifiedMatch) {
-      if (stock.reliable_quantity >= group.required) { status = 'covered_by_recorded_stock'; missing = 0; }
-      else if (!stock.has_unknown_quantity && stock.known_quantity === stock.reliable_quantity) {
-        status = 'shortage'; missing = group.required - stock.known_quantity;
+    let status = 'needs_verification', missing = null, reason = null;
+    if (group.part_id === null) {
+      if (strict) {
+        status = 'shortage';
+        missing = group.required;
+        reason = 'unmapped_missing_part';
+      }
+    } else if (stock) {
+      const verifiedMatch = group.match_status === 'exact' && stock.identity_status === 'identified';
+      if (stock.known_quantity === 0) {
+        if (strict) {
+          status = 'shortage';
+          missing = group.required;
+          reason = 'unknown_stock_unbacked';
+        }
+      } else if (!stock.has_unknown_quantity && group.required > stock.known_quantity) {
+        status = 'shortage';
+        missing = group.required - stock.known_quantity;
+        reason = 'exceeds_recorded_stock';
+      } else if (strict && group.required > stock.known_quantity) {
+        status = 'shortage';
+        missing = group.required - stock.known_quantity;
+        reason = 'exceeds_known_stock';
+      } else if (verifiedMatch && stock.reliable_quantity >= group.required) {
+        status = 'covered_by_recorded_stock';
+        missing = 0;
       }
     }
-    return { ...group, owned_known: stock?.known_quantity ?? null,
+    const row = { ...group, owned_known: stock?.known_quantity ?? null,
       has_unknown_quantity: stock?.has_unknown_quantity ?? true, missing, status };
+    if (reason) row.reason = reason;
+    return row;
   });
-  return { design: design.name,
-    status: rows.some(r => r.status === 'shortage') ? 'shortage' :
-      rows.some(r => r.status === 'needs_verification') ? 'needs_verification' : 'covered_by_recorded_stock',
-    rows, stock_reserved: false };
+  if (!strict) {
+    const pools = new Map();
+    for (const row of rows) {
+      if (row.part_id === null && row.candidates.length > 0) {
+        const ids = [...new Set(row.candidates)].sort();
+        const key = ids.join(',');
+        const pool = pools.get(key) || { ids, rows: [] };
+        pool.rows.push(row);
+        pools.set(key, pool);
+      }
+    }
+    for (const pool of pools.values()) {
+      const summaries = pool.ids.map(id => {
+        const p = inv.parts.find(item => item.id === id);
+        return p ? summarize(p) : null;
+      });
+      if (summaries.every(s => s && !s.has_unknown_quantity)) {
+        const poolKnown = summaries.reduce((n, s) => n + s.known_quantity, 0);
+        const poolRequired = pool.rows.reduce((n, r) => n + r.required, 0);
+        if (poolRequired > poolKnown) {
+          for (const row of pool.rows) {
+            row.status = 'shortage';
+            row.missing = poolRequired - poolKnown;
+            row.reason = 'exceeds_candidate_pool';
+          }
+        }
+      }
+    }
+  }
+  const status = rows.some(r => r.status === 'shortage') ? 'shortage' :
+    rows.some(r => r.status === 'needs_verification') ? 'needs_verification' : 'covered_by_recorded_stock';
+  return {
+    design: design.name,
+    origin,
+    strict,
+    status,
+    buildable_within_recorded_stock: status !== 'shortage',
+    rows,
+    stock_reserved: false
+  };
 }
 export function applyManifest(current, manifest) {
   validateInventory(current);
@@ -250,9 +362,22 @@ function human(value, command) {
   if (command === 'list') return value.parts.map(p => p.part_id + ' | ' + p.name + ' | ' +
     p.known_quantity + (p.has_unknown_quantity ? ' + unknown' : '') + ' recorded | ' +
     p.reliable_quantity + ' non-estimated | ' + p.identity_status + (p.notes ? ' | ' + p.notes : '')).join('\n');
-  if (command === 'check') return value.design + ': ' + value.status + '\n' + value.rows.map(r =>
+  if (command === 'summary') {
+    const lines = [
+      `Inventory summary: ${value.total_part_types} part types, ${value.total_known_pieces} known pieces (${value.total_reliable_pieces} non-estimated)`
+    ];
+    for (const c of value.categories) {
+      lines.push(`${c.category} | ${c.part_types} types | ${c.known_pieces} known | ${c.reliable_pieces} reliable | ${c.inferred_parts} inferred | ${c.unknown_quantity_parts} w/unknown`);
+    }
+    if (value.affordance_warnings.length > 0) {
+      lines.push('Warnings:');
+      for (const w of value.affordance_warnings) lines.push('- ' + w);
+    }
+    return lines.join('\n');
+  }
+  if (command === 'check') return value.design + ' (' + value.origin + (value.strict ? ', strict' : '') + '): ' + value.status + '\n' + value.rows.map(r =>
     r.codes.join('/') + ' | ' + r.description + ' | required ' + r.required + ' | recorded ' +
-    (r.owned_known ?? '?') + (r.has_unknown_quantity ? ' + unknown' : '') + ' | missing ' + (r.missing ?? '?') + ' | ' + r.status).join('\n') +
+    (r.owned_known ?? '?') + (r.has_unknown_quantity ? ' + unknown' : '') + ' | missing ' + (r.missing ?? '?') + ' | ' + r.status + (r.reason ? ' (' + r.reason + ')' : '')).join('\n') +
     '\nStock was not reserved or changed.';
   return JSON.stringify(value, null, 2);
 }
@@ -264,11 +389,11 @@ export async function main(argv = [], options = {}) {
   const command = args[0] || 'list';
   const json = argv.includes('--json');
   try {
-    const allowed = new Set(['--json', ...(command === 'import' ? ['--dry-run'] : [])]);
+    const allowed = new Set(['--json', ...(command === 'import' ? ['--dry-run'] : []), ...(command === 'check' ? ['--strict'] : [])]);
     assert(argv.filter(a => a.startsWith('--')).every(a => allowed.has(a)), 'Unknown option');
     let result;
     if (command === 'help') {
-      out('node tools/inventory.mjs [list [query] | validate [manifest.json] | check <design-folder> | import <manifest.json> [--dry-run]] [--json]');
+      out('node tools/inventory.mjs [list [query] | summary | validate [manifest.json] | check <design-folder> [--strict] | import <manifest.json> [--dry-run]] [--json]');
       return 0;
     }
     if (command === 'import') {
@@ -279,15 +404,29 @@ export async function main(argv = [], options = {}) {
       if (command === 'list') {
         const query = args.slice(1).join(' ').toLowerCase();
         result = { parts: inv.parts.map(summarize).filter(p => [p.part_id, p.name, p.category, p.notes].join(' ').toLowerCase().includes(query)) };
+      } else if (command === 'summary') {
+        assert(args.length === 1, 'summary takes no arguments');
+        result = summarizeInventory(inv);
       } else if (command === 'check') {
         assert(args.length === 2, 'check needs a design folder');
         const folder = path.resolve(root, args[1]);
-        result = checkDesign(inv, await readJSON(path.join(folder, 'parts.json')));
+        result = checkDesign(inv, await readJSON(path.join(folder, 'parts.json')), { strict: argv.includes('--strict') });
       } else if (command === 'validate') {
         assert(args.length <= 2, 'validate accepts at most one import manifest');
         await validateSources(inv, root);
         const files = await allDesigns(root);
-        for (const file of files) validateDesign(await readJSON(file), inv);
+        for (const file of files) {
+          const design = validateDesign(await readJSON(file), inv);
+          const checked = checkDesign(inv, design);
+          assert(checked.status !== 'shortage', 'Design has stock shortage or missing parts: ' + design.name);
+          const checkFile = path.join(path.dirname(file), 'inventory-check.json');
+          let saved;
+          try { saved = await readJSON(checkFile); }
+          catch (e) { if (e.code !== 'ENOENT') throw e; }
+          if (saved !== undefined) {
+            assert(isDeepStrictEqual(saved, checked), 'Stale inventory-check.json: ' + path.basename(path.dirname(file)));
+          }
+        }
         if (args[1]) {
           const preview = applyManifest(inv, await readJSON(path.resolve(root, args[1])));
           await validateSources(preview.inventory, root);

@@ -1,27 +1,25 @@
 ---
 name: design
-description: "Collaboratively invent and document LEGO-compatible models using this repository's parts inventory. Use for /design, /design surprise me, or a directed LEGO model brief. Produces illustrated build instructions and a separate design folder; inventory-only questions belong to inventory."
+description: "Orchestrate the 5-stage inventory-strict LEGO design pipeline (explorer, designer, verifier, documenter, pdf-builder) using owned parts only. Use for /design, /design surprise me, or any directed LEGO model brief and revision."
 ---
 
-# Design
+# Design (Orchestrator)
 
-Work from the repository root containing inventory/parts.json. Read inventory/README.md, query the CLI, and inspect existing designs before developing a concept. Read [conversation guidance](references/conversation.md) for open-ended or directed requests and [build guidance](references/build.md) when developing the selected concept.
+Coordinate the repository's specialized skills to invent, engineer, strictly verify, document, and publish an explicit assembly PDF using **owned stock only**. Never bypass stage gates or author a design with missing parts. Read [orchestration protocol](references/orchestration.md) for handoff contracts, redesign loops, and steering re-entry rules.
 
-## Invent, then collaborate
+## Pipeline Skills
 
-For /design or /design surprise me, offer several genuinely distinct inventory-informed concepts, recommend one, and let the user select or steer. Do not choose and finish a surprise concept before that interaction. For a directed brief, preserve its defining idea and explore interesting mechanisms, forms and play features. Clarify consequential ambiguity only when context cannot resolve it (for example "palette" could mean a color palette or tracked running gear).
+0. **[inventory](../inventory/SKILL.md)** — Query real stock capabilities via `node tools/inventory.mjs summary --json` and `list --json` (and handle explicit new stock acquisitions when requested).
+1. **[explorer](../explorer/SKILL.md)** — Inventory-grounded ideation, concept pitches, clarifying consequential ambiguity, and user selection/steering. Produces a **Concept Brief**.
+2. **[designer](../designer/SKILL.md)** — Mechanical/structural engineering and strict `"origin": "authored"` BOM (`parts.json` + `README.md`) with zero missing, unmapped, unknown-only, or over-budget parts.
+3. **[verifier](../verifier/SKILL.md)** — Adversarial audit (`check --strict`, `validate`, phantom-part check, assortment realism, physical/electrical honesty). Produces `inventory-check.json` and `VERIFICATION.md` (`PASS` / `PASS_WITH_PHYSICAL_CHECKS` / `FAIL`).
+4. **[documenter](../documenter/SKILL.md)** — Explicit step-by-step `instructions.md`, structured `guide.json`, editable `diagrams/*.json`, and exact step-to-BOM reconciliation.
+5. **[pdf-builder](../pdf-builder/SKILL.md)** — Publication-grade `build-guide.pdf` modeled on [Mini_Palet_R1_Yapim_Plani.pdf](../../../designs/mini-palet-r1/Mini_Palet_R1_Yapim_Plani.pdf) (visual part cards, cropped stock thumbnails, 1:1 axle ruler, multi-panel/hole-grid/axle-sequence diagrams, control tables, final summary) plus matching `diagrams/*.svg` and visual QA.
 
-Maximize creativity rather than imposing a genre, difficulty or standard chassis. Owned parts are creative material. Reason independently about possible mechanisms, use surprising combinations, and adapt to user steering throughout. Ask one question at a time only when its answer changes the design. Infer routine decisions and state important assumptions. Match the user's conversational language.
+## Non-Negotiable Orchestration Invariants
 
-## Build against evidence
-
-- Prefer owned stock. Saved designs do not reserve it; previous models can be dismantled.
-- Read the actual inventory and verification notes. Do not treat estimated motor counts, unknown axle sizes or candidate gear identities as confirmed.
-- Use the sibling inventory skill when interpreting new stock evidence. Product inspection does not itself add owned parts.
-- Develop mechanisms, structure, controls and assembly order. Maintain parts.json and use node tools/inventory.mjs check designs/<slug> --json as the design changes.
-- Resolve shortages by redesign where possible. Discuss a change to the brief before planning purchases. Keep blocked and uncertain designs as explicit prototypes, not "ready to build".
-- Create designs/<slug>/ for each new model; keep revisions inside it. Do not overwrite another design.
-- Save README.md, parts.json, inventory-check.json, guide.json, editable diagram sources, assembly instructions, a PDF guide and VERIFICATION.md. Preserve session decisions and next steps so another session can continue.
-- Keep part codes consistent across stock mapping, diagrams, steps and totals. Do not invent physical testing, standard dimensions, CAD collision checks or functional validation.
-
-Read docs/formats.md before authoring machine-readable outputs. Generate PDFs using the reusable renderer and the installed PDF skill where available. Inspect rendered PDF pages and fix visual defects before calling the guide complete.
+- **Zero missing parts**: No authored design may request an unmapped part (`part_id: null`), unknown-only lot (`known_quantity: 0`), or quantity exceeding `owned_known`.
+- **Mandatory user collaboration in Stage 1**: For `/design` or `/design surprise me`, pause after `explorer` pitches concepts and let the user select or steer before invoking `designer`.
+- **Mandatory verification gate**: Never invoke `documenter` or `pdf-builder` until `verifier` records `PASS` or `PASS_WITH_PHYSICAL_CHECKS`. On `FAIL`, loop defects back to `designer` (or `explorer` if the brief is impossible with owned stock).
+- **Escape hatches**: If `documenter` or `pdf-builder` discovers a missing part or impossible step, halt publication and re-enter at `designer` -> `verifier`.
+- **Stock preservation & model isolation**: Saved designs do not reserve stock; never overwrite another design or imported original PDFs (`designs/mini-palet-r1/Mini_Palet_R1_Yapim_Plani.pdf`). Match the user's conversational language throughout.

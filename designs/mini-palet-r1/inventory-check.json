@@ -1,6 +1,9 @@
 {
   "design": "Mini Palet R1",
+  "origin": "imported",
+  "strict": false,
   "status": "needs_verification",
+  "buildable_within_recorded_stock": true,
   "rows": [
     {
       "part_id": "frame-5x7",
