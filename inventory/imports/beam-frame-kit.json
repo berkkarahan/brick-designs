@@ -1,0 +1,362 @@
+{
+  "schema_version": 1,
+  "id": "beam-frame-kit",
+  "copies": 1,
+  "sources": [
+    {
+      "id": "beam-frame-kit-photo",
+      "label": "Technic beam, frame, connector, pin, and axle kit product image (BRICKBOUNTY watermark)",
+      "kind": "image",
+      "path": "inventory/sources/beam-frame-kit.jpg",
+      "sha256": "b79b871dba0d192d6eeea9a51fd7aa40e1e0600a0fe43645a6a884b9edd0f4e8"
+    }
+  ],
+  "notes": "User confirmed adding this kit to collection; assuming 1 complete kit. Printed product-image quantities are recorded stock, not a physical count.",
+  "items": [
+    {
+      "part_id": "frame-5x7",
+      "quantity": 2,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Top row, far left"
+    },
+    {
+      "part_id": "panel-5x11-white",
+      "part": {
+        "name": "Rectangular panel, white (candidate 5 x 11)",
+        "category": "panels",
+        "identity_status": "inferred",
+        "notes": "Four corner pin holes visible; exact dimensions and panel geometry need physical verification."
+      },
+      "quantity": 2,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Top row, second from left"
+    },
+    {
+      "part_id": "frame-5x11-dark-gray",
+      "part": {
+        "name": "Open-center H-frame, dark gray (candidate 5 x 11)",
+        "category": "frames",
+        "identity_status": "inferred",
+        "notes": "Candidate 5 x 11 open-center frame; count holes and verify geometry physically."
+      },
+      "quantity": 2,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Top row, third from left"
+    },
+    {
+      "part_id": "beam-2l-dark-gray",
+      "part": {
+        "name": "2-hole straight liftarm, dark blue-gray",
+        "category": "beams",
+        "identity_status": "identified",
+        "notes": "Hole spacing, thickness and fit not physically verified."
+      },
+      "quantity": 10,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Top right, beam 1 (shortest)"
+    },
+    {
+      "part_id": "beam-3l-dark-gray",
+      "part": {
+        "name": "3-hole straight liftarm, dark gray",
+        "category": "beams",
+        "identity_status": "identified",
+        "notes": "Hole spacing, thickness and fit not physically verified."
+      },
+      "quantity": 10,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Top right, beam 2"
+    },
+    {
+      "part_id": "beam-5l-gray",
+      "part": {
+        "name": "5-hole straight liftarm, gray",
+        "category": "beams",
+        "identity_status": "identified",
+        "notes": "Hole spacing, thickness and fit not physically verified."
+      },
+      "quantity": 10,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Top right, beam 3"
+    },
+    {
+      "part_id": "beam-7l-light-gray",
+      "part": {
+        "name": "7-hole straight liftarm, light gray",
+        "category": "beams",
+        "identity_status": "identified",
+        "notes": "Hole spacing, thickness and fit not physically verified."
+      },
+      "quantity": 10,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Top right, beam 4"
+    },
+    {
+      "part_id": "beam-9l-dark-gray",
+      "part": {
+        "name": "9-hole straight liftarm, dark gray",
+        "category": "beams",
+        "identity_status": "identified",
+        "notes": "Hole spacing, thickness and fit not physically verified."
+      },
+      "quantity": 4,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Top right, beam 5"
+    },
+    {
+      "part_id": "beam-11l-light-gray",
+      "part": {
+        "name": "11-hole straight liftarm, light gray",
+        "category": "beams",
+        "identity_status": "identified",
+        "notes": "Hole spacing, thickness and fit not physically verified."
+      },
+      "quantity": 4,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Top right, beam 6"
+    },
+    {
+      "part_id": "beam-13l-white",
+      "part": {
+        "name": "13-hole straight liftarm, white",
+        "category": "beams",
+        "identity_status": "identified",
+        "notes": "Hole spacing, thickness and fit not physically verified."
+      },
+      "quantity": 4,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Top right, beam 7"
+    },
+    {
+      "part_id": "beam-15l-light-gray",
+      "part": {
+        "name": "15-hole straight liftarm, light gray",
+        "category": "beams",
+        "identity_status": "identified",
+        "notes": "Hole spacing, thickness and fit not physically verified."
+      },
+      "quantity": 4,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Top right, beam 8 (longest)"
+    },
+    {
+      "part_id": "beam-bent-11-5l-dark-gray",
+      "part": {
+        "name": "Double-bent liftarm, dark gray (candidate 1 x 11.5)",
+        "category": "beams",
+        "identity_status": "inferred",
+        "notes": "Axle holes at both ends and slotted center; verify exact hole spacing and bend angles physically."
+      },
+      "quantity": 8,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Middle left, bent liftarm"
+    },
+    {
+      "part_id": "connector-perp-2l-gray",
+      "part": {
+        "name": "2L perpendicular axle/pin connector, gray",
+        "category": "connectors",
+        "identity_status": "inferred",
+        "notes": "Kept separate from spare-kit connector-short-two until geometry and hole types are physically compared."
+      },
+      "quantity": 10,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Middle-bottom row, first from left"
+    },
+    {
+      "part_id": "connector-perp-3l-2pin-gray",
+      "part": {
+        "name": "3L perpendicular connector with two pin holes, gray",
+        "category": "connectors",
+        "identity_status": "inferred",
+        "notes": "Two front pin holes and perpendicular end hole; exact hole types need physical verification."
+      },
+      "quantity": 10,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Middle-bottom row, second from left"
+    },
+    {
+      "part_id": "connector-perp-3l-center-pin-dark-gray",
+      "part": {
+        "name": "3L perpendicular connector with center pin hole, dark gray",
+        "category": "connectors",
+        "identity_status": "inferred",
+        "notes": "Center pin hole with opposing perpendicular axle ends; exact geometry needs physical verification."
+      },
+      "quantity": 10,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Middle-bottom row, third from left"
+    },
+    {
+      "part_id": "beam-t-3x3-blue",
+      "part": {
+        "name": "3 x 3 T-shaped liftarm, blue",
+        "category": "beams",
+        "identity_status": "identified",
+        "notes": "5 round pin holes; thickness and fit not physically verified."
+      },
+      "quantity": 8,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Middle-bottom row, fourth from left"
+    },
+    {
+      "part_id": "beam-l-2x4-light-gray",
+      "part": {
+        "name": "2 x 4 L-shaped liftarm, light gray",
+        "category": "beams",
+        "identity_status": "identified",
+        "notes": "Includes axle hole at end of long arm; dimensions and fit not physically verified."
+      },
+      "quantity": 10,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Middle-bottom row, fifth from left"
+    },
+    {
+      "part_id": "beam-l-3x5-black",
+      "part": {
+        "name": "3 x 5 L-shaped liftarm, black",
+        "category": "beams",
+        "identity_status": "identified",
+        "notes": "7 round pin holes; dimensions and fit not physically verified."
+      },
+      "quantity": 6,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Middle-bottom row, sixth from left"
+    },
+    {
+      "part_id": "axle-stop-offset-black",
+      "part": {
+        "name": "Black axle with offset stop collar (candidate 5.5L)",
+        "category": "axles",
+        "identity_status": "inferred",
+        "notes": "Exact length and stop collar position need physical measurement."
+      },
+      "quantity": 4,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Middle right, top stop axle"
+    },
+    {
+      "part_id": "axle-stop-white",
+      "part": {
+        "name": "White axle with end stop",
+        "category": "axles",
+        "identity_status": "inferred",
+        "notes": "Exact stud length needs physical measurement."
+      },
+      "quantity": 4,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Middle right, middle stop axle"
+    },
+    {
+      "part_id": "axle-stop-dark-gray",
+      "part": {
+        "name": "Dark gray axle with end stop (candidate 4L)",
+        "category": "axles",
+        "identity_status": "inferred",
+        "notes": "Exact stud length needs physical measurement."
+      },
+      "quantity": 4,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Middle right, bottom stop axle"
+    },
+    {
+      "part_id": "bush-light-gray",
+      "part": {
+        "name": "Light gray axle bush (end-on view)",
+        "category": "bushes",
+        "identity_status": "inferred",
+        "notes": "Shown end-on; full vs half bush thickness not established from photo. Kept separate from spare-kit bushes until measured."
+      },
+      "quantity": 50,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Bottom row, far left"
+    },
+    {
+      "part_id": "pin-2l-gray",
+      "part": {
+        "name": "2L Technic pin, gray (candidate frictionless)",
+        "category": "pins",
+        "identity_status": "inferred",
+        "notes": "Friction type and fit require physical inspection; kept separate from spare-kit pin-light-gray."
+      },
+      "quantity": 50,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Bottom row, second from left"
+    },
+    {
+      "part_id": "pin-2l-black",
+      "part": {
+        "name": "2L Technic pin, black (candidate friction)",
+        "category": "pins",
+        "identity_status": "inferred",
+        "notes": "Friction type and fit require physical inspection; kept separate from spare-kit pin-black."
+      },
+      "quantity": 50,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Bottom row, third from left"
+    },
+    {
+      "part_id": "pin-axle-2l-black",
+      "part": {
+        "name": "2L axle-pin connector, black",
+        "category": "pins",
+        "identity_status": "inferred",
+        "notes": "Pin end and cross-axle end visible; friction and exact length require physical inspection."
+      },
+      "quantity": 50,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Bottom row, fourth from left"
+    },
+    {
+      "part_id": "pin-3l-black",
+      "part": {
+        "name": "3L Technic pin, black (candidate friction)",
+        "category": "pins",
+        "identity_status": "inferred",
+        "notes": "Long pin (1L + 2L); friction type and fit require physical inspection."
+      },
+      "quantity": 50,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Bottom row, fifth from left"
+    },
+    {
+      "part_id": "beam-kit-axle-assortment",
+      "part": {
+        "name": "Mixed-length axle assortment (beam/frame kit)",
+        "category": "axles",
+        "identity_status": "identified",
+        "notes": "11 total across 8 pictured lengths (red, gray, black, dark gray, white), not 11 per length. Measure lengths and per-length counts physically."
+      },
+      "quantity": 11,
+      "quantity_basis": "printed",
+      "source_id": "beam-frame-kit-photo",
+      "location": "Bottom right, 1set/11pcs"
+    }
+  ]
+}
